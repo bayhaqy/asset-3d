@@ -16,6 +16,82 @@
   "module": "src/furniture.js"
  },
  {
+  "uid": "simready:physicl-ball-stand-f235bae9",
+  "id": "physicl-ball-stand-f235bae9",
+  "name": "Ball stand f235bae9",
+  "category": "barang/olahraga-hobi",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/ball_stand_f235bae9/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/ball_stand_f235bae9",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:allsides-ball-valve-4pejraap12",
+  "id": "allsides-ball-valve-4pejraap12",
+  "name": "Ball valve 4 PEJRAAP12",
+  "category": "barang/olahraga-hobi",
+  "region": "umum",
+  "source": "simready",
+  "author": "ALLSIDES/simready-scanned-objects (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/ALLSIDES/simready-scanned-objects/resolve/e586d52d5ccf43df66bda9daba542a35377d4c31/ball_valve_4PEJRAAP12/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/ALLSIDES/simready-scanned-objects/tree/e586d52d5ccf43df66bda9daba542a35377d4c31/ball_valve_4PEJRAAP12",
+  "tags": [
+   "openusd",
+   "simready",
+   "ALLSIDES/simready-scanned-objects"
+  ]
+ },
+ {
+  "uid": "simready:m-xr-black-and-gold-soccer-ball-1b7b6e7d",
+  "id": "m-xr-black-and-gold-soccer-ball-1b7b6e7d",
+  "name": "Black and gold soccer ball",
+  "category": "barang/olahraga-hobi",
+  "region": "umum",
+  "source": "simready",
+  "author": "M-XR/marso-simready (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/M-XR/marso-simready/resolve/1b7b6e7da9c26abced38f66fa01b33deecb498d8/black_and_gold_soccer_ball/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/M-XR/marso-simready/tree/1b7b6e7da9c26abced38f66fa01b33deecb498d8/black_and_gold_soccer_ball",
+  "tags": [
+   "openusd",
+   "simready",
+   "M-XR/marso-simready"
+  ]
+ },
+ {
+  "uid": "simready:m-xr-black-and-gold-soccer-ball-0bf9664a",
+  "id": "m-xr-black-and-gold-soccer-ball-0bf9664a",
+  "name": "Black and gold soccer ball",
+  "category": "barang/olahraga-hobi",
+  "region": "umum",
+  "source": "simready",
+  "author": "M-XR/marso-simready (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/M-XR/marso-simready/resolve/0bf9664adf0f7fdaace26c3e36a518eaac16fc38/black_and_gold_soccer_ball/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/M-XR/marso-simready/tree/0bf9664adf0f7fdaace26c3e36a518eaac16fc38/black_and_gold_soccer_ball",
+  "tags": [
+   "openusd",
+   "simready",
+   "M-XR/marso-simready"
+  ]
+ },
+ {
   "uid": "chalidade:perintilan-bola",
   "id": "perintilan-bola",
   "name": "Bola dan pompa",
@@ -30,6 +106,253 @@
   "page": "https://3d.covatom.com/#perintilan-bola",
   "controller_class": "Furniture",
   "module": "src/furniture.js"
+ },
+ {
+  "uid": "simready:physicl-bowling-ball-return-a691b14e",
+  "id": "physicl-bowling-ball-return-a691b14e",
+  "name": "Bowling ball return a691b14e",
+  "category": "barang/olahraga-hobi",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/bowling_ball_return_a691b14e/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/bowling_ball_return_a691b14e",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-bowling-ball-return-e3a1d46b",
+  "id": "physicl-bowling-ball-return-e3a1d46b",
+  "name": "Bowling ball return e3a1d46b",
+  "category": "barang/olahraga-hobi",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/bowling_ball_return_e3a1d46b/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/bowling_ball_return_e3a1d46b",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-chew-toy-2a9010f8",
+  "id": "physicl-chew-toy-2a9010f8",
+  "name": "Chew toy 2a9010f8",
+  "category": "barang/olahraga-hobi",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/chew_toy_2a9010f8/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/chew_toy_2a9010f8",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-chew-toy-3cfc97f8",
+  "id": "physicl-chew-toy-3cfc97f8",
+  "name": "Chew toy 3cfc97f8",
+  "category": "barang/olahraga-hobi",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/chew_toy_3cfc97f8/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/chew_toy_3cfc97f8",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-constructor-toy-0b76646a",
+  "id": "physicl-constructor-toy-0b76646a",
+  "name": "Constructor toy 0b76646a",
+  "category": "barang/olahraga-hobi",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/constructor_toy_0b76646a/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/constructor_toy_0b76646a",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-constructor-toy-96862ca3",
+  "id": "physicl-constructor-toy-96862ca3",
+  "name": "Constructor toy 96862ca3",
+  "category": "barang/olahraga-hobi",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/constructor_toy_96862ca3/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/constructor_toy_96862ca3",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-constructor-toy-c2a76b1e",
+  "id": "physicl-constructor-toy-c2a76b1e",
+  "name": "Constructor toy c2a76b1e",
+  "category": "barang/olahraga-hobi",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/constructor_toy_c2a76b1e/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/constructor_toy_c2a76b1e",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-constructor-toy-c3694484",
+  "id": "physicl-constructor-toy-c3694484",
+  "name": "Constructor toy c3694484",
+  "category": "barang/olahraga-hobi",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/constructor_toy_c3694484/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/constructor_toy_c3694484",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-constructor-toy-ec860710",
+  "id": "physicl-constructor-toy-ec860710",
+  "name": "Constructor toy ec860710",
+  "category": "barang/olahraga-hobi",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/constructor_toy_ec860710/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/constructor_toy_ec860710",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-consumable-bearing-ball-a01",
+  "id": "nvidia-consumable-bearing-ball-a01",
+  "name": "Consumable bearing ball a01",
+  "category": "barang/olahraga-hobi",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/consumable_bearing_ball_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/consumable_bearing_ball_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-consumable-bearing-ball-b01",
+  "id": "nvidia-consumable-bearing-ball-b01",
+  "name": "Consumable bearing ball b01",
+  "category": "barang/olahraga-hobi",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/consumable_bearing_ball_b01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/consumable_bearing_ball_b01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-consumable-bearing-ball-c01",
+  "id": "nvidia-consumable-bearing-ball-c01",
+  "name": "Consumable bearing ball c01",
+  "category": "barang/olahraga-hobi",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/consumable_bearing_ball_c01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/consumable_bearing_ball_c01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-consumable-bearing-ball-d01",
+  "id": "nvidia-consumable-bearing-ball-d01",
+  "name": "Consumable bearing ball d01",
+  "category": "barang/olahraga-hobi",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/consumable_bearing_ball_d01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/consumable_bearing_ball_d01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
  },
  {
   "uid": "chalidade:dudukan-joran",
@@ -48,6 +371,44 @@
   "module": "src/furniture.js"
  },
  {
+  "uid": "simready:allsides-football-2kg2zpdkl5",
+  "id": "allsides-football-2kg2zpdkl5",
+  "name": "Football 2 KG2 ZPDKL5",
+  "category": "barang/olahraga-hobi",
+  "region": "umum",
+  "source": "simready",
+  "author": "ALLSIDES/simready-scanned-objects (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/ALLSIDES/simready-scanned-objects/resolve/641a06b408dae31ad75e4a2aeaf3059f2909fe9d/football_2KG2ZPDKL5/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/ALLSIDES/simready-scanned-objects/tree/641a06b408dae31ad75e4a2aeaf3059f2909fe9d/football_2KG2ZPDKL5",
+  "tags": [
+   "openusd",
+   "simready",
+   "ALLSIDES/simready-scanned-objects"
+  ]
+ },
+ {
+  "uid": "simready:allsides-football-msk26tuzz1",
+  "id": "allsides-football-msk26tuzz1",
+  "name": "Football MSK26 TUZZ1",
+  "category": "barang/olahraga-hobi",
+  "region": "umum",
+  "source": "simready",
+  "author": "ALLSIDES/simready-scanned-objects (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/ALLSIDES/simready-scanned-objects/resolve/1b0fa3ac0a0e24960e7b5e9c771efa42c26a11b8/football_MSK26TUZZ1/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/ALLSIDES/simready-scanned-objects/tree/1b0fa3ac0a0e24960e7b5e9c771efa42c26a11b8/football_MSK26TUZZ1",
+  "tags": [
+   "openusd",
+   "simready",
+   "ALLSIDES/simready-scanned-objects"
+  ]
+ },
+ {
   "uid": "chalidade:gawang-bola",
   "id": "gawang-bola",
   "name": "Gawang sepak bola",
@@ -64,6 +425,101 @@
   "module": "src/furniture.js"
  },
  {
+  "uid": "simready:m-xr-gold-soccer-ball-1b7b6e7d",
+  "id": "m-xr-gold-soccer-ball-1b7b6e7d",
+  "name": "Gold soccer ball",
+  "category": "barang/olahraga-hobi",
+  "region": "umum",
+  "source": "simready",
+  "author": "M-XR/marso-simready (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/M-XR/marso-simready/resolve/1b7b6e7da9c26abced38f66fa01b33deecb498d8/gold_soccer_ball/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/M-XR/marso-simready/tree/1b7b6e7da9c26abced38f66fa01b33deecb498d8/gold_soccer_ball",
+  "tags": [
+   "openusd",
+   "simready",
+   "M-XR/marso-simready"
+  ]
+ },
+ {
+  "uid": "simready:m-xr-gold-soccer-ball-0bf9664a",
+  "id": "m-xr-gold-soccer-ball-0bf9664a",
+  "name": "Gold soccer ball",
+  "category": "barang/olahraga-hobi",
+  "region": "umum",
+  "source": "simready",
+  "author": "M-XR/marso-simready (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/M-XR/marso-simready/resolve/0bf9664adf0f7fdaace26c3e36a518eaac16fc38/gold_soccer_ball/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/M-XR/marso-simready/tree/0bf9664adf0f7fdaace26c3e36a518eaac16fc38/gold_soccer_ball",
+  "tags": [
+   "openusd",
+   "simready",
+   "M-XR/marso-simready"
+  ]
+ },
+ {
+  "uid": "simready:m-xr-ice-skate-1b7b6e7d",
+  "id": "m-xr-ice-skate-1b7b6e7d",
+  "name": "Ice skate",
+  "category": "barang/olahraga-hobi",
+  "region": "umum",
+  "source": "simready",
+  "author": "M-XR/marso-simready (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/M-XR/marso-simready/resolve/1b7b6e7da9c26abced38f66fa01b33deecb498d8/ice_skate/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/M-XR/marso-simready/tree/1b7b6e7da9c26abced38f66fa01b33deecb498d8/ice_skate",
+  "tags": [
+   "openusd",
+   "simready",
+   "M-XR/marso-simready"
+  ]
+ },
+ {
+  "uid": "simready:m-xr-ice-skate-0bf9664a",
+  "id": "m-xr-ice-skate-0bf9664a",
+  "name": "Ice skate",
+  "category": "barang/olahraga-hobi",
+  "region": "umum",
+  "source": "simready",
+  "author": "M-XR/marso-simready (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/M-XR/marso-simready/resolve/0bf9664adf0f7fdaace26c3e36a518eaac16fc38/ice_skate/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/M-XR/marso-simready/tree/0bf9664adf0f7fdaace26c3e36a518eaac16fc38/ice_skate",
+  "tags": [
+   "openusd",
+   "simready",
+   "M-XR/marso-simready"
+  ]
+ },
+ {
+  "uid": "simready:allsides-inline-skate-lbg6pxd726",
+  "id": "allsides-inline-skate-lbg6pxd726",
+  "name": "Inline skate LBG6 PXD726",
+  "category": "barang/olahraga-hobi",
+  "region": "umum",
+  "source": "simready",
+  "author": "ALLSIDES/simready-scanned-objects (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/ALLSIDES/simready-scanned-objects/resolve/f3a1fc62d7189e9cc988f31fc692e415bdcd9ad2/inline_skate_LBG6PXD726/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/ALLSIDES/simready-scanned-objects/tree/f3a1fc62d7189e9cc988f31fc692e415bdcd9ad2/inline_skate_LBG6PXD726",
+  "tags": [
+   "openusd",
+   "simready",
+   "ALLSIDES/simready-scanned-objects"
+  ]
+ },
+ {
   "uid": "chalidade:joran-pancing",
   "id": "joran-pancing",
   "name": "Joran pancing",
@@ -78,6 +534,234 @@
   "page": "https://3d.covatom.com/#joran-pancing",
   "controller_class": "Furniture",
   "module": "src/furniture.js"
+ },
+ {
+  "uid": "simready:physicl-medicine-ball-13b77df6",
+  "id": "physicl-medicine-ball-13b77df6",
+  "name": "Medicine ball 13b77df6",
+  "category": "barang/olahraga-hobi",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/medicine_ball_13b77df6/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/medicine_ball_13b77df6",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-medicine-ball-25f76e6a",
+  "id": "physicl-medicine-ball-25f76e6a",
+  "name": "Medicine ball 25f76e6a",
+  "category": "barang/olahraga-hobi",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/medicine_ball_25f76e6a/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/medicine_ball_25f76e6a",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-medicine-ball-b7999fa8",
+  "id": "physicl-medicine-ball-b7999fa8",
+  "name": "Medicine ball b7999fa8",
+  "category": "barang/olahraga-hobi",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/medicine_ball_b7999fa8/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/medicine_ball_b7999fa8",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-misc-golfball-a01",
+  "id": "nvidia-misc-golfball-a01",
+  "name": "Misc golf Ball a01",
+  "category": "barang/olahraga-hobi",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/misc_golfBall_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/misc_golfBall_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-misc-golfball-a02",
+  "id": "nvidia-misc-golfball-a02",
+  "name": "Misc golf Ball a02",
+  "category": "barang/olahraga-hobi",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/misc_golfBall_a02/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/misc_golfBall_a02",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-misc-golfball-a03",
+  "id": "nvidia-misc-golfball-a03",
+  "name": "Misc golf Ball a03",
+  "category": "barang/olahraga-hobi",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/misc_golfBall_a03/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/misc_golfBall_a03",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-misc-golfball-a04",
+  "id": "nvidia-misc-golfball-a04",
+  "name": "Misc golf Ball a04",
+  "category": "barang/olahraga-hobi",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/misc_golfBall_a04/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/misc_golfBall_a04",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-misc-toy-phantommask-a01",
+  "id": "nvidia-misc-toy-phantommask-a01",
+  "name": "Misc toy phantom Mask a01",
+  "category": "barang/olahraga-hobi",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/misc_toy_phantomMask_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/misc_toy_phantomMask_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-misc-toy-pongpaddle-ball-a01",
+  "id": "nvidia-misc-toy-pongpaddle-ball-a01",
+  "name": "Misc toy pong Paddle ball a01",
+  "category": "barang/olahraga-hobi",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/misc_toy_pongPaddle_ball_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/misc_toy_pongPaddle_ball_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-misc-toy-pongpaddle-ball-a02",
+  "id": "nvidia-misc-toy-pongpaddle-ball-a02",
+  "name": "Misc toy pong Paddle ball a02",
+  "category": "barang/olahraga-hobi",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/misc_toy_pongPaddle_ball_a02/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/misc_toy_pongPaddle_ball_a02",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-misc-toy-pongpaddle-bat-a01",
+  "id": "nvidia-misc-toy-pongpaddle-bat-a01",
+  "name": "Misc toy pong Paddle bat a01",
+  "category": "barang/olahraga-hobi",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/misc_toy_pongPaddle_bat_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/misc_toy_pongPaddle_bat_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-misc-toy-pongpaddle-bat-a02",
+  "id": "nvidia-misc-toy-pongpaddle-bat-a02",
+  "name": "Misc toy pong Paddle bat a02",
+  "category": "barang/olahraga-hobi",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/misc_toy_pongPaddle_bat_a02/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/misc_toy_pongPaddle_bat_a02",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
  },
  {
   "uid": "chalidade:perintilan-latihan-bola",
@@ -126,5 +810,309 @@
   "page": "https://3d.covatom.com/#perintilan-pinggir-lapangan",
   "controller_class": "Furniture",
   "module": "src/furniture.js"
+ },
+ {
+  "uid": "simready:projectsim-roller-skate",
+  "id": "projectsim-roller-skate",
+  "name": "Roller skate",
+  "category": "barang/olahraga-hobi",
+  "region": "umum",
+  "source": "simready",
+  "author": "projectsim/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/projectsim/simready-assets/resolve/c980bea3bef5d0bb1afbf5cf5583b56504d5fb84/roller_skate/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/projectsim/simready-assets/tree/c980bea3bef5d0bb1afbf5cf5583b56504d5fb84/roller_skate",
+  "tags": [
+   "openusd",
+   "simready",
+   "projectsim/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-servicetool-separator-balljointclamp-a01",
+  "id": "nvidia-servicetool-separator-balljointclamp-a01",
+  "name": "Service Tool separator ball Joint Clamp a01",
+  "category": "barang/olahraga-hobi",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/serviceTool_separator_ballJointClamp_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/serviceTool_separator_ballJointClamp_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:allsides-toy-block-6mpl7nvfvu",
+  "id": "allsides-toy-block-6mpl7nvfvu",
+  "name": "Toy block 6 MPL7 NVFVU",
+  "category": "barang/olahraga-hobi",
+  "region": "umum",
+  "source": "simready",
+  "author": "ALLSIDES/simready-scanned-objects (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/ALLSIDES/simready-scanned-objects/resolve/3c185b13de3455402b6b9880356f6deb897b3f47/toy_block_6MPL7NVFVU/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/ALLSIDES/simready-scanned-objects/tree/3c185b13de3455402b6b9880356f6deb897b3f47/toy_block_6MPL7NVFVU",
+  "tags": [
+   "openusd",
+   "simready",
+   "ALLSIDES/simready-scanned-objects"
+  ]
+ },
+ {
+  "uid": "simready:projectsim-toy-cement-mixer",
+  "id": "projectsim-toy-cement-mixer",
+  "name": "Toy cement mixer",
+  "category": "barang/olahraga-hobi",
+  "region": "umum",
+  "source": "simready",
+  "author": "projectsim/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/projectsim/simready-assets/resolve/00df61f5cd6c5b7430307506983c694006dd3400/toy_cement_mixer/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/projectsim/simready-assets/tree/00df61f5cd6c5b7430307506983c694006dd3400/toy_cement_mixer",
+  "tags": [
+   "openusd",
+   "simready",
+   "projectsim/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-toy-marble-a01",
+  "id": "nvidia-toy-marble-a01",
+  "name": "Toy marble a01",
+  "category": "barang/olahraga-hobi",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/toy_marble_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/toy_marble_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-toy-marble-a02",
+  "id": "nvidia-toy-marble-a02",
+  "name": "Toy marble a02",
+  "category": "barang/olahraga-hobi",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/toy_marble_a02/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/toy_marble_a02",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-toy-marble-a03",
+  "id": "nvidia-toy-marble-a03",
+  "name": "Toy marble a03",
+  "category": "barang/olahraga-hobi",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/toy_marble_a03/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/toy_marble_a03",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-toy-marble-a04",
+  "id": "nvidia-toy-marble-a04",
+  "name": "Toy marble a04",
+  "category": "barang/olahraga-hobi",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/toy_marble_a04/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/toy_marble_a04",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-toy-marble-a05",
+  "id": "nvidia-toy-marble-a05",
+  "name": "Toy marble a05",
+  "category": "barang/olahraga-hobi",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/toy_marble_a05/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/toy_marble_a05",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-toy-marble-a06",
+  "id": "nvidia-toy-marble-a06",
+  "name": "Toy marble a06",
+  "category": "barang/olahraga-hobi",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/toy_marble_a06/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/toy_marble_a06",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-toy-marble-a07",
+  "id": "nvidia-toy-marble-a07",
+  "name": "Toy marble a07",
+  "category": "barang/olahraga-hobi",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/toy_marble_a07/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/toy_marble_a07",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-toy-marble-a08",
+  "id": "nvidia-toy-marble-a08",
+  "name": "Toy marble a08",
+  "category": "barang/olahraga-hobi",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/toy_marble_a08/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/toy_marble_a08",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-toy-marble-a09",
+  "id": "nvidia-toy-marble-a09",
+  "name": "Toy marble a09",
+  "category": "barang/olahraga-hobi",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/toy_marble_a09/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/toy_marble_a09",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-toy-marble-a10",
+  "id": "nvidia-toy-marble-a10",
+  "name": "Toy marble a10",
+  "category": "barang/olahraga-hobi",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/toy_marble_a10/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/toy_marble_a10",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-toy-marble-a11",
+  "id": "nvidia-toy-marble-a11",
+  "name": "Toy marble a11",
+  "category": "barang/olahraga-hobi",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/toy_marble_a11/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/toy_marble_a11",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-toys-rubikscube-a01",
+  "id": "nvidia-toys-rubikscube-a01",
+  "name": "Toys rubiks Cube a01",
+  "category": "barang/olahraga-hobi",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/21b045a878e13d4ca922f0f8ebc2ff1e84bb06d4/toys_rubiksCube_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/21b045a878e13d4ca922f0f8ebc2ff1e84bb06d4/toys_rubiksCube_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
  }
 ]
