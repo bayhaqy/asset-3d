@@ -1,5 +1,81 @@
 [
  {
+  "uid": "simready:projectsim-accordion-coat-rack",
+  "id": "projectsim-accordion-coat-rack",
+  "name": "Accordion coat rack",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "projectsim/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/projectsim/simready-assets/resolve/c980bea3bef5d0bb1afbf5cf5583b56504d5fb84/accordion_coat_rack/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/projectsim/simready-assets/tree/c980bea3bef5d0bb1afbf5cf5583b56504d5fb84/accordion_coat_rack",
+  "tags": [
+   "openusd",
+   "simready",
+   "projectsim/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:m-xr-antique-bar-stool-1b7b6e7d",
+  "id": "m-xr-antique-bar-stool-1b7b6e7d",
+  "name": "Antique bar stool",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "M-XR/marso-simready (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/M-XR/marso-simready/resolve/1b7b6e7da9c26abced38f66fa01b33deecb498d8/antique_bar_stool/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/M-XR/marso-simready/tree/1b7b6e7da9c26abced38f66fa01b33deecb498d8/antique_bar_stool",
+  "tags": [
+   "openusd",
+   "simready",
+   "M-XR/marso-simready"
+  ]
+ },
+ {
+  "uid": "simready:m-xr-antique-bar-stool-0bf9664a",
+  "id": "m-xr-antique-bar-stool-0bf9664a",
+  "name": "Antique bar stool",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "M-XR/marso-simready (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/M-XR/marso-simready/resolve/0bf9664adf0f7fdaace26c3e36a518eaac16fc38/antique_bar_stool/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/M-XR/marso-simready/tree/0bf9664adf0f7fdaace26c3e36a518eaac16fc38/antique_bar_stool",
+  "tags": [
+   "openusd",
+   "simready",
+   "M-XR/marso-simready"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-appliance-gasstove-table-a01",
+  "id": "nvidia-appliance-gasstove-table-a01",
+  "name": "Appliance gas Stove table a01",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/21b045a878e13d4ca922f0f8ebc2ff1e84bb06d4/appliance_gasStove_table_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/21b045a878e13d4ca922f0f8ebc2ff1e84bb06d4/appliance_gasStove_table_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
   "uid": "kaykit:furniture-bits-armchair",
   "id": "furniture-bits-armchair",
   "name": "armchair",
@@ -14,6 +90,25 @@
   "page": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0"
  },
  {
+  "uid": "simready:style3d-ai-armchair-0007",
+  "id": "style3d-ai-armchair-0007",
+  "name": "Armchair 0007",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "Style3D-AI/Style3D_Household (via NVIDIA SimReady Central)",
+  "license": "CC BY-NC 2.0 (non-komersial)",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/Style3D-AI/Style3D_Household/resolve/1428a23adf5cba7176c44205f0a99d2eb0b24c3f/armchair_0007/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/Style3D-AI/Style3D_Household/tree/1428a23adf5cba7176c44205f0a99d2eb0b24c3f/armchair_0007",
+  "tags": [
+   "openusd",
+   "simready",
+   "Style3D-AI/Style3D_Household"
+  ]
+ },
+ {
   "uid": "kaykit:furniture-bits-armchair_pillows",
   "id": "furniture-bits-armchair_pillows",
   "name": "armchair pillows",
@@ -26,6 +121,25 @@
   "download_url": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/armchair_pillows.gltf",
   "preview": null,
   "page": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0"
+ },
+ {
+  "uid": "simready:projectsim-articulated-desk-lamp",
+  "id": "projectsim-articulated-desk-lamp",
+  "name": "Articulated desk lamp",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "projectsim/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/projectsim/simready-assets/resolve/00df61f5cd6c5b7430307506983c694006dd3400/articulated_desk_lamp/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/projectsim/simready-assets/tree/00df61f5cd6c5b7430307506983c694006dd3400/articulated_desk_lamp",
+  "tags": [
+   "openusd",
+   "simready",
+   "projectsim/simready-assets"
+  ]
  },
  {
   "uid": "chalidade:bangku-bakso",
@@ -60,6 +174,329 @@
   "module": "src/furniture.js"
  },
  {
+  "uid": "simready:projectsim-bar-stool-beige-round-back",
+  "id": "projectsim-bar-stool-beige-round-back",
+  "name": "Bar stool beige round back",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "projectsim/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/projectsim/simready-assets/resolve/00df61f5cd6c5b7430307506983c694006dd3400/bar_stool_beige_round_back/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/projectsim/simready-assets/tree/00df61f5cd6c5b7430307506983c694006dd3400/bar_stool_beige_round_back",
+  "tags": [
+   "openusd",
+   "simready",
+   "projectsim/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:projectsim-bar-stool-black-armchair",
+  "id": "projectsim-bar-stool-black-armchair",
+  "name": "Bar stool black armchair",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "projectsim/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/projectsim/simready-assets/resolve/00df61f5cd6c5b7430307506983c694006dd3400/bar_stool_black_armchair/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/projectsim/simready-assets/tree/00df61f5cd6c5b7430307506983c694006dd3400/bar_stool_black_armchair",
+  "tags": [
+   "openusd",
+   "simready",
+   "projectsim/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:projectsim-bar-stool-black-quilted",
+  "id": "projectsim-bar-stool-black-quilted",
+  "name": "Bar stool black quilted",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "projectsim/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/projectsim/simready-assets/resolve/00df61f5cd6c5b7430307506983c694006dd3400/bar_stool_black_quilted/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/projectsim/simready-assets/tree/00df61f5cd6c5b7430307506983c694006dd3400/bar_stool_black_quilted",
+  "tags": [
+   "openusd",
+   "simready",
+   "projectsim/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:projectsim-bar-stool-black-round-back",
+  "id": "projectsim-bar-stool-black-round-back",
+  "name": "Bar stool black round back",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "projectsim/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/projectsim/simready-assets/resolve/00df61f5cd6c5b7430307506983c694006dd3400/bar_stool_black_round_back/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/projectsim/simready-assets/tree/00df61f5cd6c5b7430307506983c694006dd3400/bar_stool_black_round_back",
+  "tags": [
+   "openusd",
+   "simready",
+   "projectsim/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:projectsim-bar-stool-blue-fabric",
+  "id": "projectsim-bar-stool-blue-fabric",
+  "name": "Bar stool blue fabric",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "projectsim/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/projectsim/simready-assets/resolve/00df61f5cd6c5b7430307506983c694006dd3400/bar_stool_blue_fabric/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/projectsim/simready-assets/tree/00df61f5cd6c5b7430307506983c694006dd3400/bar_stool_blue_fabric",
+  "tags": [
+   "openusd",
+   "simready",
+   "projectsim/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:projectsim-bar-stool-brown-leather",
+  "id": "projectsim-bar-stool-brown-leather",
+  "name": "Bar stool brown leather",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "projectsim/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/projectsim/simready-assets/resolve/00df61f5cd6c5b7430307506983c694006dd3400/bar_stool_brown_leather/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/projectsim/simready-assets/tree/00df61f5cd6c5b7430307506983c694006dd3400/bar_stool_brown_leather",
+  "tags": [
+   "openusd",
+   "simready",
+   "projectsim/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:projectsim-bar-stool-charcoal-wingback",
+  "id": "projectsim-bar-stool-charcoal-wingback",
+  "name": "Bar stool charcoal wingback",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "projectsim/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/projectsim/simready-assets/resolve/00df61f5cd6c5b7430307506983c694006dd3400/bar_stool_charcoal_wingback/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/projectsim/simready-assets/tree/00df61f5cd6c5b7430307506983c694006dd3400/bar_stool_charcoal_wingback",
+  "tags": [
+   "openusd",
+   "simready",
+   "projectsim/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:projectsim-bar-stool-dark-brown-shell",
+  "id": "projectsim-bar-stool-dark-brown-shell",
+  "name": "Bar stool dark brown shell",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "projectsim/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/projectsim/simready-assets/resolve/00df61f5cd6c5b7430307506983c694006dd3400/bar_stool_dark_brown_shell/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/projectsim/simready-assets/tree/00df61f5cd6c5b7430307506983c694006dd3400/bar_stool_dark_brown_shell",
+  "tags": [
+   "openusd",
+   "simready",
+   "projectsim/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:projectsim-bar-stool-gray-fabric",
+  "id": "projectsim-bar-stool-gray-fabric",
+  "name": "Bar stool gray fabric",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "projectsim/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/projectsim/simready-assets/resolve/00df61f5cd6c5b7430307506983c694006dd3400/bar_stool_gray_fabric/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/projectsim/simready-assets/tree/00df61f5cd6c5b7430307506983c694006dd3400/bar_stool_gray_fabric",
+  "tags": [
+   "openusd",
+   "simready",
+   "projectsim/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:projectsim-bar-stool-gray-tufted",
+  "id": "projectsim-bar-stool-gray-tufted",
+  "name": "Bar stool gray tufted",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "projectsim/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/projectsim/simready-assets/resolve/00df61f5cd6c5b7430307506983c694006dd3400/bar_stool_gray_tufted/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/projectsim/simready-assets/tree/00df61f5cd6c5b7430307506983c694006dd3400/bar_stool_gray_tufted",
+  "tags": [
+   "openusd",
+   "simready",
+   "projectsim/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:projectsim-bar-stool-navy-shell",
+  "id": "projectsim-bar-stool-navy-shell",
+  "name": "Bar stool navy shell",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "projectsim/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/projectsim/simready-assets/resolve/00df61f5cd6c5b7430307506983c694006dd3400/bar_stool_navy_shell/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/projectsim/simready-assets/tree/00df61f5cd6c5b7430307506983c694006dd3400/bar_stool_navy_shell",
+  "tags": [
+   "openusd",
+   "simready",
+   "projectsim/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:projectsim-bar-stool-patchwork-tan",
+  "id": "projectsim-bar-stool-patchwork-tan",
+  "name": "Bar stool patchwork tan",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "projectsim/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/projectsim/simready-assets/resolve/00df61f5cd6c5b7430307506983c694006dd3400/bar_stool_patchwork_tan/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/projectsim/simready-assets/tree/00df61f5cd6c5b7430307506983c694006dd3400/bar_stool_patchwork_tan",
+  "tags": [
+   "openusd",
+   "simready",
+   "projectsim/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:projectsim-bar-stool-silver-shell",
+  "id": "projectsim-bar-stool-silver-shell",
+  "name": "Bar stool silver shell",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "projectsim/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/projectsim/simready-assets/resolve/00df61f5cd6c5b7430307506983c694006dd3400/bar_stool_silver_shell/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/projectsim/simready-assets/tree/00df61f5cd6c5b7430307506983c694006dd3400/bar_stool_silver_shell",
+  "tags": [
+   "openusd",
+   "simready",
+   "projectsim/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:projectsim-bar-stool-white-patterned",
+  "id": "projectsim-bar-stool-white-patterned",
+  "name": "Bar stool white patterned",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "projectsim/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/projectsim/simready-assets/resolve/00df61f5cd6c5b7430307506983c694006dd3400/bar_stool_white_patterned/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/projectsim/simready-assets/tree/00df61f5cd6c5b7430307506983c694006dd3400/bar_stool_white_patterned",
+  "tags": [
+   "openusd",
+   "simready",
+   "projectsim/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-bed-050d660d",
+  "id": "physicl-bed-050d660d",
+  "name": "Bed 050d660d",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/bed_050d660d/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/bed_050d660d",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-bed-70e251b5",
+  "id": "physicl-bed-70e251b5",
+  "name": "Bed 70e251b5",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/bed_70e251b5/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/bed_70e251b5",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-bed-71a3e200",
+  "id": "physicl-bed-71a3e200",
+  "name": "Bed 71a3e200",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/bed_71a3e200/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/bed_71a3e200",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
   "uid": "kaykit:furniture-bits-bed_double_A",
   "id": "furniture-bits-bed_double_A",
   "name": "bed double A",
@@ -86,6 +523,25 @@
   "download_url": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/bed_double_B.gltf",
   "preview": null,
   "page": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0"
+ },
+ {
+  "uid": "simready:physicl-bed-fc2ad928",
+  "id": "physicl-bed-fc2ad928",
+  "name": "Bed fc2ad928",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/bed_fc2ad928/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/bed_fc2ad928",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
  },
  {
   "uid": "kaykit:furniture-bits-bed_single_A",
@@ -142,6 +598,329 @@
   "download_url": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/book_single.gltf",
   "preview": null,
   "page": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0"
+ },
+ {
+  "uid": "simready:nvidia-cabinet-drum-flammable-a02",
+  "id": "nvidia-cabinet-drum-flammable-a02",
+  "name": "Cabinet drum flammable a02",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/cabinet_drum_flammable_a02/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/cabinet_drum_flammable_a02",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-cabinet-file-a01",
+  "id": "nvidia-cabinet-file-a01",
+  "name": "Cabinet file a01",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/cabinet_file_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/cabinet_file_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-cabinet-file-a02",
+  "id": "nvidia-cabinet-file-a02",
+  "name": "Cabinet file a02",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/cabinet_file_a02/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/cabinet_file_a02",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-cabinet-file-a03",
+  "id": "nvidia-cabinet-file-a03",
+  "name": "Cabinet file a03",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/cabinet_file_a03/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/cabinet_file_a03",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-cabinet-file-a04",
+  "id": "nvidia-cabinet-file-a04",
+  "name": "Cabinet file a04",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/cabinet_file_a04/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/cabinet_file_a04",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-cabinet-file-b01",
+  "id": "nvidia-cabinet-file-b01",
+  "name": "Cabinet file b01",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/cabinet_file_b01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/cabinet_file_b01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-cabinet-file-b02",
+  "id": "nvidia-cabinet-file-b02",
+  "name": "Cabinet file b02",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/cabinet_file_b02/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/cabinet_file_b02",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-cabinet-file-b03",
+  "id": "nvidia-cabinet-file-b03",
+  "name": "Cabinet file b03",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/cabinet_file_b03/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/cabinet_file_b03",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-cabinet-file-b04",
+  "id": "nvidia-cabinet-file-b04",
+  "name": "Cabinet file b04",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/cabinet_file_b04/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/cabinet_file_b04",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-cabinet-file-c01",
+  "id": "nvidia-cabinet-file-c01",
+  "name": "Cabinet file c01",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/cabinet_file_c01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/cabinet_file_c01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-cabinet-file-c02",
+  "id": "nvidia-cabinet-file-c02",
+  "name": "Cabinet file c02",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/cabinet_file_c02/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/cabinet_file_c02",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-cabinet-file-c03",
+  "id": "nvidia-cabinet-file-c03",
+  "name": "Cabinet file c03",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/cabinet_file_c03/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/cabinet_file_c03",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-cabinet-file-c04",
+  "id": "nvidia-cabinet-file-c04",
+  "name": "Cabinet file c04",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/cabinet_file_c04/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/cabinet_file_c04",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-cabinet-file-d01",
+  "id": "nvidia-cabinet-file-d01",
+  "name": "Cabinet file d01",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/cabinet_file_d01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/cabinet_file_d01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-cabinet-file-d02",
+  "id": "nvidia-cabinet-file-d02",
+  "name": "Cabinet file d02",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/cabinet_file_d02/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/cabinet_file_d02",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-cabinet-file-d03",
+  "id": "nvidia-cabinet-file-d03",
+  "name": "Cabinet file d03",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/cabinet_file_d03/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/cabinet_file_d03",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-cabinet-file-d04",
+  "id": "nvidia-cabinet-file-d04",
+  "name": "Cabinet file d04",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/cabinet_file_d04/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/cabinet_file_d04",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
  },
  {
   "uid": "kaykit:furniture-bits-cabinet_medium",
@@ -326,6 +1105,44 @@
   "page": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0"
  },
  {
+  "uid": "simready:nvidia-chair-office-amf-black-a01",
+  "id": "nvidia-chair-office-amf-black-a01",
+  "name": "Chair office amf black a01",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/chair_office_amf_black_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/chair_office_amf_black_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-chair-office-fabric-manager-a01",
+  "id": "nvidia-chair-office-fabric-manager-a01",
+  "name": "Chair office fabric manager a01",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/chair_office_fabric_manager_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/chair_office_fabric_manager_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
   "uid": "kaykit:furniture-bits-chair_stool",
   "id": "furniture-bits-chair_stool",
   "name": "chair stool",
@@ -352,6 +1169,101 @@
   "download_url": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/chair_stool_wood.gltf",
   "preview": null,
   "page": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0"
+ },
+ {
+  "uid": "simready:forgecad-chest-of-drawers",
+  "id": "forgecad-chest-of-drawers",
+  "name": "Chest of drawers",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "ForgeCAD/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/ForgeCAD/simready-assets/resolve/0573053fa2c9174ca2a4678a462ec4dfd3035d59/chest_of_drawers/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/ForgeCAD/simready-assets/tree/0573053fa2c9174ca2a4678a462ec4dfd3035d59/chest_of_drawers",
+  "tags": [
+   "openusd",
+   "simready",
+   "ForgeCAD/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-children-table-d58133c9",
+  "id": "physicl-children-table-d58133c9",
+  "name": "Children table d58133c9",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/children_table_d58133c9/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/children_table_d58133c9",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:style3d-ai-coat-rack-0002",
+  "id": "style3d-ai-coat-rack-0002",
+  "name": "Coat rack 0002",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "Style3D-AI/Style3D_Household (via NVIDIA SimReady Central)",
+  "license": "CC BY-NC 2.0 (non-komersial)",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/Style3D-AI/Style3D_Household/resolve/1428a23adf5cba7176c44205f0a99d2eb0b24c3f/coat_rack_0002/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/Style3D-AI/Style3D_Household/tree/1428a23adf5cba7176c44205f0a99d2eb0b24c3f/coat_rack_0002",
+  "tags": [
+   "openusd",
+   "simready",
+   "Style3D-AI/Style3D_Household"
+  ]
+ },
+ {
+  "uid": "simready:allsides-coat-rack-4jramu6h5m",
+  "id": "allsides-coat-rack-4jramu6h5m",
+  "name": "Coat rack 4 JRAMU6 H5 M",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "ALLSIDES/simready-scanned-objects (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/ALLSIDES/simready-scanned-objects/resolve/507a6484962a136fcc1356ea9c523e815de19661/coat_rack_4JRAMU6H5M/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/ALLSIDES/simready-scanned-objects/tree/507a6484962a136fcc1356ea9c523e815de19661/coat_rack_4JRAMU6H5M",
+  "tags": [
+   "openusd",
+   "simready",
+   "ALLSIDES/simready-scanned-objects"
+  ]
+ },
+ {
+  "uid": "simready:physicl-corner-reception-desk-738a4e5a",
+  "id": "physicl-corner-reception-desk-738a4e5a",
+  "name": "Corner reception desk 738a4e5a",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/corner_reception_desk_738a4e5a/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/corner_reception_desk_738a4e5a",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
  },
  {
   "uid": "kaykit:furniture-bits-couch",
@@ -382,6 +1294,804 @@
   "page": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0"
  },
  {
+  "uid": "simready:nvidia-decor-placemat-table-woven-a01",
+  "id": "nvidia-decor-placemat-table-woven-a01",
+  "name": "Decor place Mat table woven a01",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/21b045a878e13d4ca922f0f8ebc2ff1e84bb06d4/decor_placeMat_table_woven_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/21b045a878e13d4ca922f0f8ebc2ff1e84bb06d4/decor_placeMat_table_woven_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:style3d-ai-desk-0001",
+  "id": "style3d-ai-desk-0001",
+  "name": "Desk 0001",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "Style3D-AI/Style3D_Household (via NVIDIA SimReady Central)",
+  "license": "CC BY-NC 2.0 (non-komersial)",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/Style3D-AI/Style3D_Household/resolve/1428a23adf5cba7176c44205f0a99d2eb0b24c3f/desk_0001/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/Style3D-AI/Style3D_Household/tree/1428a23adf5cba7176c44205f0a99d2eb0b24c3f/desk_0001",
+  "tags": [
+   "openusd",
+   "simready",
+   "Style3D-AI/Style3D_Household"
+  ]
+ },
+ {
+  "uid": "simready:physicl-desk-08c780bf",
+  "id": "physicl-desk-08c780bf",
+  "name": "Desk 08c780bf",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/desk_08c780bf/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/desk_08c780bf",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-desk-50c9b09a",
+  "id": "physicl-desk-50c9b09a",
+  "name": "Desk 50c9b09a",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/desk_50c9b09a/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/desk_50c9b09a",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-desk-645fc7b1",
+  "id": "physicl-desk-645fc7b1",
+  "name": "Desk 645fc7b1",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/desk_645fc7b1/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/desk_645fc7b1",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-desk-72c7f8bf",
+  "id": "physicl-desk-72c7f8bf",
+  "name": "Desk 72c7f8bf",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/desk_72c7f8bf/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/desk_72c7f8bf",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-desk-85a8998b",
+  "id": "physicl-desk-85a8998b",
+  "name": "Desk 85a8998b",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/desk_85a8998b/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/desk_85a8998b",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-desk-a01",
+  "id": "nvidia-desk-a01",
+  "name": "Desk a01",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/desk_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/desk_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-desk-ab57148f",
+  "id": "physicl-desk-ab57148f",
+  "name": "Desk ab57148f",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/desk_ab57148f/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/desk_ab57148f",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:projectsim-desk-divider-screen",
+  "id": "projectsim-desk-divider-screen",
+  "name": "Desk divider screen",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "projectsim/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/projectsim/simready-assets/resolve/aa8609753814e0e8bf8661a536e9a405a13c359b/desk_divider_screen/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/projectsim/simready-assets/tree/aa8609753814e0e8bf8661a536e9a405a13c359b/desk_divider_screen",
+  "tags": [
+   "openusd",
+   "simready",
+   "projectsim/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:forgecad-desk-lamp",
+  "id": "forgecad-desk-lamp",
+  "name": "Desk lamp",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "ForgeCAD/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/ForgeCAD/simready-assets/resolve/0573053fa2c9174ca2a4678a462ec4dfd3035d59/desk_lamp/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/ForgeCAD/simready-assets/tree/0573053fa2c9174ca2a4678a462ec4dfd3035d59/desk_lamp",
+  "tags": [
+   "openusd",
+   "simready",
+   "ForgeCAD/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:projectsim-desk-lamp",
+  "id": "projectsim-desk-lamp",
+  "name": "Desk lamp",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "projectsim/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/projectsim/simready-assets/resolve/97aba880628d4e6b5ff1845901f27d2a60e57f00/desk_lamp/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/projectsim/simready-assets/tree/97aba880628d4e6b5ff1845901f27d2a60e57f00/desk_lamp",
+  "tags": [
+   "openusd",
+   "simready",
+   "projectsim/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:style3d-ai-desk-organizer-0010",
+  "id": "style3d-ai-desk-organizer-0010",
+  "name": "Desk organizer 0010",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "Style3D-AI/Style3D_Household (via NVIDIA SimReady Central)",
+  "license": "CC BY-NC 2.0 (non-komersial)",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/Style3D-AI/Style3D_Household/resolve/1428a23adf5cba7176c44205f0a99d2eb0b24c3f/desk_organizer_0010/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/Style3D-AI/Style3D_Household/tree/1428a23adf5cba7176c44205f0a99d2eb0b24c3f/desk_organizer_0010",
+  "tags": [
+   "openusd",
+   "simready",
+   "Style3D-AI/Style3D_Household"
+  ]
+ },
+ {
+  "uid": "simready:physicl-desk-organizer-06fdb8ae",
+  "id": "physicl-desk-organizer-06fdb8ae",
+  "name": "Desk organizer 06fdb8ae",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/desk_organizer_06fdb8ae/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/desk_organizer_06fdb8ae",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:forgecad-desk-phone",
+  "id": "forgecad-desk-phone",
+  "name": "Desk phone",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "ForgeCAD/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/ForgeCAD/simready-assets/resolve/4a08bc58f5ca1692364205475e927506eba1c5ec/desk_phone/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/ForgeCAD/simready-assets/tree/4a08bc58f5ca1692364205475e927506eba1c5ec/desk_phone",
+  "tags": [
+   "openusd",
+   "simready",
+   "ForgeCAD/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:forgecad-dining-chair",
+  "id": "forgecad-dining-chair",
+  "name": "Dining chair",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "ForgeCAD/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/ForgeCAD/simready-assets/resolve/0573053fa2c9174ca2a4678a462ec4dfd3035d59/dining_chair/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/ForgeCAD/simready-assets/tree/0573053fa2c9174ca2a4678a462ec4dfd3035d59/dining_chair",
+  "tags": [
+   "openusd",
+   "simready",
+   "ForgeCAD/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:style3d-ai-dining-chair-0035",
+  "id": "style3d-ai-dining-chair-0035",
+  "name": "Dining chair 0035",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "Style3D-AI/Style3D_Household (via NVIDIA SimReady Central)",
+  "license": "CC BY-NC 2.0 (non-komersial)",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/Style3D-AI/Style3D_Household/resolve/1428a23adf5cba7176c44205f0a99d2eb0b24c3f/dining_chair_0035/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/Style3D-AI/Style3D_Household/tree/1428a23adf5cba7176c44205f0a99d2eb0b24c3f/dining_chair_0035",
+  "tags": [
+   "openusd",
+   "simready",
+   "Style3D-AI/Style3D_Household"
+  ]
+ },
+ {
+  "uid": "simready:style3d-ai-dining-table-0004",
+  "id": "style3d-ai-dining-table-0004",
+  "name": "Dining table 0004",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "Style3D-AI/Style3D_Household (via NVIDIA SimReady Central)",
+  "license": "CC BY-NC 2.0 (non-komersial)",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/Style3D-AI/Style3D_Household/resolve/1428a23adf5cba7176c44205f0a99d2eb0b24c3f/dining_table_0004/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/Style3D-AI/Style3D_Household/tree/1428a23adf5cba7176c44205f0a99d2eb0b24c3f/dining_table_0004",
+  "tags": [
+   "openusd",
+   "simready",
+   "Style3D-AI/Style3D_Household"
+  ]
+ },
+ {
+  "uid": "simready:forgecad-dish-drying-rack",
+  "id": "forgecad-dish-drying-rack",
+  "name": "Dish drying rack",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "ForgeCAD/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/ForgeCAD/simready-assets/resolve/0573053fa2c9174ca2a4678a462ec4dfd3035d59/dish_drying_rack/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/ForgeCAD/simready-assets/tree/0573053fa2c9174ca2a4678a462ec4dfd3035d59/dish_drying_rack",
+  "tags": [
+   "openusd",
+   "simready",
+   "ForgeCAD/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:style3d-ai-dish-rack-0005",
+  "id": "style3d-ai-dish-rack-0005",
+  "name": "Dish rack 0005",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "Style3D-AI/Style3D_Household (via NVIDIA SimReady Central)",
+  "license": "CC BY-NC 2.0 (non-komersial)",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/Style3D-AI/Style3D_Household/resolve/1428a23adf5cba7176c44205f0a99d2eb0b24c3f/dish_rack_0005/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/Style3D-AI/Style3D_Household/tree/1428a23adf5cba7176c44205f0a99d2eb0b24c3f/dish_rack_0005",
+  "tags": [
+   "openusd",
+   "simready",
+   "Style3D-AI/Style3D_Household"
+  ]
+ },
+ {
+  "uid": "simready:allsides-dish-rack-rhvldj6wjf",
+  "id": "allsides-dish-rack-rhvldj6wjf",
+  "name": "Dish rack RHVLDJ6 WJF",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "ALLSIDES/simready-scanned-objects (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/ALLSIDES/simready-scanned-objects/resolve/83227c7419191652b624e85a5a168739061e37a9/dish_rack_RHVLDJ6WJF/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/ALLSIDES/simready-scanned-objects/tree/83227c7419191652b624e85a5a168739061e37a9/dish_rack_RHVLDJ6WJF",
+  "tags": [
+   "openusd",
+   "simready",
+   "ALLSIDES/simready-scanned-objects"
+  ]
+ },
+ {
+  "uid": "simready:projectsim-divided-shelf-tray",
+  "id": "projectsim-divided-shelf-tray",
+  "name": "Divided shelf tray",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "projectsim/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/projectsim/simready-assets/resolve/ca5da2f502145dfbae7ca1035c50205e9317ffb2/divided_shelf_tray/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/projectsim/simready-assets/tree/ca5da2f502145dfbae7ca1035c50205e9317ffb2/divided_shelf_tray",
+  "tags": [
+   "openusd",
+   "simready",
+   "projectsim/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:style3d-ai-drawer-cabinet-0011",
+  "id": "style3d-ai-drawer-cabinet-0011",
+  "name": "Drawer cabinet 0011",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "Style3D-AI/Style3D_Household (via NVIDIA SimReady Central)",
+  "license": "CC BY-NC 2.0 (non-komersial)",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/Style3D-AI/Style3D_Household/resolve/1428a23adf5cba7176c44205f0a99d2eb0b24c3f/drawer_cabinet_0011/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/Style3D-AI/Style3D_Household/tree/1428a23adf5cba7176c44205f0a99d2eb0b24c3f/drawer_cabinet_0011",
+  "tags": [
+   "openusd",
+   "simready",
+   "Style3D-AI/Style3D_Household"
+  ]
+ },
+ {
+  "uid": "simready:style3d-ai-drying-cabinet-0028",
+  "id": "style3d-ai-drying-cabinet-0028",
+  "name": "Drying cabinet 0028",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "Style3D-AI/Style3D_Household (via NVIDIA SimReady Central)",
+  "license": "CC BY-NC 2.0 (non-komersial)",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/Style3D-AI/Style3D_Household/resolve/1428a23adf5cba7176c44205f0a99d2eb0b24c3f/drying_cabinet_0028/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/Style3D-AI/Style3D_Household/tree/1428a23adf5cba7176c44205f0a99d2eb0b24c3f/drying_cabinet_0028",
+  "tags": [
+   "openusd",
+   "simready",
+   "Style3D-AI/Style3D_Household"
+  ]
+ },
+ {
+  "uid": "simready:style3d-ai-drying-rack-0008",
+  "id": "style3d-ai-drying-rack-0008",
+  "name": "Drying rack 0008",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "Style3D-AI/Style3D_Household (via NVIDIA SimReady Central)",
+  "license": "CC BY-NC 2.0 (non-komersial)",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/Style3D-AI/Style3D_Household/resolve/1428a23adf5cba7176c44205f0a99d2eb0b24c3f/drying_rack_0008/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/Style3D-AI/Style3D_Household/tree/1428a23adf5cba7176c44205f0a99d2eb0b24c3f/drying_rack_0008",
+  "tags": [
+   "openusd",
+   "simready",
+   "Style3D-AI/Style3D_Household"
+  ]
+ },
+ {
+  "uid": "simready:physicl-dumbbell-rack-022acd63",
+  "id": "physicl-dumbbell-rack-022acd63",
+  "name": "Dumbbell rack 022acd63",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/dumbbell_rack_022acd63/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/dumbbell_rack_022acd63",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-dumbbell-rack-169fc82e",
+  "id": "physicl-dumbbell-rack-169fc82e",
+  "name": "Dumbbell rack 169fc82e",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/dumbbell_rack_169fc82e/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/dumbbell_rack_169fc82e",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-dumbbell-rack-4c42747a",
+  "id": "physicl-dumbbell-rack-4c42747a",
+  "name": "Dumbbell rack 4c42747a",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/dumbbell_rack_4c42747a/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/dumbbell_rack_4c42747a",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-dumbbell-rack-62d57c1e",
+  "id": "physicl-dumbbell-rack-62d57c1e",
+  "name": "Dumbbell rack 62d57c1e",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/dumbbell_rack_62d57c1e/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/dumbbell_rack_62d57c1e",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-dumbbell-rack-70570450",
+  "id": "physicl-dumbbell-rack-70570450",
+  "name": "Dumbbell rack 70570450",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/dumbbell_rack_70570450/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/dumbbell_rack_70570450",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-dumbbell-rack-b40f49d8",
+  "id": "physicl-dumbbell-rack-b40f49d8",
+  "name": "Dumbbell rack b40f49d8",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/dumbbell_rack_b40f49d8/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/dumbbell_rack_b40f49d8",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-dumbbell-rack-b8ae4ba5",
+  "id": "physicl-dumbbell-rack-b8ae4ba5",
+  "name": "Dumbbell rack b8ae4ba5",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/dumbbell_rack_b8ae4ba5/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/dumbbell_rack_b8ae4ba5",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-dumbbell-rack-f049f4e3",
+  "id": "physicl-dumbbell-rack-f049f4e3",
+  "name": "Dumbbell rack f049f4e3",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/dumbbell_rack_f049f4e3/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/dumbbell_rack_f049f4e3",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-equipment-lifttable-scissormobile-a01",
+  "id": "nvidia-equipment-lifttable-scissormobile-a01",
+  "name": "Equipment lift Table scissor Mobile a01",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/equipment_liftTable_scissorMobile_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/equipment_liftTable_scissorMobile_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-equipment-rolling-service-cabinet-e01",
+  "id": "nvidia-equipment-rolling-service-cabinet-e01",
+  "name": "Equipment rolling service cabinet e01",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/equipment_rolling_service_cabinet_e01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/equipment_rolling_service_cabinet_e01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-equipment-rolling-tool-cabinet-a01",
+  "id": "nvidia-equipment-rolling-tool-cabinet-a01",
+  "name": "Equipment rolling tool cabinet a01",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/equipment_rolling_tool_cabinet_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/equipment_rolling_tool_cabinet_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-equipment-rolling-tool-cabinet-heavyduty-b01",
+  "id": "nvidia-equipment-rolling-tool-cabinet-heavyduty-b01",
+  "name": "Equipment rolling tool cabinet heavy Duty b01",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/equipment_rolling_tool_cabinet_heavyDuty_b01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/equipment_rolling_tool_cabinet_heavyDuty_b01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-equipment-rolling-tool-chest-cabinet-combo-d01",
+  "id": "nvidia-equipment-rolling-tool-chest-cabinet-combo-d01",
+  "name": "Equipment rolling tool chest cabinet combo d01",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/equipment_rolling_tool_chest_cabinet_combo_d01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/equipment_rolling_tool_chest_cabinet_combo_d01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-equipment-rolling-workstation-cabinet-c01",
+  "id": "nvidia-equipment-rolling-workstation-cabinet-c01",
+  "name": "Equipment rolling workstation cabinet c01",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/equipment_rolling_workstation_cabinet_c01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/equipment_rolling_workstation_cabinet_c01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-exam-table-7ba993e4",
+  "id": "physicl-exam-table-7ba993e4",
+  "name": "Exam table 7ba993e4",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/exam_table_7ba993e4/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/exam_table_7ba993e4",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-exam-table-9578858b",
+  "id": "physicl-exam-table-9578858b",
+  "name": "Exam table 9578858b",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/exam_table_9578858b/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/exam_table_9578858b",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-exam-table-d875cd1f",
+  "id": "physicl-exam-table-d875cd1f",
+  "name": "Exam table d875cd1f",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/exam_table_d875cd1f/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/exam_table_d875cd1f",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
   "uid": "pandhu:filing_cabinet",
   "id": "filing_cabinet",
   "name": "Filing cabinet",
@@ -407,6 +2117,576 @@
   "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/filing_cabinet_hero_{size}.glb"
  },
  {
+  "uid": "simready:nvidia-fireprotection-spillkit-cabinet-wheeled-a01",
+  "id": "nvidia-fireprotection-spillkit-cabinet-wheeled-a01",
+  "name": "Fire Protection spill Kit cabinet wheeled a01",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/fireProtection_spillKit_cabinet_wheeled_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/fireProtection_spillKit_cabinet_wheeled_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-fixture-cabinet-a01",
+  "id": "nvidia-fixture-cabinet-a01",
+  "name": "Fixture cabinet a01",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/fixture_cabinet_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/fixture_cabinet_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-fixture-cabinet-b01",
+  "id": "nvidia-fixture-cabinet-b01",
+  "name": "Fixture cabinet b01",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/fixture_cabinet_b01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/fixture_cabinet_b01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-fixture-cabinet-d01",
+  "id": "nvidia-fixture-cabinet-d01",
+  "name": "Fixture cabinet d01",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/fixture_cabinet_d01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/fixture_cabinet_d01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-fixture-cabinet-pantry-a01",
+  "id": "nvidia-fixture-cabinet-pantry-a01",
+  "name": "Fixture cabinet pantry a01",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/21b045a878e13d4ca922f0f8ebc2ff1e84bb06d4/fixture_cabinet_pantry_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/21b045a878e13d4ca922f0f8ebc2ff1e84bb06d4/fixture_cabinet_pantry_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-fixture-cabinet-single-a01",
+  "id": "nvidia-fixture-cabinet-single-a01",
+  "name": "Fixture cabinet single a01",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/21b045a878e13d4ca922f0f8ebc2ff1e84bb06d4/fixture_cabinet_single_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/21b045a878e13d4ca922f0f8ebc2ff1e84bb06d4/fixture_cabinet_single_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-fixture-cabinet-top-a01",
+  "id": "nvidia-fixture-cabinet-top-a01",
+  "name": "Fixture cabinet top a01",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/21b045a878e13d4ca922f0f8ebc2ff1e84bb06d4/fixture_cabinet_top_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/21b045a878e13d4ca922f0f8ebc2ff1e84bb06d4/fixture_cabinet_top_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-fixture-cabinet-top-a02",
+  "id": "nvidia-fixture-cabinet-top-a02",
+  "name": "Fixture cabinet top a02",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/21b045a878e13d4ca922f0f8ebc2ff1e84bb06d4/fixture_cabinet_top_a02/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/21b045a878e13d4ca922f0f8ebc2ff1e84bb06d4/fixture_cabinet_top_a02",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-fixture-cabinet-top-a03",
+  "id": "nvidia-fixture-cabinet-top-a03",
+  "name": "Fixture cabinet top a03",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/21b045a878e13d4ca922f0f8ebc2ff1e84bb06d4/fixture_cabinet_top_a03/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/21b045a878e13d4ca922f0f8ebc2ff1e84bb06d4/fixture_cabinet_top_a03",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-floating-shelf-4399ce9c",
+  "id": "physicl-floating-shelf-4399ce9c",
+  "name": "Floating shelf 4399ce9c",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/floating_shelf_4399ce9c/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/floating_shelf_4399ce9c",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:projectsim-folding-bed-cradle",
+  "id": "projectsim-folding-bed-cradle",
+  "name": "Folding bed cradle",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "projectsim/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/projectsim/simready-assets/resolve/00df61f5cd6c5b7430307506983c694006dd3400/folding_bed_cradle/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/projectsim/simready-assets/tree/00df61f5cd6c5b7430307506983c694006dd3400/folding_bed_cradle",
+  "tags": [
+   "openusd",
+   "simready",
+   "projectsim/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:m-xr-folding-chair-1b7b6e7d",
+  "id": "m-xr-folding-chair-1b7b6e7d",
+  "name": "Folding chair",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "M-XR/marso-simready (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/M-XR/marso-simready/resolve/1b7b6e7da9c26abced38f66fa01b33deecb498d8/folding_chair/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/M-XR/marso-simready/tree/1b7b6e7da9c26abced38f66fa01b33deecb498d8/folding_chair",
+  "tags": [
+   "openusd",
+   "simready",
+   "M-XR/marso-simready"
+  ]
+ },
+ {
+  "uid": "simready:m-xr-folding-chair-0bf9664a",
+  "id": "m-xr-folding-chair-0bf9664a",
+  "name": "Folding chair",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "M-XR/marso-simready (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/M-XR/marso-simready/resolve/0bf9664adf0f7fdaace26c3e36a518eaac16fc38/folding_chair/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/M-XR/marso-simready/tree/0bf9664adf0f7fdaace26c3e36a518eaac16fc38/folding_chair",
+  "tags": [
+   "openusd",
+   "simready",
+   "M-XR/marso-simready"
+  ]
+ },
+ {
+  "uid": "simready:projectsim-folding-dish-rack",
+  "id": "projectsim-folding-dish-rack",
+  "name": "Folding dish rack",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "projectsim/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/projectsim/simready-assets/resolve/c980bea3bef5d0bb1afbf5cf5583b56504d5fb84/folding_dish_rack/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/projectsim/simready-assets/tree/c980bea3bef5d0bb1afbf5cf5583b56504d5fb84/folding_dish_rack",
+  "tags": [
+   "openusd",
+   "simready",
+   "projectsim/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:projectsim-folding-lap-desk",
+  "id": "projectsim-folding-lap-desk",
+  "name": "Folding lap desk",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "projectsim/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/projectsim/simready-assets/resolve/00df61f5cd6c5b7430307506983c694006dd3400/folding_lap_desk/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/projectsim/simready-assets/tree/00df61f5cd6c5b7430307506983c694006dd3400/folding_lap_desk",
+  "tags": [
+   "openusd",
+   "simready",
+   "projectsim/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:projectsim-folding-step-stool",
+  "id": "projectsim-folding-step-stool",
+  "name": "Folding step stool",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "projectsim/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/projectsim/simready-assets/resolve/c980bea3bef5d0bb1afbf5cf5583b56504d5fb84/folding_step_stool/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/projectsim/simready-assets/tree/c980bea3bef5d0bb1afbf5cf5583b56504d5fb84/folding_step_stool",
+  "tags": [
+   "openusd",
+   "simready",
+   "projectsim/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-furniture-coffeetable-a01",
+  "id": "nvidia-furniture-coffeetable-a01",
+  "name": "Furniture coffee Table a01",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/21b045a878e13d4ca922f0f8ebc2ff1e84bb06d4/furniture_coffeeTable_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/21b045a878e13d4ca922f0f8ebc2ff1e84bb06d4/furniture_coffeeTable_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-furniture-stool-wooden-old-a01",
+  "id": "nvidia-furniture-stool-wooden-old-a01",
+  "name": "Furniture stool wooden old a01",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/21b045a878e13d4ca922f0f8ebc2ff1e84bb06d4/furniture_stool_wooden_old_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/21b045a878e13d4ca922f0f8ebc2ff1e84bb06d4/furniture_stool_wooden_old_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-furniture-table-coffee-low-a01",
+  "id": "nvidia-furniture-table-coffee-low-a01",
+  "name": "Furniture table coffee low a01",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/furniture_table_coffee_low_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/furniture_table_coffee_low_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-game-table-1404deb1",
+  "id": "physicl-game-table-1404deb1",
+  "name": "Game table 1404deb1",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/game_table_1404deb1/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/game_table_1404deb1",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-game-table-4808b739",
+  "id": "physicl-game-table-4808b739",
+  "name": "Game table 4808b739",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/game_table_4808b739/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/game_table_4808b739",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-game-table-71220d73",
+  "id": "physicl-game-table-71220d73",
+  "name": "Game table 71220d73",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/game_table_71220d73/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/game_table_71220d73",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-game-table-7670792e",
+  "id": "physicl-game-table-7670792e",
+  "name": "Game table 7670792e",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/game_table_7670792e/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/game_table_7670792e",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-game-table-91102057",
+  "id": "physicl-game-table-91102057",
+  "name": "Game table 91102057",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/game_table_91102057/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/game_table_91102057",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-game-table-ad36f503",
+  "id": "physicl-game-table-ad36f503",
+  "name": "Game table ad36f503",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/game_table_ad36f503/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/game_table_ad36f503",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-game-table-e98bf4b0",
+  "id": "physicl-game-table-e98bf4b0",
+  "name": "Game table e98bf4b0",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/game_table_e98bf4b0/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/game_table_e98bf4b0",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-game-table-ffd3f7cb",
+  "id": "physicl-game-table-ffd3f7cb",
+  "name": "Game table ffd3f7cb",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/game_table_ffd3f7cb/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/game_table_ffd3f7cb",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:forgecad-gas-lift-bar-stool",
+  "id": "forgecad-gas-lift-bar-stool",
+  "name": "Gas lift bar stool",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "ForgeCAD/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/ForgeCAD/simready-assets/resolve/3c374dbb671ffcbe8681f9e3e02ab6ff2842548e/gas_lift_bar_stool/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/ForgeCAD/simready-assets/tree/3c374dbb671ffcbe8681f9e3e02ab6ff2842548e/gas_lift_bar_stool",
+  "tags": [
+   "openusd",
+   "simready",
+   "ForgeCAD/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:forgecad-gondola-shelf",
+  "id": "forgecad-gondola-shelf",
+  "name": "Gondola shelf",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "ForgeCAD/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/ForgeCAD/simready-assets/resolve/13cffa7f9de2ce597e110b97d07c49e7e31e3cc0/gondola_shelf/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/ForgeCAD/simready-assets/tree/13cffa7f9de2ce597e110b97d07c49e7e31e3cc0/gondola_shelf",
+  "tags": [
+   "openusd",
+   "simready",
+   "ForgeCAD/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:ndotlight-industrial-cabinet",
+  "id": "ndotlight-industrial-cabinet",
+  "name": "Industrial cabinet",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "NdotLight/SimReady_Assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/NdotLight/SimReady_Assets/resolve/41679be3c869a13d673d30aaa1ced88b3dbc4fc2/industrial_cabinet/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/NdotLight/SimReady_Assets/tree/41679be3c869a13d673d30aaa1ced88b3dbc4fc2/industrial_cabinet",
+  "tags": [
+   "openusd",
+   "simready",
+   "NdotLight/SimReady_Assets"
+  ]
+ },
+ {
   "uid": "chalidade:kasur-busa",
   "id": "kasur-busa",
   "name": "Kasur busa dan bantal",
@@ -421,6 +2701,44 @@
   "page": "https://3d.covatom.com/#kasur-busa",
   "controller_class": "Furniture",
   "module": "src/furniture.js"
+ },
+ {
+  "uid": "simready:forgecad-kitchen-base-cabinet",
+  "id": "forgecad-kitchen-base-cabinet",
+  "name": "Kitchen base cabinet",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "ForgeCAD/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/ForgeCAD/simready-assets/resolve/0573053fa2c9174ca2a4678a462ec4dfd3035d59/kitchen_base_cabinet/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/ForgeCAD/simready-assets/tree/0573053fa2c9174ca2a4678a462ec4dfd3035d59/kitchen_base_cabinet",
+  "tags": [
+   "openusd",
+   "simready",
+   "ForgeCAD/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:forgecad-kitchen-wall-cabinet",
+  "id": "forgecad-kitchen-wall-cabinet",
+  "name": "Kitchen wall cabinet",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "ForgeCAD/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/ForgeCAD/simready-assets/resolve/0573053fa2c9174ca2a4678a462ec4dfd3035d59/kitchen_wall_cabinet/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/ForgeCAD/simready-assets/tree/0573053fa2c9174ca2a4678a462ec4dfd3035d59/kitchen_wall_cabinet",
+  "tags": [
+   "openusd",
+   "simready",
+   "ForgeCAD/simready-assets"
+  ]
  },
  {
   "uid": "chalidade:kursi-goyang",
@@ -455,6 +2773,25 @@
   "module": "src/furniture.js"
  },
  {
+  "uid": "simready:kursi-lipat",
+  "id": "kursi-lipat",
+  "name": "Kursi lipat",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "projectsim/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": 2497732,
+  "download_url": "https://huggingface.co/datasets/projectsim/simready-assets/resolve/c980bea3bef5d0bb1afbf5cf5583b56504d5fb84/folding_chair/simready_usd/folding_chair.usd",
+  "preview": "https://huggingface.co/datasets/projectsim/simready-assets/resolve/c980bea3bef5d0bb1afbf5cf5583b56504d5fb84/folding_chair/simready_usd/.thumbs/256x256/folding_chair.usd.png",
+  "page": "https://huggingface.co/datasets/projectsim/simready-assets/blob/c980bea3bef5d0bb1afbf5cf5583b56504d5fb84/folding_chair/simready_usd/folding_chair.usd",
+  "tags": [
+   "openusd",
+   "simready",
+   "projectsim/simready-assets"
+  ]
+ },
+ {
   "uid": "chalidade:bangku-kayu",
   "id": "bangku-kayu",
   "name": "Kursi panjang kayu",
@@ -485,6 +2822,101 @@
   "page": "https://3d.covatom.com/#kursi-plastik",
   "controller_class": "Furniture",
   "module": "src/furniture.js"
+ },
+ {
+  "uid": "simready:rigyd-lab-conical-tubes-rack",
+  "id": "rigyd-lab-conical-tubes-rack",
+  "name": "Lab conical tubes rack",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "rigyd/simready-manipulation-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/rigyd/simready-manipulation-assets/resolve/ecd01d998fc20c0f5aa10baf7b53527c1b726c69/lab_conical_tubes_rack/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/rigyd/simready-manipulation-assets/tree/ecd01d998fc20c0f5aa10baf7b53527c1b726c69/lab_conical_tubes_rack",
+  "tags": [
+   "openusd",
+   "simready",
+   "rigyd/simready-manipulation-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-labware-cabinet-a01",
+  "id": "nvidia-labware-cabinet-a01",
+  "name": "Labware cabinet a01",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/21b045a878e13d4ca922f0f8ebc2ff1e84bb06d4/labware_cabinet_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/21b045a878e13d4ca922f0f8ebc2ff1e84bb06d4/labware_cabinet_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-labware-tableclosed-a01",
+  "id": "nvidia-labware-tableclosed-a01",
+  "name": "Labware table Closed a01",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/21b045a878e13d4ca922f0f8ebc2ff1e84bb06d4/labware_tableClosed_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/21b045a878e13d4ca922f0f8ebc2ff1e84bb06d4/labware_tableClosed_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-labware-table-seattle-a01",
+  "id": "nvidia-labware-table-seattle-a01",
+  "name": "Labware table seattle a01",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/21b045a878e13d4ca922f0f8ebc2ff1e84bb06d4/labware_table_seattle_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/21b045a878e13d4ca922f0f8ebc2ff1e84bb06d4/labware_table_seattle_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-labware-table-thorlabs-a01",
+  "id": "nvidia-labware-table-thorlabs-a01",
+  "name": "Labware table thorlabs a01",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/21b045a878e13d4ca922f0f8ebc2ff1e84bb06d4/labware_table_thorlabs_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/21b045a878e13d4ca922f0f8ebc2ff1e84bb06d4/labware_table_thorlabs_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
  },
  {
   "uid": "kaykit:furniture-bits-lamp_standing",
@@ -540,6 +2972,44 @@
   "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/meeting_table_hero_{size}.glb"
  },
  {
+  "uid": "simready:physicl-meeting-table-6a40bf00",
+  "id": "physicl-meeting-table-6a40bf00",
+  "name": "Meeting table 6a40bf00",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/meeting_table_6a40bf00/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/meeting_table_6a40bf00",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:meja-kayu-gelap",
+  "id": "meja-kayu-gelap",
+  "name": "Meja kayu gelap rangka logam",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "projectsim/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": 1348532,
+  "download_url": "https://huggingface.co/datasets/projectsim/simready-assets/resolve/00df61f5cd6c5b7430307506983c694006dd3400/table_dark_wood_metal_frame/simready_usd/table_dark_wood_metal_frame.usd",
+  "preview": "https://huggingface.co/datasets/projectsim/simready-assets/resolve/00df61f5cd6c5b7430307506983c694006dd3400/table_dark_wood_metal_frame/simready_usd/.thumbs/256x256/table_dark_wood_metal_frame.usd.png",
+  "page": "https://huggingface.co/datasets/projectsim/simready-assets/blob/00df61f5cd6c5b7430307506983c694006dd3400/table_dark_wood_metal_frame/simready_usd/table_dark_wood_metal_frame.usd",
+  "tags": [
+   "openusd",
+   "simready",
+   "projectsim/simready-assets"
+  ]
+ },
+ {
   "uid": "pandhu:office_chair",
   "id": "office_chair",
   "name": "Office chair",
@@ -563,6 +3033,25 @@
    "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/furniture/office_chair/office_chair_lod2.glb"
   ],
   "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/office_chair_hero_{size}.glb"
+ },
+ {
+  "uid": "simready:ndotlight-office-chair",
+  "id": "ndotlight-office-chair",
+  "name": "Office chair",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "NdotLight/SimReady_Assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/NdotLight/SimReady_Assets/resolve/ab175327f5dd004c9ddb88662ebc5db38977f8aa/office_chair/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/NdotLight/SimReady_Assets/tree/ab175327f5dd004c9ddb88662ebc5db38977f8aa/office_chair",
+  "tags": [
+   "openusd",
+   "simready",
+   "NdotLight/SimReady_Assets"
+  ]
  },
  {
   "uid": "pandhu:office_desk",
@@ -755,6 +3244,25 @@
   "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/plastic_chair_hero_{size}.glb"
  },
  {
+  "uid": "simready:projectsim-plastic-shelf-bin",
+  "id": "projectsim-plastic-shelf-bin",
+  "name": "Plastic shelf bin",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "projectsim/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/projectsim/simready-assets/resolve/4b6bc510f461ee6811296d3ca7b907d0582f7f29/plastic_shelf_bin/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/projectsim/simready-assets/tree/4b6bc510f461ee6811296d3ca7b907d0582f7f29/plastic_shelf_bin",
+  "tags": [
+   "openusd",
+   "simready",
+   "projectsim/simready-assets"
+  ]
+ },
+ {
   "uid": "pandhu:plastic_stool",
   "id": "plastic_stool",
   "name": "Plastic stool",
@@ -778,6 +3286,671 @@
    "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/furniture/plastic_stool/plastic_stool_lod2.glb"
   ],
   "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/plastic_stool_hero_{size}.glb"
+ },
+ {
+  "uid": "simready:nvidia-rack-bulk-storage-a03",
+  "id": "nvidia-rack-bulk-storage-a03",
+  "name": "Rack bulk storage a03",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/rack_bulk_storage_a03/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/rack_bulk_storage_a03",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-rack-composition-a04",
+  "id": "nvidia-rack-composition-a04",
+  "name": "Rack composition a04",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/rack_composition_a04/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/rack_composition_a04",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-rack-composition-a05",
+  "id": "nvidia-rack-composition-a05",
+  "name": "Rack composition a05",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/rack_composition_a05/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/rack_composition_a05",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-rack-composition-a06",
+  "id": "nvidia-rack-composition-a06",
+  "name": "Rack composition a06",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/rack_composition_a06/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/rack_composition_a06",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-rack-composition-a08",
+  "id": "nvidia-rack-composition-a08",
+  "name": "Rack composition a08",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/rack_composition_a08/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/rack_composition_a08",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-rack-composition-a20",
+  "id": "nvidia-rack-composition-a20",
+  "name": "Rack composition a20",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/rack_composition_a20/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/rack_composition_a20",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-rack-composition-l03",
+  "id": "nvidia-rack-composition-l03",
+  "name": "Rack composition l03",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/rack_composition_l03/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/rack_composition_l03",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-rack-composition-l04",
+  "id": "nvidia-rack-composition-l04",
+  "name": "Rack composition l04",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/rack_composition_l04/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/rack_composition_l04",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-rack-composition-l05",
+  "id": "nvidia-rack-composition-l05",
+  "name": "Rack composition l05",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/rack_composition_l05/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/rack_composition_l05",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-rack-composition-l06",
+  "id": "nvidia-rack-composition-l06",
+  "name": "Rack composition l06",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/rack_composition_l06/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/rack_composition_l06",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-rack-composition-l07",
+  "id": "nvidia-rack-composition-l07",
+  "name": "Rack composition l07",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/rack_composition_l07/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/rack_composition_l07",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-rack-composition-l08",
+  "id": "nvidia-rack-composition-l08",
+  "name": "Rack composition l08",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/rack_composition_l08/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/rack_composition_l08",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-rack-composition-l09",
+  "id": "nvidia-rack-composition-l09",
+  "name": "Rack composition l09",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/rack_composition_l09/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/rack_composition_l09",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-rack-composition-l10",
+  "id": "nvidia-rack-composition-l10",
+  "name": "Rack composition l10",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/rack_composition_l10/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/rack_composition_l10",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-rack-f04",
+  "id": "nvidia-rack-f04",
+  "name": "Rack f04",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/rack_f04/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/rack_f04",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-rack-f10",
+  "id": "nvidia-rack-f10",
+  "name": "Rack f10",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/rack_f10/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/rack_f10",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-rack-h3m-s01",
+  "id": "nvidia-rack-h3m-s01",
+  "name": "Rack h3m s01",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/rack_h3m_s01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/rack_h3m_s01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-rack-h3m-s02",
+  "id": "nvidia-rack-h3m-s02",
+  "name": "Rack h3m s02",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/rack_h3m_s02/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/rack_h3m_s02",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-rack-l16",
+  "id": "nvidia-rack-l16",
+  "name": "Rack l16",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/rack_l16/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/rack_l16",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-rack-large-empty-a02",
+  "id": "nvidia-rack-large-empty-a02",
+  "name": "Rack large empty a02",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/rack_large_empty_a02/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/rack_large_empty_a02",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:rak-gudang-besar",
+  "id": "rak-gudang-besar",
+  "name": "Rak gudang besar",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": 25823,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/rack_large_empty_a01/simready_usd/sm_rack_large_empty_a01_01.usd",
+  "preview": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/rack_large_empty_a01/simready_usd/.thumbs/256x256/sm_rack_large_empty_a01_01.usd.png",
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/blob/653d91e182011f357cf1644013cc94ddf194d349/rack_large_empty_a01/simready_usd/sm_rack_large_empty_a01_01.usd",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:rak-gudang-panjang",
+  "id": "rak-gudang-panjang",
+  "name": "Rak gudang panjang",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": 25811,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/rack_long_empty_a01/simready_usd/sm_rack_long_empty_a01_01.usd",
+  "preview": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/rack_long_empty_a01/simready_usd/.thumbs/256x256/sm_rack_long_empty_a01_01.usd.png",
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/blob/653d91e182011f357cf1644013cc94ddf194d349/rack_long_empty_a01/simready_usd/sm_rack_long_empty_a01_01.usd",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:rak-penyimpanan-1",
+  "id": "rak-penyimpanan-1",
+  "name": "Rak penyimpanan 1",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": 22776,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/storage_shelf_basic_a01/simready_usd/sm_storage_shelf_basic_a01_01.usd",
+  "preview": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/storage_shelf_basic_a01/simready_usd/.thumbs/256x256/sm_storage_shelf_basic_a01_01.usd.png",
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/blob/653d91e182011f357cf1644013cc94ddf194d349/storage_shelf_basic_a01/simready_usd/sm_storage_shelf_basic_a01_01.usd",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:rak-penyimpanan-2",
+  "id": "rak-penyimpanan-2",
+  "name": "Rak penyimpanan 2",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": 22918,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/storage_shelf_basic_b01/simready_usd/sm_storage_shelf_basic_b01_01.usd",
+  "preview": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/storage_shelf_basic_b01/simready_usd/.thumbs/256x256/sm_storage_shelf_basic_b01_01.usd.png",
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/blob/653d91e182011f357cf1644013cc94ddf194d349/storage_shelf_basic_b01/simready_usd/sm_storage_shelf_basic_b01_01.usd",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-reception-desk-05d7793f",
+  "id": "physicl-reception-desk-05d7793f",
+  "name": "Reception desk 05d7793f",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/reception_desk_05d7793f/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/reception_desk_05d7793f",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-reception-desk-066e3b87",
+  "id": "physicl-reception-desk-066e3b87",
+  "name": "Reception desk 066e3b87",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/reception_desk_066e3b87/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/reception_desk_066e3b87",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-reception-desk-089fa19b",
+  "id": "physicl-reception-desk-089fa19b",
+  "name": "Reception desk 089fa19b",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/reception_desk_089fa19b/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/reception_desk_089fa19b",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-reception-desk-0b3726e4",
+  "id": "physicl-reception-desk-0b3726e4",
+  "name": "Reception desk 0b3726e4",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/reception_desk_0b3726e4/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/reception_desk_0b3726e4",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-reception-desk-0b8a4e2f",
+  "id": "physicl-reception-desk-0b8a4e2f",
+  "name": "Reception desk 0b8a4e2f",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/reception_desk_0b8a4e2f/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/reception_desk_0b8a4e2f",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-reception-desk-42067e99",
+  "id": "physicl-reception-desk-42067e99",
+  "name": "Reception desk 42067e99",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/reception_desk_42067e99/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/reception_desk_42067e99",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-reception-desk-809414d5",
+  "id": "physicl-reception-desk-809414d5",
+  "name": "Reception desk 809414d5",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/reception_desk_809414d5/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/reception_desk_809414d5",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-reception-desk-82bfd3c4",
+  "id": "physicl-reception-desk-82bfd3c4",
+  "name": "Reception desk 82bfd3c4",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/reception_desk_82bfd3c4/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/reception_desk_82bfd3c4",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-reception-desk-a9c84eda",
+  "id": "physicl-reception-desk-a9c84eda",
+  "name": "Reception desk a9c84eda",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/reception_desk_a9c84eda/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/reception_desk_a9c84eda",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-reception-desk-bae5474a",
+  "id": "physicl-reception-desk-bae5474a",
+  "name": "Reception desk bae5474a",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/reception_desk_bae5474a/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/reception_desk_bae5474a",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-reception-desk-fafab139",
+  "id": "physicl-reception-desk-fafab139",
+  "name": "Reception desk fafab139",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/reception_desk_fafab139/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/reception_desk_fafab139",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
  },
  {
   "uid": "kaykit:furniture-bits-rug_oval_A",
@@ -862,6 +4035,63 @@
   "download_url": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/rug_rectangle_stripes_B.gltf",
   "preview": null,
   "page": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0"
+ },
+ {
+  "uid": "simready:nvidia-safety-firstaidcabinet-wallmounted-a01",
+  "id": "nvidia-safety-firstaidcabinet-wallmounted-a01",
+  "name": "Safety first Aid Cabinet wall Mounted a01",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/safety_firstAidCabinet_wallMounted_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/safety_firstAidCabinet_wallMounted_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-servicetool-spraygunholder-wallrack-a01",
+  "id": "nvidia-servicetool-spraygunholder-wallrack-a01",
+  "name": "Service Tool spray Gun Holder wall Rack a01",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/serviceTool_sprayGunHolder_wallRack_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/serviceTool_sprayGunHolder_wallRack_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-servicetool-spraygunstand-floorrack-a01",
+  "id": "nvidia-servicetool-spraygunstand-floorrack-a01",
+  "name": "Service Tool spray Gun Stand floor Rack a01",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/serviceTool_sprayGunStand_floorRack_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/serviceTool_sprayGunStand_floorRack_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
  },
  {
   "uid": "chalidade:perabot-dapur",
@@ -1012,6 +4242,82 @@
   "page": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0"
  },
  {
+  "uid": "simready:physicl-shelf-d23e8bd0",
+  "id": "physicl-shelf-d23e8bd0",
+  "name": "Shelf d23e8bd0",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/shelf_d23e8bd0/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/shelf_d23e8bd0",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:style3d-ai-shelving-unit-0009",
+  "id": "style3d-ai-shelving-unit-0009",
+  "name": "Shelving unit 0009",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "Style3D-AI/Style3D_Household (via NVIDIA SimReady Central)",
+  "license": "CC BY-NC 2.0 (non-komersial)",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/Style3D-AI/Style3D_Household/resolve/1428a23adf5cba7176c44205f0a99d2eb0b24c3f/shelving_unit_0009/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/Style3D-AI/Style3D_Household/tree/1428a23adf5cba7176c44205f0a99d2eb0b24c3f/shelving_unit_0009",
+  "tags": [
+   "openusd",
+   "simready",
+   "Style3D-AI/Style3D_Household"
+  ]
+ },
+ {
+  "uid": "simready:style3d-ai-side-table-0048",
+  "id": "style3d-ai-side-table-0048",
+  "name": "Side table 0048",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "Style3D-AI/Style3D_Household (via NVIDIA SimReady Central)",
+  "license": "CC BY-NC 2.0 (non-komersial)",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/Style3D-AI/Style3D_Household/resolve/1428a23adf5cba7176c44205f0a99d2eb0b24c3f/side_table_0048/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/Style3D-AI/Style3D_Household/tree/1428a23adf5cba7176c44205f0a99d2eb0b24c3f/side_table_0048",
+  "tags": [
+   "openusd",
+   "simready",
+   "Style3D-AI/Style3D_Household"
+  ]
+ },
+ {
+  "uid": "simready:physicl-sofa-5a2e0823",
+  "id": "physicl-sofa-5a2e0823",
+  "name": "Sofa 5a2e0823",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/sofa_5a2e0823/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/sofa_5a2e0823",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
   "uid": "pandhu:standing_mirror",
   "id": "standing_mirror",
   "name": "Standing mirror",
@@ -1035,6 +4341,310 @@
    "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/furniture/standing_mirror/standing_mirror_lod2.glb"
   ],
   "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/standing_mirror_hero_{size}.glb"
+ },
+ {
+  "uid": "simready:m-xr-step-stool-1b7b6e7d",
+  "id": "m-xr-step-stool-1b7b6e7d",
+  "name": "Step stool",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "M-XR/marso-simready (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/M-XR/marso-simready/resolve/1b7b6e7da9c26abced38f66fa01b33deecb498d8/step_stool/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/M-XR/marso-simready/tree/1b7b6e7da9c26abced38f66fa01b33deecb498d8/step_stool",
+  "tags": [
+   "openusd",
+   "simready",
+   "M-XR/marso-simready"
+  ]
+ },
+ {
+  "uid": "simready:m-xr-step-stool-0bf9664a",
+  "id": "m-xr-step-stool-0bf9664a",
+  "name": "Step stool",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "M-XR/marso-simready (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/M-XR/marso-simready/resolve/0bf9664adf0f7fdaace26c3e36a518eaac16fc38/step_stool/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/M-XR/marso-simready/tree/0bf9664adf0f7fdaace26c3e36a518eaac16fc38/step_stool",
+  "tags": [
+   "openusd",
+   "simready",
+   "M-XR/marso-simready"
+  ]
+ },
+ {
+  "uid": "simready:style3d-ai-stool-0020",
+  "id": "style3d-ai-stool-0020",
+  "name": "Stool 0020",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "Style3D-AI/Style3D_Household (via NVIDIA SimReady Central)",
+  "license": "CC BY-NC 2.0 (non-komersial)",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/Style3D-AI/Style3D_Household/resolve/1428a23adf5cba7176c44205f0a99d2eb0b24c3f/stool_0020/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/Style3D-AI/Style3D_Household/tree/1428a23adf5cba7176c44205f0a99d2eb0b24c3f/stool_0020",
+  "tags": [
+   "openusd",
+   "simready",
+   "Style3D-AI/Style3D_Household"
+  ]
+ },
+ {
+  "uid": "simready:physicl-stool-20ee7dc6",
+  "id": "physicl-stool-20ee7dc6",
+  "name": "Stool 20ee7dc6",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/stool_20ee7dc6/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/stool_20ee7dc6",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-stool-998e1ae7",
+  "id": "physicl-stool-998e1ae7",
+  "name": "Stool 998e1ae7",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/stool_998e1ae7/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/stool_998e1ae7",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-stool-mobile-padded-vinyl-a01",
+  "id": "nvidia-stool-mobile-padded-vinyl-a01",
+  "name": "Stool mobile padded vinyl a01",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/stool_mobile_padded_vinyl_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/stool_mobile_padded_vinyl_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:ndotlight-storage-rack",
+  "id": "ndotlight-storage-rack",
+  "name": "Storage rack",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "NdotLight/SimReady_Assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/NdotLight/SimReady_Assets/resolve/7f0a55cc48506dac21b6bbd724b93fdf78f47f54/storage_rack/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/NdotLight/SimReady_Assets/tree/7f0a55cc48506dac21b6bbd724b93fdf78f47f54/storage_rack",
+  "tags": [
+   "openusd",
+   "simready",
+   "NdotLight/SimReady_Assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-storage-shelf-basic-c01",
+  "id": "nvidia-storage-shelf-basic-c01",
+  "name": "Storage shelf basic c01",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/storage_shelf_basic_c01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/storage_shelf_basic_c01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-storagesystem-rack-heavyduty-d01",
+  "id": "nvidia-storagesystem-rack-heavyduty-d01",
+  "name": "Storage System rack heavy Duty d01",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/storageSystem_rack_heavyDuty_d01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/storageSystem_rack_heavyDuty_d01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-storagesystem-rack-heavyduty-e01",
+  "id": "nvidia-storagesystem-rack-heavyduty-e01",
+  "name": "Storage System rack heavy Duty e01",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/storageSystem_rack_heavyDuty_e01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/storageSystem_rack_heavyDuty_e01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-storagesystem-rack-heavyduty-f01",
+  "id": "nvidia-storagesystem-rack-heavyduty-f01",
+  "name": "Storage System rack heavy Duty f01",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/storageSystem_rack_heavyDuty_f01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/storageSystem_rack_heavyDuty_f01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:projectsim-swing-down-bed-rail",
+  "id": "projectsim-swing-down-bed-rail",
+  "name": "Swing down bed rail",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "projectsim/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/projectsim/simready-assets/resolve/00df61f5cd6c5b7430307506983c694006dd3400/swing_down_bed_rail/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/projectsim/simready-assets/tree/00df61f5cd6c5b7430307506983c694006dd3400/swing_down_bed_rail",
+  "tags": [
+   "openusd",
+   "simready",
+   "projectsim/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-table-b71d5018",
+  "id": "physicl-table-b71d5018",
+  "name": "Table b71d5018",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/table_b71d5018/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/table_b71d5018",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-table-deluxe-packing-a01",
+  "id": "nvidia-table-deluxe-packing-a01",
+  "name": "Table deluxe packing a01",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/table_deluxe_packing_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/table_deluxe_packing_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:projectsim-table-gray-inset-top",
+  "id": "projectsim-table-gray-inset-top",
+  "name": "Table gray inset top",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "projectsim/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/projectsim/simready-assets/resolve/00df61f5cd6c5b7430307506983c694006dd3400/table_gray_inset_top/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/projectsim/simready-assets/tree/00df61f5cd6c5b7430307506983c694006dd3400/table_gray_inset_top",
+  "tags": [
+   "openusd",
+   "simready",
+   "projectsim/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:projectsim-table-ivory-cabriole",
+  "id": "projectsim-table-ivory-cabriole",
+  "name": "Table ivory cabriole",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "projectsim/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/projectsim/simready-assets/resolve/00df61f5cd6c5b7430307506983c694006dd3400/table_ivory_cabriole/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/projectsim/simready-assets/tree/00df61f5cd6c5b7430307506983c694006dd3400/table_ivory_cabriole",
+  "tags": [
+   "openusd",
+   "simready",
+   "projectsim/simready-assets"
+  ]
  },
  {
   "uid": "kaykit:furniture-bits-table_low",
@@ -1079,6 +4689,234 @@
   "page": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0"
  },
  {
+  "uid": "simready:nvidia-table-metal-a02",
+  "id": "nvidia-table-metal-a02",
+  "name": "Table metal a02",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/table_metal_a02/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/table_metal_a02",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-table-metal-stainless-a03",
+  "id": "nvidia-table-metal-stainless-a03",
+  "name": "Table metal stainless a03",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/table_metal_stainless_a03/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/table_metal_stainless_a03",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:projectsim-table-navy-graphic-top",
+  "id": "projectsim-table-navy-graphic-top",
+  "name": "Table navy graphic top",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "projectsim/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/projectsim/simready-assets/resolve/00df61f5cd6c5b7430307506983c694006dd3400/table_navy_graphic_top/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/projectsim/simready-assets/tree/00df61f5cd6c5b7430307506983c694006dd3400/table_navy_graphic_top",
+  "tags": [
+   "openusd",
+   "simready",
+   "projectsim/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-table-packing-heavyduty-c01",
+  "id": "nvidia-table-packing-heavyduty-c01",
+  "name": "Table packing heavyduty c01",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/table_packing_heavyduty_c01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/table_packing_heavyduty_c01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-table-packing-heavyduty-c02",
+  "id": "nvidia-table-packing-heavyduty-c02",
+  "name": "Table packing heavyduty c02",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/table_packing_heavyduty_c02/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/table_packing_heavyduty_c02",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-table-sign-40779f43",
+  "id": "physicl-table-sign-40779f43",
+  "name": "Table sign 40779f43",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/table_sign_40779f43/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/table_sign_40779f43",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-table-sign-5a458ab9",
+  "id": "physicl-table-sign-5a458ab9",
+  "name": "Table sign 5a458ab9",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/table_sign_5a458ab9/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/table_sign_5a458ab9",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-table-sign-65c9a335",
+  "id": "physicl-table-sign-65c9a335",
+  "name": "Table sign 65c9a335",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/table_sign_65c9a335/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/table_sign_65c9a335",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-table-sign-967552e8",
+  "id": "physicl-table-sign-967552e8",
+  "name": "Table sign 967552e8",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/table_sign_967552e8/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/table_sign_967552e8",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-table-sign-974fd60b",
+  "id": "physicl-table-sign-974fd60b",
+  "name": "Table sign 974fd60b",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/table_sign_974fd60b/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/table_sign_974fd60b",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-table-sign-ab806b43",
+  "id": "physicl-table-sign-ab806b43",
+  "name": "Table sign ab806b43",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/table_sign_ab806b43/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/table_sign_ab806b43",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-table-sign-c3576904",
+  "id": "physicl-table-sign-c3576904",
+  "name": "Table sign c3576904",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/table_sign_c3576904/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/table_sign_c3576904",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
   "uid": "kaykit:furniture-bits-table_small",
   "id": "furniture-bits-table_small",
   "name": "table small",
@@ -1091,6 +4929,196 @@
   "download_url": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/table_small.gltf",
   "preview": null,
   "page": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0"
+ },
+ {
+  "uid": "simready:m-xr-table-tennis-racket-1b7b6e7d",
+  "id": "m-xr-table-tennis-racket-1b7b6e7d",
+  "name": "Table tennis racket",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "M-XR/marso-simready (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/M-XR/marso-simready/resolve/1b7b6e7da9c26abced38f66fa01b33deecb498d8/table_tennis_racket/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/M-XR/marso-simready/tree/1b7b6e7da9c26abced38f66fa01b33deecb498d8/table_tennis_racket",
+  "tags": [
+   "openusd",
+   "simready",
+   "M-XR/marso-simready"
+  ]
+ },
+ {
+  "uid": "simready:m-xr-table-tennis-racket-0bf9664a",
+  "id": "m-xr-table-tennis-racket-0bf9664a",
+  "name": "Table tennis racket",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "M-XR/marso-simready (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/M-XR/marso-simready/resolve/0bf9664adf0f7fdaace26c3e36a518eaac16fc38/table_tennis_racket/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/M-XR/marso-simready/tree/0bf9664adf0f7fdaace26c3e36a518eaac16fc38/table_tennis_racket",
+  "tags": [
+   "openusd",
+   "simready",
+   "M-XR/marso-simready"
+  ]
+ },
+ {
+  "uid": "simready:physicl-table-tennis-racket-16a1f40f",
+  "id": "physicl-table-tennis-racket-16a1f40f",
+  "name": "Table tennis racket 16a1f40f",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/table_tennis_racket_16a1f40f/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/table_tennis_racket_16a1f40f",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:allsides-table-tennis-racket-3bbqbk5ewt",
+  "id": "allsides-table-tennis-racket-3bbqbk5ewt",
+  "name": "Table tennis racket 3 BBQBK5 EWT",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "ALLSIDES/simready-scanned-objects (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/ALLSIDES/simready-scanned-objects/resolve/1c9bd2175cf1afe5e308a1c800fd2cd172e59e1b/table_tennis_racket_3BBQBK5EWT/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/ALLSIDES/simready-scanned-objects/tree/1c9bd2175cf1afe5e308a1c800fd2cd172e59e1b/table_tennis_racket_3BBQBK5EWT",
+  "tags": [
+   "openusd",
+   "simready",
+   "ALLSIDES/simready-scanned-objects"
+  ]
+ },
+ {
+  "uid": "simready:physicl-table-tennis-racket-921f0b7d",
+  "id": "physicl-table-tennis-racket-921f0b7d",
+  "name": "Table tennis racket 921f0b7d",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/table_tennis_racket_921f0b7d/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/table_tennis_racket_921f0b7d",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-table-tennis-racket-a2e34141",
+  "id": "physicl-table-tennis-racket-a2e34141",
+  "name": "Table tennis racket a2e34141",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/table_tennis_racket_a2e34141/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/table_tennis_racket_a2e34141",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-table-tennis-racket-baeb4b2c",
+  "id": "physicl-table-tennis-racket-baeb4b2c",
+  "name": "Table tennis racket baeb4b2c",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/table_tennis_racket_baeb4b2c/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/table_tennis_racket_baeb4b2c",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:projectsim-table-yellow-blue",
+  "id": "projectsim-table-yellow-blue",
+  "name": "Table yellow blue",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "projectsim/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/projectsim/simready-assets/resolve/00df61f5cd6c5b7430307506983c694006dd3400/table_yellow_blue/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/projectsim/simready-assets/tree/00df61f5cd6c5b7430307506983c694006dd3400/table_yellow_blue",
+  "tags": [
+   "openusd",
+   "simready",
+   "projectsim/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-tape-transportrack-a01",
+  "id": "nvidia-tape-transportrack-a01",
+  "name": "Tape transport Rack a01",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/tape_transportRack_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/tape_transportRack_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:projectsim-tilting-overbed-table",
+  "id": "projectsim-tilting-overbed-table",
+  "name": "Tilting overbed table",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "projectsim/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/projectsim/simready-assets/resolve/c980bea3bef5d0bb1afbf5cf5583b56504d5fb84/tilting_overbed_table/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/projectsim/simready-assets/tree/c980bea3bef5d0bb1afbf5cf5583b56504d5fb84/tilting_overbed_table",
+  "tags": [
+   "openusd",
+   "simready",
+   "projectsim/simready-assets"
+  ]
  },
  {
   "uid": "chalidade:tumpukan-kursi",
@@ -1107,6 +5135,63 @@
   "page": "https://3d.covatom.com/#tumpukan-kursi",
   "controller_class": "Furniture",
   "module": "src/furniture.js"
+ },
+ {
+  "uid": "simready:physicl-wall-shelf-9092fe90",
+  "id": "physicl-wall-shelf-9092fe90",
+  "name": "Wall shelf 9092fe90",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/wall_shelf_9092fe90/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/wall_shelf_9092fe90",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-warehouse-chair-office-amf-black-a01",
+  "id": "nvidia-warehouse-chair-office-amf-black-a01",
+  "name": "Warehouse chair office amf black a01",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/warehouse_chair_office_amf_black_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/warehouse_chair_office_amf_black_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-warehouse-packingtable-heavyduty-c02",
+  "id": "nvidia-warehouse-packingtable-heavyduty-c02",
+  "name": "Warehouse packing Table heavy Duty c02",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/21b045a878e13d4ca922f0f8ebc2ff1e84bb06d4/warehouse_packingTable_heavyDuty_c02/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/21b045a878e13d4ca922f0f8ebc2ff1e84bb06d4/warehouse_packingTable_heavyDuty_c02",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
  },
  {
   "uid": "pandhu:wooden_chair",
@@ -1134,6 +5219,25 @@
   "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/wooden_chair_hero_{size}.glb"
  },
  {
+  "uid": "simready:projectsim-wooden-shelving-worn",
+  "id": "projectsim-wooden-shelving-worn",
+  "name": "Wooden shelving worn",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "projectsim/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/projectsim/simready-assets/resolve/c48a2a4c8dbcfc19279b074198335c3da0392523/wooden_shelving_worn/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/projectsim/simready-assets/tree/c48a2a4c8dbcfc19279b074198335c3da0392523/wooden_shelving_worn",
+  "tags": [
+   "openusd",
+   "simready",
+   "projectsim/simready-assets"
+  ]
+ },
+ {
   "uid": "pandhu:wooden_table",
   "id": "wooden_table",
   "name": "Wooden table",
@@ -1157,5 +5261,100 @@
    "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/furniture/wooden_table/wooden_table_lod2.glb"
   ],
   "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/wooden_table_hero_{size}.glb"
+ },
+ {
+  "uid": "simready:projectsim-wooden-wall-shelf",
+  "id": "projectsim-wooden-wall-shelf",
+  "name": "Wooden wall shelf",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "projectsim/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/projectsim/simready-assets/resolve/cbf7ce16793477cfd0bf1896a3d97251a92b4159/wooden_wall_shelf/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/projectsim/simready-assets/tree/cbf7ce16793477cfd0bf1896a3d97251a92b4159/wooden_wall_shelf",
+  "tags": [
+   "openusd",
+   "simready",
+   "projectsim/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:m-xr-woven-leather-armchair-1b7b6e7d",
+  "id": "m-xr-woven-leather-armchair-1b7b6e7d",
+  "name": "Woven leather armchair",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "M-XR/marso-simready (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/M-XR/marso-simready/resolve/1b7b6e7da9c26abced38f66fa01b33deecb498d8/woven_leather_armchair/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/M-XR/marso-simready/tree/1b7b6e7da9c26abced38f66fa01b33deecb498d8/woven_leather_armchair",
+  "tags": [
+   "openusd",
+   "simready",
+   "M-XR/marso-simready"
+  ]
+ },
+ {
+  "uid": "simready:m-xr-woven-leather-armchair-0bf9664a",
+  "id": "m-xr-woven-leather-armchair-0bf9664a",
+  "name": "Woven leather armchair",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "M-XR/marso-simready (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/M-XR/marso-simready/resolve/0bf9664adf0f7fdaace26c3e36a518eaac16fc38/woven_leather_armchair/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/M-XR/marso-simready/tree/0bf9664adf0f7fdaace26c3e36a518eaac16fc38/woven_leather_armchair",
+  "tags": [
+   "openusd",
+   "simready",
+   "M-XR/marso-simready"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-xray-machine-buckytable-a01",
+  "id": "nvidia-xray-machine-buckytable-a01",
+  "name": "Xray machine bucky Table a01",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/Xray_machine_buckyTable_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/Xray_machine_buckyTable_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-xray-machine-xrayarmrack-a01",
+  "id": "nvidia-xray-machine-xrayarmrack-a01",
+  "name": "Xray machine Xray Arm Rack a01",
+  "category": "interior/furnitur",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/Xray_machine_XrayArmRack_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/Xray_machine_XrayArmRack_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
  }
 ]

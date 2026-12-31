@@ -64,6 +64,82 @@
   "module": "src/character.js"
  },
  {
+  "uid": "simready:physicl-dog-house-770ddd81",
+  "id": "physicl-dog-house-770ddd81",
+  "name": "Dog house 770ddd81",
+  "category": "hewan/peliharaan",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/dog_house_770ddd81/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/dog_house_770ddd81",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-dog-house-a5870542",
+  "id": "physicl-dog-house-a5870542",
+  "name": "Dog house a5870542",
+  "category": "hewan/peliharaan",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/dog_house_a5870542/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/dog_house_a5870542",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-dog-house-c180f3ca",
+  "id": "physicl-dog-house-c180f3ca",
+  "name": "Dog house c180f3ca",
+  "category": "hewan/peliharaan",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/dog_house_c180f3ca/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/dog_house_c180f3ca",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-handtool-wrench-dogbone-a01",
+  "id": "nvidia-handtool-wrench-dogbone-a01",
+  "name": "Hand Tool wrench dog Bone a01",
+  "category": "hewan/peliharaan",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/handTool_wrench_dogBone_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/handTool_wrench_dogBone_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
   "uid": "chalidade:kucing-oren",
   "id": "kucing-oren",
   "name": "Kucing oren",

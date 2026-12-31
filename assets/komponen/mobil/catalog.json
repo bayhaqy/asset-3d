@@ -1,5 +1,1867 @@
 [
  {
+  "uid": "simready:ban-mobil",
+  "id": "ban-mobil",
+  "name": "Ban mobil",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": 1935,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/tire_16bd1fbc/usd/tire_16bd1fbc.usda",
+  "preview": "https://huggingface.co/datasets/physicl/simready-assets/resolve/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/tire_16bd1fbc/usd/.thumbs/256x256/tire_16bd1fbc.usda.png",
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/blob/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/tire_16bd1fbc/usd/tire_16bd1fbc.usda",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:projectsim-brake-fluid-bottle",
+  "id": "projectsim-brake-fluid-bottle",
+  "name": "Brake fluid bottle",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "projectsim/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/projectsim/simready-assets/resolve/dac3e3b05024dba6a94bdfd5d34ef8fe54ec1fa3/brake_fluid_bottle/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/projectsim/simready-assets/tree/dac3e3b05024dba6a94bdfd5d34ef8fe54ec1fa3/brake_fluid_bottle",
+  "tags": [
+   "openusd",
+   "simready",
+   "projectsim/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:allsides-brake-shoe-ljwpgat207",
+  "id": "allsides-brake-shoe-ljwpgat207",
+  "name": "Brake shoe LJWPGAT207",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "ALLSIDES/simready-scanned-objects (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/ALLSIDES/simready-scanned-objects/resolve/5d4439fa0567f13dce58b9b33274afcb7fcaffdb/brake_shoe_LJWPGAT207/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/ALLSIDES/simready-scanned-objects/tree/5d4439fa0567f13dce58b9b33274afcb7fcaffdb/brake_shoe_LJWPGAT207",
+  "tags": [
+   "openusd",
+   "simready",
+   "ALLSIDES/simready-scanned-objects"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-brakesystem-brake-booster-a01",
+  "id": "nvidia-brakesystem-brake-booster-a01",
+  "name": "Brake System brake booster a01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/brakeSystem_brake_booster_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/brakeSystem_brake_booster_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-brakesystem-brake-booster-b01",
+  "id": "nvidia-brakesystem-brake-booster-b01",
+  "name": "Brake System brake booster b01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/brakeSystem_brake_booster_b01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/brakeSystem_brake_booster_b01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-brakesystem-brake-master-cylinder-a01",
+  "id": "nvidia-brakesystem-brake-master-cylinder-a01",
+  "name": "Brake System brake master cylinder a01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/brakeSystem_brake_master_cylinder_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/brakeSystem_brake_master_cylinder_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-brakesystem-brake-master-cylinder-b01",
+  "id": "nvidia-brakesystem-brake-master-cylinder-b01",
+  "name": "Brake System brake master cylinder b01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/brakeSystem_brake_master_cylinder_b01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/brakeSystem_brake_master_cylinder_b01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-brakesystem-brake-pad-a01",
+  "id": "nvidia-brakesystem-brake-pad-a01",
+  "name": "Brake System brake pad a01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/brakeSystem_brake_pad_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/brakeSystem_brake_pad_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-brakesystem-brake-pad-b01",
+  "id": "nvidia-brakesystem-brake-pad-b01",
+  "name": "Brake System brake pad b01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/brakeSystem_brake_pad_b01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/brakeSystem_brake_pad_b01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-brakesystem-brakes-assembly-a01",
+  "id": "nvidia-brakesystem-brakes-assembly-a01",
+  "name": "Brake System brakes assembly a01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/brakeSystem_brakes_assembly_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/brakeSystem_brakes_assembly_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-brakesystem-brakes-assembly-b01",
+  "id": "nvidia-brakesystem-brakes-assembly-b01",
+  "name": "Brake System brakes assembly b01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/brakeSystem_brakes_assembly_b01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/brakeSystem_brakes_assembly_b01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-brakesystem-caliper-b01",
+  "id": "nvidia-brakesystem-caliper-b01",
+  "name": "Brake System caliper b01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/brakeSystem_caliper_b01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/brakeSystem_caliper_b01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-brakesystem-hose-braided-b01",
+  "id": "nvidia-brakesystem-hose-braided-b01",
+  "name": "Brake System hose braided b01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/brakeSystem_hose_braided_b01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/brakeSystem_hose_braided_b01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-brakesystem-pad-b01",
+  "id": "nvidia-brakesystem-pad-b01",
+  "name": "Brake System pad b01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/brakeSystem_pad_b01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/brakeSystem_pad_b01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-brakesystem-rotor-b01",
+  "id": "nvidia-brakesystem-rotor-b01",
+  "name": "Brake System rotor b01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/brakeSystem_rotor_b01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/brakeSystem_rotor_b01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:allsides-carburetor-1w6smcd6t7",
+  "id": "allsides-carburetor-1w6smcd6t7",
+  "name": "Carburetor 1 W6 SMCD6 T7",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "ALLSIDES/simready-scanned-objects (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/ALLSIDES/simready-scanned-objects/resolve/72a6eab9030d364e5b42857b8ebb350671c27d75/carburetor_1W6SMCD6T7/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/ALLSIDES/simready-scanned-objects/tree/72a6eab9030d364e5b42857b8ebb350671c27d75/carburetor_1W6SMCD6T7",
+  "tags": [
+   "openusd",
+   "simready",
+   "ALLSIDES/simready-scanned-objects"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-consumable-air-filter-engine-a01",
+  "id": "nvidia-consumable-air-filter-engine-a01",
+  "name": "Consumable air filter engine a01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/consumable_air_filter_engine_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/consumable_air_filter_engine_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-consumable-air-filter-engine-b01",
+  "id": "nvidia-consumable-air-filter-engine-b01",
+  "name": "Consumable air filter engine b01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/consumable_air_filter_engine_b01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/consumable_air_filter_engine_b01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-consumable-antifreeze-diesel-engine-a01",
+  "id": "nvidia-consumable-antifreeze-diesel-engine-a01",
+  "name": "Consumable antifreeze diesel engine a01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/consumable_antifreeze_diesel_engine_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/consumable_antifreeze_diesel_engine_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-consumable-brake-fluid-a01",
+  "id": "nvidia-consumable-brake-fluid-a01",
+  "name": "Consumable brake fluid a01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/consumable_brake_fluid_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/consumable_brake_fluid_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-consumable-engine-oil-a01",
+  "id": "nvidia-consumable-engine-oil-a01",
+  "name": "Consumable engine oil a01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/consumable_engine_oil_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/consumable_engine_oil_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-drivetrain-axle-shaft-a01",
+  "id": "nvidia-drivetrain-axle-shaft-a01",
+  "name": "Drivetrain axle shaft a01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/drivetrain_axle_shaft_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/drivetrain_axle_shaft_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-drivetrain-axle-shaft-b01",
+  "id": "nvidia-drivetrain-axle-shaft-b01",
+  "name": "Drivetrain axle shaft b01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/drivetrain_axle_shaft_b01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/drivetrain_axle_shaft_b01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-drivetrain-axle-shaft-d01",
+  "id": "nvidia-drivetrain-axle-shaft-d01",
+  "name": "Drivetrain axle shaft d01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/drivetrain_axle_shaft_d01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/drivetrain_axle_shaft_d01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-drivetrain-clutch-plate-a01",
+  "id": "nvidia-drivetrain-clutch-plate-a01",
+  "name": "Drivetrain clutch plate a01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/drivetrain_clutch_plate_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/drivetrain_clutch_plate_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-drivetrain-differential-a01",
+  "id": "nvidia-drivetrain-differential-a01",
+  "name": "Drivetrain differential a01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/drivetrain_differential_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/drivetrain_differential_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-drivetrain-differential-b01",
+  "id": "nvidia-drivetrain-differential-b01",
+  "name": "Drivetrain differential b01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/drivetrain_differential_b01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/drivetrain_differential_b01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-drivetrain-drive-shaft-b01",
+  "id": "nvidia-drivetrain-drive-shaft-b01",
+  "name": "Drivetrain drive shaft b01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/drivetrain_drive_shaft_b01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/drivetrain_drive_shaft_b01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-drivetrain-drive-shaft-c01",
+  "id": "nvidia-drivetrain-drive-shaft-c01",
+  "name": "Drivetrain drive shaft c01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/drivetrain_drive_shaft_c01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/drivetrain_drive_shaft_c01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-drivetrain-front-axle-differential-a01",
+  "id": "nvidia-drivetrain-front-axle-differential-a01",
+  "name": "Drivetrain front axle differential a01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/drivetrain_front_axle_differential_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/drivetrain_front_axle_differential_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-drivetrain-front-axle-differential-d01",
+  "id": "nvidia-drivetrain-front-axle-differential-d01",
+  "name": "Drivetrain front axle differential d01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/drivetrain_front_axle_differential_d01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/drivetrain_front_axle_differential_d01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-drivetrain-transfer-case-a01",
+  "id": "nvidia-drivetrain-transfer-case-a01",
+  "name": "Drivetrain transfer case a01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/drivetrain_transfer_case_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/drivetrain_transfer_case_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-drivetrain-transfer-case-b01",
+  "id": "nvidia-drivetrain-transfer-case-b01",
+  "name": "Drivetrain transfer case b01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/drivetrain_transfer_case_b01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/drivetrain_transfer_case_b01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-drivetrain-transfer-case-c01",
+  "id": "nvidia-drivetrain-transfer-case-c01",
+  "name": "Drivetrain transfer case c01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/drivetrain_transfer_case_c01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/drivetrain_transfer_case_c01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-drivetrain-transmission-auto-a01",
+  "id": "nvidia-drivetrain-transmission-auto-a01",
+  "name": "Drivetrain transmission auto a01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/drivetrain_transmission_auto_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/drivetrain_transmission_auto_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-drivetrain-transmission-manual-a01",
+  "id": "nvidia-drivetrain-transmission-manual-a01",
+  "name": "Drivetrain transmission manual a01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/drivetrain_transmission_manual_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/drivetrain_transmission_manual_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-electricalsystem-engine-control-module-a01",
+  "id": "nvidia-electricalsystem-engine-control-module-a01",
+  "name": "Electrical System engine control module a01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/electricalSystem_engine_control_module_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/electricalSystem_engine_control_module_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-electricalsystem-engine-control-module-b01",
+  "id": "nvidia-electricalsystem-engine-control-module-b01",
+  "name": "Electrical System engine control module b01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/electricalSystem_engine_control_module_b01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/electricalSystem_engine_control_module_b01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-engineassembly-electric-engine-a01",
+  "id": "nvidia-engineassembly-electric-engine-a01",
+  "name": "Engine Assembly electric engine a01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/engineAssembly_electric_engine_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/engineAssembly_electric_engine_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-engineassembly-v12-engine-a01",
+  "id": "nvidia-engineassembly-v12-engine-a01",
+  "name": "Engine Assembly v12 engine a01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/engineAssembly_v12_engine_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/engineAssembly_v12_engine_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-engineassembly-v6-engine-a01",
+  "id": "nvidia-engineassembly-v6-engine-a01",
+  "name": "Engine Assembly v6 engine a01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/engineAssembly_v6_engine_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/engineAssembly_v6_engine_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-engineassembly-v8-engine-a01",
+  "id": "nvidia-engineassembly-v8-engine-a01",
+  "name": "Engine Assembly v8 engine a01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/engineAssembly_v8_engine_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/engineAssembly_v8_engine_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-enginecomponent-belt-serpentine-a01",
+  "id": "nvidia-enginecomponent-belt-serpentine-a01",
+  "name": "Engine Component belt serpentine a01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_belt_serpentine_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_belt_serpentine_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-enginecomponent-belt-tensioner-a01",
+  "id": "nvidia-enginecomponent-belt-tensioner-a01",
+  "name": "Engine Component belt tensioner a01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_belt_tensioner_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_belt_tensioner_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-enginecomponent-camshaft-a01",
+  "id": "nvidia-enginecomponent-camshaft-a01",
+  "name": "Engine Component camshaft a01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_camshaft_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_camshaft_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-enginecomponent-camshaft-b01",
+  "id": "nvidia-enginecomponent-camshaft-b01",
+  "name": "Engine Component camshaft b01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_camshaft_b01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_camshaft_b01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-enginecomponent-crankshaft-b01",
+  "id": "nvidia-enginecomponent-crankshaft-b01",
+  "name": "Engine Component crankshaft b01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_crankshaft_b01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_crankshaft_b01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-enginecomponent-cylinder-head-a01",
+  "id": "nvidia-enginecomponent-cylinder-head-a01",
+  "name": "Engine Component cylinder head a01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_cylinder_head_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_cylinder_head_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-enginecomponent-cylinder-head-b01",
+  "id": "nvidia-enginecomponent-cylinder-head-b01",
+  "name": "Engine Component cylinder head b01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_cylinder_head_b01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_cylinder_head_b01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-enginecomponent-cylinder-piston-a01",
+  "id": "nvidia-enginecomponent-cylinder-piston-a01",
+  "name": "Engine Component cylinder piston a01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_cylinder_piston_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_cylinder_piston_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-enginecomponent-cylinder-piston-b01",
+  "id": "nvidia-enginecomponent-cylinder-piston-b01",
+  "name": "Engine Component cylinder piston b01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_cylinder_piston_b01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_cylinder_piston_b01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-enginecomponent-cylinder-piston-c01",
+  "id": "nvidia-enginecomponent-cylinder-piston-c01",
+  "name": "Engine Component cylinder piston c01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_cylinder_piston_c01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_cylinder_piston_c01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-enginecomponent-engine-mount-a01",
+  "id": "nvidia-enginecomponent-engine-mount-a01",
+  "name": "Engine Component engine mount a01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_engine_mount_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_engine_mount_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-enginecomponent-engine-mount-b01",
+  "id": "nvidia-enginecomponent-engine-mount-b01",
+  "name": "Engine Component engine mount b01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_engine_mount_b01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_engine_mount_b01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-enginecomponent-engine-mount-c01",
+  "id": "nvidia-enginecomponent-engine-mount-c01",
+  "name": "Engine Component engine mount c01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_engine_mount_c01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_engine_mount_c01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-enginecomponent-engine-mount-d01",
+  "id": "nvidia-enginecomponent-engine-mount-d01",
+  "name": "Engine Component engine mount d01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_engine_mount_d01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_engine_mount_d01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-enginecomponent-engine-mount-e01",
+  "id": "nvidia-enginecomponent-engine-mount-e01",
+  "name": "Engine Component engine mount e01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_engine_mount_e01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_engine_mount_e01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-enginecomponent-engine-oil-pan-a01",
+  "id": "nvidia-enginecomponent-engine-oil-pan-a01",
+  "name": "Engine Component engine oil pan a01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_engine_oil_pan_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_engine_oil_pan_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-enginecomponent-engine-oil-pan-b01",
+  "id": "nvidia-enginecomponent-engine-oil-pan-b01",
+  "name": "Engine Component engine oil pan b01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_engine_oil_pan_b01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_engine_oil_pan_b01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-enginecomponent-engine-oil-pan-c01",
+  "id": "nvidia-enginecomponent-engine-oil-pan-c01",
+  "name": "Engine Component engine oil pan c01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_engine_oil_pan_c01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_engine_oil_pan_c01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-enginecomponent-engine-oil-pan-d01",
+  "id": "nvidia-enginecomponent-engine-oil-pan-d01",
+  "name": "Engine Component engine oil pan d01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_engine_oil_pan_d01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_engine_oil_pan_d01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-enginecomponent-flywheel-a01",
+  "id": "nvidia-enginecomponent-flywheel-a01",
+  "name": "Engine Component flywheel a01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_flywheel_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_flywheel_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-enginecomponent-flywheel-c01",
+  "id": "nvidia-enginecomponent-flywheel-c01",
+  "name": "Engine Component flywheel c01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_flywheel_c01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_flywheel_c01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-enginecomponent-idler-pulley-a01",
+  "id": "nvidia-enginecomponent-idler-pulley-a01",
+  "name": "Engine Component idler pulley a01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_idler_pulley_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_idler_pulley_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-enginecomponent-oil-filter-a01",
+  "id": "nvidia-enginecomponent-oil-filter-a01",
+  "name": "Engine Component oil filter a01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_oil_filter_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_oil_filter_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-enginecomponent-oil-filter-c01",
+  "id": "nvidia-enginecomponent-oil-filter-c01",
+  "name": "Engine Component oil filter c01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_oil_filter_c01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_oil_filter_c01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-enginecomponent-oil-filter-d01",
+  "id": "nvidia-enginecomponent-oil-filter-d01",
+  "name": "Engine Component oil filter d01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_oil_filter_d01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_oil_filter_d01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-enginecomponent-oil-pump-a01",
+  "id": "nvidia-enginecomponent-oil-pump-a01",
+  "name": "Engine Component oil pump a01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_oil_pump_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_oil_pump_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-enginecomponent-oil-pump-b01",
+  "id": "nvidia-enginecomponent-oil-pump-b01",
+  "name": "Engine Component oil pump b01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_oil_pump_b01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_oil_pump_b01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-enginecomponent-oil-pump-c01",
+  "id": "nvidia-enginecomponent-oil-pump-c01",
+  "name": "Engine Component oil pump c01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_oil_pump_c01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_oil_pump_c01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-enginecomponent-spark-plug-b01",
+  "id": "nvidia-enginecomponent-spark-plug-b01",
+  "name": "Engine Component spark plug b01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_spark_plug_b01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_spark_plug_b01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-enginecomponent-supercharger-a01",
+  "id": "nvidia-enginecomponent-supercharger-a01",
+  "name": "Engine Component supercharger a01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_supercharger_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_supercharger_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-enginecomponent-supercharger-b01",
+  "id": "nvidia-enginecomponent-supercharger-b01",
+  "name": "Engine Component supercharger b01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_supercharger_b01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_supercharger_b01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-enginecomponent-supercharger-c01",
+  "id": "nvidia-enginecomponent-supercharger-c01",
+  "name": "Engine Component supercharger c01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_supercharger_c01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_supercharger_c01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-enginecomponent-timing-chain-a01",
+  "id": "nvidia-enginecomponent-timing-chain-a01",
+  "name": "Engine Component timing chain a01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_timing_chain_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_timing_chain_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-enginecomponent-timing-chain-b01",
+  "id": "nvidia-enginecomponent-timing-chain-b01",
+  "name": "Engine Component timing chain b01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_timing_chain_b01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_timing_chain_b01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-enginecomponent-timing-chain-camsprocket-a01",
+  "id": "nvidia-enginecomponent-timing-chain-camsprocket-a01",
+  "name": "Engine Component timing chain cam Sprocket a01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_timing_chain_camSprocket_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_timing_chain_camSprocket_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-enginecomponent-timing-chain-clip-a01",
+  "id": "nvidia-enginecomponent-timing-chain-clip-a01",
+  "name": "Engine Component timing chain clip a01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_timing_chain_clip_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_timing_chain_clip_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-enginecomponent-timing-chain-cranksprocket-a01",
+  "id": "nvidia-enginecomponent-timing-chain-cranksprocket-a01",
+  "name": "Engine Component timing chain crank Sprocket a01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_timing_chain_crankSprocket_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_timing_chain_crankSprocket_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-enginecomponent-timing-chain-guide-a01",
+  "id": "nvidia-enginecomponent-timing-chain-guide-a01",
+  "name": "Engine Component timing chain guide a01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_timing_chain_guide_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_timing_chain_guide_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-enginecomponent-timing-chain-guide-b01",
+  "id": "nvidia-enginecomponent-timing-chain-guide-b01",
+  "name": "Engine Component timing chain guide b01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_timing_chain_guide_b01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_timing_chain_guide_b01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-enginecomponent-timing-chain-guide-c01",
+  "id": "nvidia-enginecomponent-timing-chain-guide-c01",
+  "name": "Engine Component timing chain guide c01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_timing_chain_guide_c01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_timing_chain_guide_c01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-enginecomponent-timing-chain-intersprocket-a01",
+  "id": "nvidia-enginecomponent-timing-chain-intersprocket-a01",
+  "name": "Engine Component timing chain inter Sprocket a01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_timing_chain_interSprocket_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_timing_chain_interSprocket_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-enginecomponent-timing-chain-tensioner-a01",
+  "id": "nvidia-enginecomponent-timing-chain-tensioner-a01",
+  "name": "Engine Component timing chain tensioner a01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_timing_chain_tensioner_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_timing_chain_tensioner_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-enginecomponent-timing-chain-tensioner-b01",
+  "id": "nvidia-enginecomponent-timing-chain-tensioner-b01",
+  "name": "Engine Component timing chain tensioner b01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_timing_chain_tensioner_b01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_timing_chain_tensioner_b01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-enginecomponent-turbocompressor-a01",
+  "id": "nvidia-enginecomponent-turbocompressor-a01",
+  "name": "Engine Component turbocompressor a01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_turbocompressor_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_turbocompressor_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-enginecomponent-turbocompressor-b01",
+  "id": "nvidia-enginecomponent-turbocompressor-b01",
+  "name": "Engine Component turbocompressor b01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_turbocompressor_b01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_turbocompressor_b01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-enginecomponent-valve-lifter-a01",
+  "id": "nvidia-enginecomponent-valve-lifter-a01",
+  "name": "Engine Component valve lifter a01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_valve_lifter_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_valve_lifter_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-enginecomponent-valve-rocker-arm-a01",
+  "id": "nvidia-enginecomponent-valve-rocker-arm-a01",
+  "name": "Engine Component valve rocker arm a01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_valve_rocker_arm_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_valve_rocker_arm_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-enginecomponent-water-pump-a01",
+  "id": "nvidia-enginecomponent-water-pump-a01",
+  "name": "Engine Component water pump a01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_water_pump_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_water_pump_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-enginecomponent-water-pump-b01",
+  "id": "nvidia-enginecomponent-water-pump-b01",
+  "name": "Engine Component water pump b01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_water_pump_b01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_water_pump_b01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-enginecomponent-water-pump-c01",
+  "id": "nvidia-enginecomponent-water-pump-c01",
+  "name": "Engine Component water pump c01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_water_pump_c01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_water_pump_c01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-enginecomponent-water-pump-d01",
+  "id": "nvidia-enginecomponent-water-pump-d01",
+  "name": "Engine Component water pump d01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_water_pump_d01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_water_pump_d01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-enginecomponent-water-pump-e01",
+  "id": "nvidia-enginecomponent-water-pump-e01",
+  "name": "Engine Component water pump e01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_water_pump_e01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/engineComponent_water_pump_e01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:projectsim-engine-degreaser-bottle",
+  "id": "projectsim-engine-degreaser-bottle",
+  "name": "Engine degreaser bottle",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "projectsim/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/projectsim/simready-assets/resolve/c46ca5c448584a7adfb2eed8aacfbb58ae2b7440/engine_degreaser_bottle/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/projectsim/simready-assets/tree/c46ca5c448584a7adfb2eed8aacfbb58ae2b7440/engine_degreaser_bottle",
+  "tags": [
+   "openusd",
+   "simready",
+   "projectsim/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-engine-gasket-head-b01",
+  "id": "nvidia-engine-gasket-head-b01",
+  "name": "Engine gasket head b01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/engine_gasket_head_b01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/engine_gasket_head_b01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-engine-gasket-intakemanifold-a01",
+  "id": "nvidia-engine-gasket-intakemanifold-a01",
+  "name": "Engine gasket intake Manifold a01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/engine_gasket_intakeManifold_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/engine_gasket_intakeManifold_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-fuelsystem-carburetor-a01",
+  "id": "nvidia-fuelsystem-carburetor-a01",
+  "name": "Fuel System carburetor a01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/fuelSystem_carburetor_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/fuelSystem_carburetor_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
   "uid": "pandhu:mpv_wheel",
   "id": "mpv_wheel",
   "name": "MPV wheel",
@@ -23,6 +1885,538 @@
    "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/mpv_wheel/mpv_wheel_lod2.glb"
   ],
   "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/mpv_wheel_hero_{size}.glb"
+ },
+ {
+  "uid": "simready:allsides-power-steering-pump-cdav0y4aht",
+  "id": "allsides-power-steering-pump-cdav0y4aht",
+  "name": "Power steering pump CDAV0 Y4 AHT",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "ALLSIDES/simready-scanned-objects (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/ALLSIDES/simready-scanned-objects/resolve/916546618e64c81cc61930258eabab33fcc198e7/power_steering_pump_CDAV0Y4AHT/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/ALLSIDES/simready-scanned-objects/tree/916546618e64c81cc61930258eabab33fcc198e7/power_steering_pump_CDAV0Y4AHT",
+  "tags": [
+   "openusd",
+   "simready",
+   "ALLSIDES/simready-scanned-objects"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-servicetool-brakecaliper-pistonwindbackkit-a01",
+  "id": "nvidia-servicetool-brakecaliper-pistonwindbackkit-a01",
+  "name": "Service Tool brake Caliper piston Wind Back Kit a01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/serviceTool_brakeCaliper_pistonWindBackKit_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/serviceTool_brakeCaliper_pistonWindBackKit_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-servicetool-brake-lathe-a01",
+  "id": "nvidia-servicetool-brake-lathe-a01",
+  "name": "Service Tool brake lathe a01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/serviceTool_brake_lathe_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/serviceTool_brake_lathe_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-servicetool-brake-lathe-b01",
+  "id": "nvidia-servicetool-brake-lathe-b01",
+  "name": "Service Tool brake lathe b01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/serviceTool_brake_lathe_b01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/serviceTool_brake_lathe_b01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-servicetool-engine-crane-a01",
+  "id": "nvidia-servicetool-engine-crane-a01",
+  "name": "Service Tool engine crane a01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/serviceTool_engine_crane_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/serviceTool_engine_crane_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-servicetool-engine-hoist-a01",
+  "id": "nvidia-servicetool-engine-hoist-a01",
+  "name": "Service Tool engine hoist a01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/serviceTool_engine_hoist_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/serviceTool_engine_hoist_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-servicetool-engine-stand-a01",
+  "id": "nvidia-servicetool-engine-stand-a01",
+  "name": "Service Tool engine stand a01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/serviceTool_engine_stand_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/serviceTool_engine_stand_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-servicetool-engine-stand-b01",
+  "id": "nvidia-servicetool-engine-stand-b01",
+  "name": "Service Tool engine stand b01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/serviceTool_engine_stand_b01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/serviceTool_engine_stand_b01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-servicetool-gauge-tirepressuredial-a01",
+  "id": "nvidia-servicetool-gauge-tirepressuredial-a01",
+  "name": "Service Tool gauge tire Pressure Dial a01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/serviceTool_gauge_tirePressureDial_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/serviceTool_gauge_tirePressureDial_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-steering-rack-boot-a01",
+  "id": "nvidia-steering-rack-boot-a01",
+  "name": "Steering rack boot a01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/steering_rack_boot_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/steering_rack_boot_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-steeringsystem-power-steering-pump-a01",
+  "id": "nvidia-steeringsystem-power-steering-pump-a01",
+  "name": "Steering System power steering pump a01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/steeringSystem_power_steering_pump_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/steeringSystem_power_steering_pump_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-steeringsystem-power-steering-pump-b01",
+  "id": "nvidia-steeringsystem-power-steering-pump-b01",
+  "name": "Steering System power steering pump b01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/steeringSystem_power_steering_pump_b01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/steeringSystem_power_steering_pump_b01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-steeringsystem-power-steering-pump-c01",
+  "id": "nvidia-steeringsystem-power-steering-pump-c01",
+  "name": "Steering System power steering pump c01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/steeringSystem_power_steering_pump_c01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/steeringSystem_power_steering_pump_c01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-steeringsystem-power-steering-pump-d01",
+  "id": "nvidia-steeringsystem-power-steering-pump-d01",
+  "name": "Steering System power steering pump d01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/steeringSystem_power_steering_pump_d01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/steeringSystem_power_steering_pump_d01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-steeringsystem-steering-gearbox-a01",
+  "id": "nvidia-steeringsystem-steering-gearbox-a01",
+  "name": "Steering System steering gearbox a01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/steeringSystem_steering_gearbox_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/steeringSystem_steering_gearbox_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-steeringsystem-steering-gearbox-b01",
+  "id": "nvidia-steeringsystem-steering-gearbox-b01",
+  "name": "Steering System steering gearbox b01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/steeringSystem_steering_gearbox_b01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/steeringSystem_steering_gearbox_b01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-steeringsystem-steering-gearbox-c01",
+  "id": "nvidia-steeringsystem-steering-gearbox-c01",
+  "name": "Steering System steering gearbox c01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/steeringSystem_steering_gearbox_c01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/steeringSystem_steering_gearbox_c01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-steeringsystem-steering-gearbox-d01",
+  "id": "nvidia-steeringsystem-steering-gearbox-d01",
+  "name": "Steering System steering gearbox d01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/steeringSystem_steering_gearbox_d01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/steeringSystem_steering_gearbox_d01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-steeringsystem-steering-wheel-d01",
+  "id": "nvidia-steeringsystem-steering-wheel-d01",
+  "name": "Steering System steering wheel d01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/steeringSystem_steering_wheel_d01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/steeringSystem_steering_wheel_d01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-steeringsystem-steering-wheel-e01",
+  "id": "nvidia-steeringsystem-steering-wheel-e01",
+  "name": "Steering System steering wheel e01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/steeringSystem_steering_wheel_e01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/steeringSystem_steering_wheel_e01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-steeringsystem-steering-wheel-f01",
+  "id": "nvidia-steeringsystem-steering-wheel-f01",
+  "name": "Steering System steering wheel f01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/steeringSystem_steering_wheel_f01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/steeringSystem_steering_wheel_f01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-steering-tierod-inner-a01",
+  "id": "nvidia-steering-tierod-inner-a01",
+  "name": "Steering tie Rod inner a01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/steering_tieRod_inner_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/steering_tieRod_inner_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-steering-tierod-outer-a01",
+  "id": "nvidia-steering-tierod-outer-a01",
+  "name": "Steering tie Rod outer a01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/steering_tieRod_outer_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/steering_tieRod_outer_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-storage-tire-rack-a01",
+  "id": "nvidia-storage-tire-rack-a01",
+  "name": "Storage tire rack a01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/storage_tire_rack_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/storage_tire_rack_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-storage-tire-rack-b01",
+  "id": "nvidia-storage-tire-rack-b01",
+  "name": "Storage tire rack b01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/storage_tire_rack_b01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/storage_tire_rack_b01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-storage-tire-rack-c01",
+  "id": "nvidia-storage-tire-rack-c01",
+  "name": "Storage tire rack c01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/storage_tire_rack_c01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/storage_tire_rack_c01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-storage-tire-rack-d01",
+  "id": "nvidia-storage-tire-rack-d01",
+  "name": "Storage tire rack d01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/storage_tire_rack_d01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/storage_tire_rack_d01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-storage-tire-rack-e01",
+  "id": "nvidia-storage-tire-rack-e01",
+  "name": "Storage tire rack e01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/storage_tire_rack_e01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/storage_tire_rack_e01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
  },
  {
   "uid": "pandhu:suv_body",
@@ -123,5 +2517,404 @@
    "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/suv_wheel/suv_wheel_lod2.glb"
   ],
   "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/suv_wheel_hero_{size}.glb"
+ },
+ {
+  "uid": "simready:nvidia-testingtool-brake-dynamometer-a01",
+  "id": "nvidia-testingtool-brake-dynamometer-a01",
+  "name": "Testing Tool brake dynamometer a01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/testingTool_brake_dynamometer_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/testingTool_brake_dynamometer_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-testingtool-brake-test-benches-a01",
+  "id": "nvidia-testingtool-brake-test-benches-a01",
+  "name": "Testing Tool brake test benches a01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/testingTool_brake_test_benches_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/testingTool_brake_test_benches_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-testingtool-brake-testing-station-a01",
+  "id": "nvidia-testingtool-brake-testing-station-a01",
+  "name": "Testing Tool brake testing station a01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/testingTool_brake_testing_station_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/testingTool_brake_testing_station_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-testingtool-brake-testing-station-b01",
+  "id": "nvidia-testingtool-brake-testing-station-b01",
+  "name": "Testing Tool brake testing station b01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/testingTool_brake_testing_station_b01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/testingTool_brake_testing_station_b01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-tire-0de6e286",
+  "id": "physicl-tire-0de6e286",
+  "name": "Tire 0de6e286",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/tire_0de6e286/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/tire_0de6e286",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-tire-27409d6a",
+  "id": "physicl-tire-27409d6a",
+  "name": "Tire 27409d6a",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/tire_27409d6a/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/tire_27409d6a",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-tire-454374a6",
+  "id": "physicl-tire-454374a6",
+  "name": "Tire 454374a6",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/tire_454374a6/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/tire_454374a6",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-tire-aa198dc5",
+  "id": "physicl-tire-aa198dc5",
+  "name": "Tire aa198dc5",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/tire_aa198dc5/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/tire_aa198dc5",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-tire-b8fbac81",
+  "id": "physicl-tire-b8fbac81",
+  "name": "Tire b8fbac81",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/tire_b8fbac81/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/tire_b8fbac81",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-tire-ec193a87",
+  "id": "physicl-tire-ec193a87",
+  "name": "Tire ec193a87",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/tire_ec193a87/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/tire_ec193a87",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-tiretool-bead-breaker-a01",
+  "id": "nvidia-tiretool-bead-breaker-a01",
+  "name": "Tire Tool bead breaker a01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/tireTool_bead_breaker_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/tireTool_bead_breaker_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-tiretool-bead-breaker-b01",
+  "id": "nvidia-tiretool-bead-breaker-b01",
+  "name": "Tire Tool bead breaker b01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/tireTool_bead_breaker_b01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/tireTool_bead_breaker_b01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-tiretool-bead-breaker-c01",
+  "id": "nvidia-tiretool-bead-breaker-c01",
+  "name": "Tire Tool bead breaker c01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/tireTool_bead_breaker_c01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/tireTool_bead_breaker_c01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-tiretool-tire-changer-a01",
+  "id": "nvidia-tiretool-tire-changer-a01",
+  "name": "Tire Tool tire changer a01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/tireTool_tire_changer_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/tireTool_tire_changer_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-tiretool-tire-changer-b01",
+  "id": "nvidia-tiretool-tire-changer-b01",
+  "name": "Tire Tool tire changer b01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/tireTool_tire_changer_b01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/tireTool_tire_changer_b01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-tiretool-tire-changer-c01",
+  "id": "nvidia-tiretool-tire-changer-c01",
+  "name": "Tire Tool tire changer c01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/tireTool_tire_changer_c01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/tireTool_tire_changer_c01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:allsides-tire-whecw6yb28",
+  "id": "allsides-tire-whecw6yb28",
+  "name": "Tire WHECW6 YB28",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "ALLSIDES/simready-scanned-objects (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/ALLSIDES/simready-scanned-objects/resolve/4f085785d5259473e9b8132cf57b49b79547d1c7/tire_WHECW6YB28/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/ALLSIDES/simready-scanned-objects/tree/4f085785d5259473e9b8132cf57b49b79547d1c7/tire_WHECW6YB28",
+  "tags": [
+   "openusd",
+   "simready",
+   "ALLSIDES/simready-scanned-objects"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-wheelassembly-tire-a01",
+  "id": "nvidia-wheelassembly-tire-a01",
+  "name": "Wheel Assembly tire a01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/wheelAssembly_tire_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/wheelAssembly_tire_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-wheelassembly-tire-b01",
+  "id": "nvidia-wheelassembly-tire-b01",
+  "name": "Wheel Assembly tire b01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/wheelAssembly_tire_b01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/wheelAssembly_tire_b01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-wheelassembly-tire-c01",
+  "id": "nvidia-wheelassembly-tire-c01",
+  "name": "Wheel Assembly tire c01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/wheelAssembly_tire_c01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/wheelAssembly_tire_c01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-wheelassembly-tire-d01",
+  "id": "nvidia-wheelassembly-tire-d01",
+  "name": "Wheel Assembly tire d01",
+  "category": "komponen/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/wheelAssembly_tire_d01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/wheelAssembly_tire_d01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
  }
 ]

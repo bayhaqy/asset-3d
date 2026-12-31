@@ -114,6 +114,25 @@
   "module": "src/vehicle.js"
  },
  {
+  "uid": "simready:hatchback",
+  "id": "hatchback",
+  "name": "Mobil hatchback",
+  "category": "kendaraan/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": 21691686,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/d9f49b627032dfc5b759c7d4087d355e85d134c9/urbanverse_hatchback_car_10ffc9f5/usd/urbanverse_hatchback_car_10ffc9f5.usd",
+  "preview": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/d9f49b627032dfc5b759c7d4087d355e85d134c9/urbanverse_hatchback_car_10ffc9f5/usd/.thumbs/256x256/urbanverse_hatchback_car_10ffc9f5.usd.png",
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/blob/d9f49b627032dfc5b759c7d4087d355e85d134c9/urbanverse_hatchback_car_10ffc9f5/usd/urbanverse_hatchback_car_10ffc9f5.usd",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
   "uid": "chalidade:mobil-keluarga",
   "id": "mobil-keluarga",
   "name": "Mobil keluarga",
@@ -210,6 +229,44 @@
   "module": "src/vehicle.js"
  },
  {
+  "uid": "simready:suv-1",
+  "id": "suv-1",
+  "name": "SUV 1",
+  "category": "kendaraan/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": 24347811,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/920d08b96eeeaa600fb96a1278cb740760b68097/urbanverse_suv_6c2f647e/usd/urbanverse_suv_6c2f647e.usd",
+  "preview": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/920d08b96eeeaa600fb96a1278cb740760b68097/urbanverse_suv_6c2f647e/usd/.thumbs/256x256/urbanverse_suv_6c2f647e.usd.png",
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/blob/920d08b96eeeaa600fb96a1278cb740760b68097/urbanverse_suv_6c2f647e/usd/urbanverse_suv_6c2f647e.usd",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:suv-2",
+  "id": "suv-2",
+  "name": "SUV 2",
+  "category": "kendaraan/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": 29181429,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/05540e3bb305dd6a1052b152ea3666a95d02e4db/urbanverse_suv_26f042fc/usd/urbanverse_suv_26f042fc.usd",
+  "preview": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/05540e3bb305dd6a1052b152ea3666a95d02e4db/urbanverse_suv_26f042fc/usd/.thumbs/256x256/urbanverse_suv_26f042fc.usd.png",
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/blob/05540e3bb305dd6a1052b152ea3666a95d02e4db/urbanverse_suv_26f042fc/usd/urbanverse_suv_26f042fc.usd",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
   "uid": "chalidade:mobil-suv",
   "id": "mobil-suv",
   "name": "SUV perak",
@@ -224,5 +281,24 @@
   "page": "https://3d.covatom.com/#mobil-suv",
   "controller_class": "Vehicle",
   "module": "src/vehicle.js"
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-suv-a7ff90a4",
+  "id": "ucla-vail-urbanverse-suv-a7ff90a4",
+  "name": "Urbanverse suv a7ff90a4",
+  "category": "kendaraan/mobil",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/d36338e9a0d3f07d217fefcfaaa9f462c306d8b2/urbanverse_suv_a7ff90a4/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/d36338e9a0d3f07d217fefcfaaa9f462c306d8b2/urbanverse_suv_a7ff90a4",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
  }
 ]

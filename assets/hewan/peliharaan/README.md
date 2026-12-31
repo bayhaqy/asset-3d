@@ -1,6 +1,6 @@
 # hewan/peliharaan
 
-5 aset.
+9 aset.
 
 | id | Nama | Sumber | Lisensi | Ukuran | Gambar | File |
 |---|---|---|---|---|---|---|
@@ -8,4 +8,8 @@
 | `chalidade:anjing-hitam` | Anjing hitam | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 4.4 MB | [lihat](https://3d.covatom.com/gambar/anjing-hitam.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/anjing-hitam.glb) |
 | `chalidade:anjing-kampung` | Anjing kampung | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 5.0 MB | [lihat](https://3d.covatom.com/gambar/anjing-kampung.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/anjing-kampung.glb) |
 | `chalidade:anjing-kintamani` | Anjing kintamani | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 5.1 MB | [lihat](https://3d.covatom.com/gambar/anjing-kintamani.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/anjing-kintamani.glb) |
+| `simready:physicl-dog-house-770ddd81` | Dog house 770ddd81 | simready | CC BY 4.0 | - | [galeri](https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/dog_house_770ddd81) | [unduh](https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/dog_house_770ddd81/com.nvidia.simready.packaging.json) |
+| `simready:physicl-dog-house-a5870542` | Dog house a5870542 | simready | CC BY 4.0 | - | [galeri](https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/dog_house_a5870542) | [unduh](https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/dog_house_a5870542/com.nvidia.simready.packaging.json) |
+| `simready:physicl-dog-house-c180f3ca` | Dog house c180f3ca | simready | CC BY 4.0 | - | [galeri](https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/dog_house_c180f3ca) | [unduh](https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/dog_house_c180f3ca/com.nvidia.simready.packaging.json) |
+| `simready:nvidia-handtool-wrench-dogbone-a01` | Hand Tool wrench dog Bone a01 | simready | CC BY 4.0 | - | [galeri](https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/handTool_wrench_dogBone_a01) | [unduh](https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/handTool_wrench_dogBone_a01/com.nvidia.simready.packaging.json) |
 | `chalidade:kucing-oren` | Kucing oren | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 5.0 MB | [lihat](https://3d.covatom.com/gambar/kucing-oren.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/kucing-oren.glb) |

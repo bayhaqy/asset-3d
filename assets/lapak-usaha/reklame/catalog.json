@@ -1,5 +1,24 @@
 [
  {
+  "uid": "simready:papan-iklan-lipat",
+  "id": "papan-iklan-lipat",
+  "name": "Papan iklan lipat A-frame",
+  "category": "lapak-usaha/reklame",
+  "region": "umum",
+  "source": "simready",
+  "author": "NdotLight/SimReady_Assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": 1522465,
+  "download_url": "https://huggingface.co/datasets/NdotLight/SimReady_Assets/resolve/545a31c3c3abdfc7dba3becc0e253db65f82e6b6/a_frame_sign/simready_usd/a_frame_sign.usd",
+  "preview": "https://huggingface.co/datasets/NdotLight/SimReady_Assets/resolve/545a31c3c3abdfc7dba3becc0e253db65f82e6b6/a_frame_sign/simready_usd/.thumbs/256x256/a_frame_sign.usd.png",
+  "page": "https://huggingface.co/datasets/NdotLight/SimReady_Assets/blob/545a31c3c3abdfc7dba3becc0e253db65f82e6b6/a_frame_sign/simready_usd/a_frame_sign.usd",
+  "tags": [
+   "openusd",
+   "simready",
+   "NdotLight/SimReady_Assets"
+  ]
+ },
+ {
   "uid": "chalidade:reklame-jam",
   "id": "reklame-jam",
   "name": "Papan reklame dan jam",

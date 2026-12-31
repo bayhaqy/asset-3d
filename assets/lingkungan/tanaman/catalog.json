@@ -1,5 +1,138 @@
 [
  {
+  "uid": "simready:physicl-activity-tree-0ff21d3c",
+  "id": "physicl-activity-tree-0ff21d3c",
+  "name": "Activity tree 0ff21d3c",
+  "category": "lingkungan/tanaman",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/activity_tree_0ff21d3c/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/activity_tree_0ff21d3c",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-activity-tree-bb34bdc5",
+  "id": "physicl-activity-tree-bb34bdc5",
+  "name": "Activity tree bb34bdc5",
+  "category": "lingkungan/tanaman",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/activity_tree_bb34bdc5/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/activity_tree_bb34bdc5",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-activity-tree-ce7b778c",
+  "id": "physicl-activity-tree-ce7b778c",
+  "name": "Activity tree ce7b778c",
+  "category": "lingkungan/tanaman",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/activity_tree_ce7b778c/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/activity_tree_ce7b778c",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-activity-tree-cfadb1c4",
+  "id": "physicl-activity-tree-cfadb1c4",
+  "name": "Activity tree cfadb1c4",
+  "category": "lingkungan/tanaman",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/activity_tree_cfadb1c4/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/activity_tree_cfadb1c4",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-activity-tree-e9a38ba0",
+  "id": "physicl-activity-tree-e9a38ba0",
+  "name": "Activity tree e9a38ba0",
+  "category": "lingkungan/tanaman",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/activity_tree_e9a38ba0/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/activity_tree_e9a38ba0",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-activity-tree-ef33eb8c",
+  "id": "physicl-activity-tree-ef33eb8c",
+  "name": "Activity tree ef33eb8c",
+  "category": "lingkungan/tanaman",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/activity_tree_ef33eb8c/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/activity_tree_ef33eb8c",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-activity-tree-f93419f3",
+  "id": "physicl-activity-tree-f93419f3",
+  "name": "Activity tree f93419f3",
+  "category": "lingkungan/tanaman",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/activity_tree_f93419f3/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/activity_tree_f93419f3",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
   "uid": "chalidade:bougenville",
   "id": "bougenville",
   "name": "Bugenvil",
@@ -14,6 +147,196 @@
   "page": "https://3d.covatom.com/#bougenville",
   "controller_class": "Furniture",
   "module": "src/furniture.js"
+ },
+ {
+  "uid": "simready:nvidia-decor-plant-big-potted-c01",
+  "id": "nvidia-decor-plant-big-potted-c01",
+  "name": "Decor plant big potted c01",
+  "category": "lingkungan/tanaman",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/21b045a878e13d4ca922f0f8ebc2ff1e84bb06d4/decor_plant_big_potted_c01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/21b045a878e13d4ca922f0f8ebc2ff1e84bb06d4/decor_plant_big_potted_c01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-decor-plant-dried-vase-a01",
+  "id": "nvidia-decor-plant-dried-vase-a01",
+  "name": "Decor plant dried vase a01",
+  "category": "lingkungan/tanaman",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/21b045a878e13d4ca922f0f8ebc2ff1e84bb06d4/decor_plant_dried_vase_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/21b045a878e13d4ca922f0f8ebc2ff1e84bb06d4/decor_plant_dried_vase_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-decor-plant-dried-vase-b01",
+  "id": "nvidia-decor-plant-dried-vase-b01",
+  "name": "Decor plant dried vase b01",
+  "category": "lingkungan/tanaman",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/21b045a878e13d4ca922f0f8ebc2ff1e84bb06d4/decor_plant_dried_vase_b01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/21b045a878e13d4ca922f0f8ebc2ff1e84bb06d4/decor_plant_dried_vase_b01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:m-xr-glazed-ceramic-planter",
+  "id": "m-xr-glazed-ceramic-planter",
+  "name": "Glazed ceramic planter",
+  "category": "lingkungan/tanaman",
+  "region": "umum",
+  "source": "simready",
+  "author": "M-XR/marso-simready (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/M-XR/marso-simready/resolve/8d385b7a3caaff2262338fac0b6b4ee40e9e668e/glazed_ceramic_planter/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/M-XR/marso-simready/tree/8d385b7a3caaff2262338fac0b6b4ee40e9e668e/glazed_ceramic_planter",
+  "tags": [
+   "openusd",
+   "simready",
+   "M-XR/marso-simready"
+  ]
+ },
+ {
+  "uid": "simready:physicl-hall-tree-57f16a3f",
+  "id": "physicl-hall-tree-57f16a3f",
+  "name": "Hall tree 57f16a3f",
+  "category": "lingkungan/tanaman",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/hall_tree_57f16a3f/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/hall_tree_57f16a3f",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-hall-tree-a7b957e2",
+  "id": "physicl-hall-tree-a7b957e2",
+  "name": "Hall tree a7b957e2",
+  "category": "lingkungan/tanaman",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/hall_tree_a7b957e2/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/hall_tree_a7b957e2",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-hall-tree-caf71497",
+  "id": "physicl-hall-tree-caf71497",
+  "name": "Hall tree caf71497",
+  "category": "lingkungan/tanaman",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/hall_tree_caf71497/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/hall_tree_caf71497",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-hall-tree-e340bcc2",
+  "id": "physicl-hall-tree-e340bcc2",
+  "name": "Hall tree e340bcc2",
+  "category": "lingkungan/tanaman",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/hall_tree_e340bcc2/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/hall_tree_e340bcc2",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-hall-tree-eaf8c9ae",
+  "id": "physicl-hall-tree-eaf8c9ae",
+  "name": "Hall tree eaf8c9ae",
+  "category": "lingkungan/tanaman",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/hall_tree_eaf8c9ae/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/hall_tree_eaf8c9ae",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-hall-tree-fc6e31ea",
+  "id": "physicl-hall-tree-fc6e31ea",
+  "name": "Hall tree fc6e31ea",
+  "category": "lingkungan/tanaman",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/hall_tree_fc6e31ea/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/hall_tree_fc6e31ea",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
  },
  {
   "uid": "chalidade:ketapang-kencana",
@@ -48,6 +371,44 @@
   "module": "src/furniture.js"
  },
  {
+  "uid": "simready:m-xr-painted-terracotta-planter-1b7b6e7d",
+  "id": "m-xr-painted-terracotta-planter-1b7b6e7d",
+  "name": "Painted terracotta planter",
+  "category": "lingkungan/tanaman",
+  "region": "umum",
+  "source": "simready",
+  "author": "M-XR/marso-simready (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/M-XR/marso-simready/resolve/1b7b6e7da9c26abced38f66fa01b33deecb498d8/painted_terracotta_planter/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/M-XR/marso-simready/tree/1b7b6e7da9c26abced38f66fa01b33deecb498d8/painted_terracotta_planter",
+  "tags": [
+   "openusd",
+   "simready",
+   "M-XR/marso-simready"
+  ]
+ },
+ {
+  "uid": "simready:m-xr-painted-terracotta-planter-0bf9664a",
+  "id": "m-xr-painted-terracotta-planter-0bf9664a",
+  "name": "Painted terracotta planter",
+  "category": "lingkungan/tanaman",
+  "region": "umum",
+  "source": "simready",
+  "author": "M-XR/marso-simready (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/M-XR/marso-simready/resolve/0bf9664adf0f7fdaace26c3e36a518eaac16fc38/painted_terracotta_planter/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/M-XR/marso-simready/tree/0bf9664adf0f7fdaace26c3e36a518eaac16fc38/painted_terracotta_planter",
+  "tags": [
+   "openusd",
+   "simready",
+   "M-XR/marso-simready"
+  ]
+ },
+ {
   "uid": "chalidade:paku-hias",
   "id": "paku-hias",
   "name": "Paku hias",
@@ -62,6 +423,139 @@
   "page": "https://3d.covatom.com/#paku-hias",
   "controller_class": "Furniture",
   "module": "src/furniture.js"
+ },
+ {
+  "uid": "simready:physicl-planter-0f542f4b",
+  "id": "physicl-planter-0f542f4b",
+  "name": "Planter 0f542f4b",
+  "category": "lingkungan/tanaman",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/planter_0f542f4b/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/planter_0f542f4b",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-planter-1b216a16",
+  "id": "physicl-planter-1b216a16",
+  "name": "Planter 1b216a16",
+  "category": "lingkungan/tanaman",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/planter_1b216a16/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/planter_1b216a16",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-planter-5e697f34",
+  "id": "physicl-planter-5e697f34",
+  "name": "Planter 5e697f34",
+  "category": "lingkungan/tanaman",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/planter_5e697f34/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/planter_5e697f34",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-planter-8b447e70",
+  "id": "physicl-planter-8b447e70",
+  "name": "Planter 8b447e70",
+  "category": "lingkungan/tanaman",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/planter_8b447e70/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/planter_8b447e70",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-planter-be7f1174",
+  "id": "physicl-planter-be7f1174",
+  "name": "Planter be7f1174",
+  "category": "lingkungan/tanaman",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/planter_be7f1174/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/planter_be7f1174",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-planter-urn-7754ad79",
+  "id": "physicl-planter-urn-7754ad79",
+  "name": "Planter urn 7754ad79",
+  "category": "lingkungan/tanaman",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/planter_urn_7754ad79/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/planter_urn_7754ad79",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-planter-urn-95aba227",
+  "id": "physicl-planter-urn-95aba227",
+  "name": "Planter urn 95aba227",
+  "category": "lingkungan/tanaman",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/planter_urn_95aba227/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/planter_urn_95aba227",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
  },
  {
   "uid": "chalidade:angsana",

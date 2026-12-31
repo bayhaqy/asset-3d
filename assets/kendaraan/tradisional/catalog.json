@@ -64,5 +64,24 @@
    "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/vehicles/delman/delman_lod2.glb"
   ],
   "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/delman_hero_{size}.glb"
+ },
+ {
+  "uid": "simready:projectsim-manual-wheelchair",
+  "id": "projectsim-manual-wheelchair",
+  "name": "Manual wheelchair",
+  "category": "kendaraan/tradisional",
+  "region": "umum",
+  "source": "simready",
+  "author": "projectsim/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/projectsim/simready-assets/resolve/c980bea3bef5d0bb1afbf5cf5583b56504d5fb84/manual_wheelchair/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/projectsim/simready-assets/tree/c980bea3bef5d0bb1afbf5cf5583b56504d5fb84/manual_wheelchair",
+  "tags": [
+   "openusd",
+   "simready",
+   "projectsim/simready-assets"
+  ]
  }
 ]

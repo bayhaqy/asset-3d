@@ -1,0 +1,667 @@
+[
+ {
+  "uid": "simready:frankarobotics-franka-hand",
+  "id": "frankarobotics-franka-hand",
+  "name": "Franka hand",
+  "category": "robotika/gripper",
+  "region": "umum",
+  "source": "simready",
+  "author": "frankarobotics/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/frankarobotics/simready-assets/resolve/89b84c2e10b49f2ed5b056e08164ece2cfe0fb94/franka_hand/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/frankarobotics/simready-assets/tree/89b84c2e10b49f2ed5b056e08164ece2cfe0fb94/franka_hand",
+  "tags": [
+   "openusd",
+   "simready",
+   "frankarobotics/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:projectsim-hand-exercise-gripper",
+  "id": "projectsim-hand-exercise-gripper",
+  "name": "Hand exercise gripper",
+  "category": "robotika/gripper",
+  "region": "umum",
+  "source": "simready",
+  "author": "projectsim/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/projectsim/simready-assets/resolve/00df61f5cd6c5b7430307506983c694006dd3400/hand_exercise_gripper/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/projectsim/simready-assets/tree/00df61f5cd6c5b7430307506983c694006dd3400/hand_exercise_gripper",
+  "tags": [
+   "openusd",
+   "simready",
+   "projectsim/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:onrobot-onrobot-2fg14",
+  "id": "onrobot-onrobot-2fg14",
+  "name": "Onrobot 2fg14",
+  "category": "robotika/gripper",
+  "region": "umum",
+  "source": "simready",
+  "author": "onrobot/simready-grippers (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/onrobot/simready-grippers/resolve/4f6b0c091d6e1e28296527c8bc1884c8c1ad875a/onrobot_2fg14/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/onrobot/simready-grippers/tree/4f6b0c091d6e1e28296527c8bc1884c8c1ad875a/onrobot_2fg14",
+  "tags": [
+   "openusd",
+   "simready",
+   "onrobot/simready-grippers"
+  ]
+ },
+ {
+  "uid": "simready:onrobot-onrobot-2fg7",
+  "id": "onrobot-onrobot-2fg7",
+  "name": "Onrobot 2fg7",
+  "category": "robotika/gripper",
+  "region": "umum",
+  "source": "simready",
+  "author": "onrobot/simready-grippers (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/onrobot/simready-grippers/resolve/4f6b0c091d6e1e28296527c8bc1884c8c1ad875a/onrobot_2fg7/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/onrobot/simready-grippers/tree/4f6b0c091d6e1e28296527c8bc1884c8c1ad875a/onrobot_2fg7",
+  "tags": [
+   "openusd",
+   "simready",
+   "onrobot/simready-grippers"
+  ]
+ },
+ {
+  "uid": "simready:onrobot-onrobot-rg2",
+  "id": "onrobot-onrobot-rg2",
+  "name": "Onrobot rg2",
+  "category": "robotika/gripper",
+  "region": "umum",
+  "source": "simready",
+  "author": "onrobot/simready-grippers (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/onrobot/simready-grippers/resolve/4f6b0c091d6e1e28296527c8bc1884c8c1ad875a/onrobot_rg2/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/onrobot/simready-grippers/tree/4f6b0c091d6e1e28296527c8bc1884c8c1ad875a/onrobot_rg2",
+  "tags": [
+   "openusd",
+   "simready",
+   "onrobot/simready-grippers"
+  ]
+ },
+ {
+  "uid": "simready:onrobot-onrobot-rg2-ft",
+  "id": "onrobot-onrobot-rg2-ft",
+  "name": "Onrobot rg2 ft",
+  "category": "robotika/gripper",
+  "region": "umum",
+  "source": "simready",
+  "author": "onrobot/simready-grippers (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/onrobot/simready-grippers/resolve/46972bf37f1990cd04be41c840f5ce46443d2b5e/onrobot_rg2_ft/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/onrobot/simready-grippers/tree/46972bf37f1990cd04be41c840f5ce46443d2b5e/onrobot_rg2_ft",
+  "tags": [
+   "openusd",
+   "simready",
+   "onrobot/simready-grippers"
+  ]
+ },
+ {
+  "uid": "simready:onrobot-onrobot-rg6",
+  "id": "onrobot-onrobot-rg6",
+  "name": "Onrobot rg6",
+  "category": "robotika/gripper",
+  "region": "umum",
+  "source": "simready",
+  "author": "onrobot/simready-grippers (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/onrobot/simready-grippers/resolve/46972bf37f1990cd04be41c840f5ce46443d2b5e/onrobot_rg6/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/onrobot/simready-grippers/tree/46972bf37f1990cd04be41c840f5ce46443d2b5e/onrobot_rg6",
+  "tags": [
+   "openusd",
+   "simready",
+   "onrobot/simready-grippers"
+  ]
+ },
+ {
+  "uid": "simready:robotiq-official-robotiq-2f-140-db392299",
+  "id": "robotiq-official-robotiq-2f-140-db392299",
+  "name": "Robotiq 2 F 140",
+  "category": "robotika/gripper",
+  "region": "umum",
+  "source": "simready",
+  "author": "Robotiq-Official/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/Robotiq-Official/simready-assets/resolve/db3922996bee2ab0ba56ebe676c96d7664514c14/Robotiq_2F_140/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/Robotiq-Official/simready-assets/tree/db3922996bee2ab0ba56ebe676c96d7664514c14/Robotiq_2F_140",
+  "tags": [
+   "openusd",
+   "simready",
+   "Robotiq-Official/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:robotiq-official-robotiq-2f-140-c7fa7615",
+  "id": "robotiq-official-robotiq-2f-140-c7fa7615",
+  "name": "Robotiq 2 F 140",
+  "category": "robotika/gripper",
+  "region": "umum",
+  "source": "simready",
+  "author": "Robotiq-Official/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/Robotiq-Official/simready-assets/resolve/c7fa7615a353ebac03990208cbc2aa57426f4c48/Robotiq_2F_140/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/Robotiq-Official/simready-assets/tree/c7fa7615a353ebac03990208cbc2aa57426f4c48/Robotiq_2F_140",
+  "tags": [
+   "openusd",
+   "simready",
+   "Robotiq-Official/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:robotiq-official-robotiq-2f-140-4a7bfe12",
+  "id": "robotiq-official-robotiq-2f-140-4a7bfe12",
+  "name": "Robotiq 2 F 140",
+  "category": "robotika/gripper",
+  "region": "umum",
+  "source": "simready",
+  "author": "Robotiq-Official/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/Robotiq-Official/simready-assets/resolve/4a7bfe12df8b89a3eabb665f092925603dc713c9/Robotiq_2F_140/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/Robotiq-Official/simready-assets/tree/4a7bfe12df8b89a3eabb665f092925603dc713c9/Robotiq_2F_140",
+  "tags": [
+   "openusd",
+   "simready",
+   "Robotiq-Official/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:robotiq-official-robotiq-2f-85-e6e8380e",
+  "id": "robotiq-official-robotiq-2f-85-e6e8380e",
+  "name": "Robotiq 2 F 85",
+  "category": "robotika/gripper",
+  "region": "umum",
+  "source": "simready",
+  "author": "Robotiq-Official/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/Robotiq-Official/simready-assets/resolve/e6e8380e394fcf6fec437e8c56559f9aeb8b4a27/Robotiq_2F_85/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/Robotiq-Official/simready-assets/tree/e6e8380e394fcf6fec437e8c56559f9aeb8b4a27/Robotiq_2F_85",
+  "tags": [
+   "openusd",
+   "simready",
+   "Robotiq-Official/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:robotiq-official-robotiq-2f-85-9c6b0ced",
+  "id": "robotiq-official-robotiq-2f-85-9c6b0ced",
+  "name": "Robotiq 2 F 85",
+  "category": "robotika/gripper",
+  "region": "umum",
+  "source": "simready",
+  "author": "Robotiq-Official/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/Robotiq-Official/simready-assets/resolve/9c6b0cedf0066efd474b3bf473e7eaf7ae7e569f/Robotiq_2F_85/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/Robotiq-Official/simready-assets/tree/9c6b0cedf0066efd474b3bf473e7eaf7ae7e569f/Robotiq_2F_85",
+  "tags": [
+   "openusd",
+   "simready",
+   "Robotiq-Official/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:robotiq-official-robotiq-2f-85-3c296ea9",
+  "id": "robotiq-official-robotiq-2f-85-3c296ea9",
+  "name": "Robotiq 2 F 85",
+  "category": "robotika/gripper",
+  "region": "umum",
+  "source": "simready",
+  "author": "Robotiq-Official/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/Robotiq-Official/simready-assets/resolve/3c296ea93075d743e8ef9a0324d374b639d28123/Robotiq_2F_85/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/Robotiq-Official/simready-assets/tree/3c296ea93075d743e8ef9a0324d374b639d28123/Robotiq_2F_85",
+  "tags": [
+   "openusd",
+   "simready",
+   "Robotiq-Official/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-robotiq-2f-140-a0d9dfba",
+  "id": "nvidia-robotiq-2f-140-a0d9dfba",
+  "name": "Robotiq 2f 140",
+  "category": "robotika/gripper",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/isaacsim-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/isaacsim-assets/resolve/a0d9dfbac5163a7005442ae4fe8f954ff6780093/robotiq_2f_140/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/isaacsim-assets/tree/a0d9dfbac5163a7005442ae4fe8f954ff6780093/robotiq_2f_140",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/isaacsim-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-robotiq-2f-140-c74182d2",
+  "id": "nvidia-robotiq-2f-140-c74182d2",
+  "name": "Robotiq 2f 140",
+  "category": "robotika/gripper",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/isaacsim-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/isaacsim-assets/resolve/c74182d26508a5dcc5fffe8c0915d95f01a19947/robotiq_2f_140/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/isaacsim-assets/tree/c74182d26508a5dcc5fffe8c0915d95f01a19947/robotiq_2f_140",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/isaacsim-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-robotiq-2f-85-a0d9dfba",
+  "id": "nvidia-robotiq-2f-85-a0d9dfba",
+  "name": "Robotiq 2f 85",
+  "category": "robotika/gripper",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/isaacsim-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/isaacsim-assets/resolve/a0d9dfbac5163a7005442ae4fe8f954ff6780093/robotiq_2f_85/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/isaacsim-assets/tree/a0d9dfbac5163a7005442ae4fe8f954ff6780093/robotiq_2f_85",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/isaacsim-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-robotiq-2f-85-c74182d2",
+  "id": "nvidia-robotiq-2f-85-c74182d2",
+  "name": "Robotiq 2f 85",
+  "category": "robotika/gripper",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/isaacsim-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/isaacsim-assets/resolve/c74182d26508a5dcc5fffe8c0915d95f01a19947/robotiq_2f_85/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/isaacsim-assets/tree/c74182d26508a5dcc5fffe8c0915d95f01a19947/robotiq_2f_85",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/isaacsim-assets"
+  ]
+ },
+ {
+  "uid": "simready:robotiq-official-robotiq-hand-e-caebd284",
+  "id": "robotiq-official-robotiq-hand-e-caebd284",
+  "name": "Robotiq Hand E",
+  "category": "robotika/gripper",
+  "region": "umum",
+  "source": "simready",
+  "author": "Robotiq-Official/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/Robotiq-Official/simready-assets/resolve/caebd2848c56ee9db57c0a4bb8ac371924751b6a/Robotiq_Hand_E/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/Robotiq-Official/simready-assets/tree/caebd2848c56ee9db57c0a4bb8ac371924751b6a/Robotiq_Hand_E",
+  "tags": [
+   "openusd",
+   "simready",
+   "Robotiq-Official/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:robotiq-official-robotiq-hand-e-7bb7b202",
+  "id": "robotiq-official-robotiq-hand-e-7bb7b202",
+  "name": "Robotiq Hand E",
+  "category": "robotika/gripper",
+  "region": "umum",
+  "source": "simready",
+  "author": "Robotiq-Official/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/Robotiq-Official/simready-assets/resolve/7bb7b202d9e5f9749f3cee91d1c7f585ba70a5db/Robotiq_Hand_E/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/Robotiq-Official/simready-assets/tree/7bb7b202d9e5f9749f3cee91d1c7f585ba70a5db/Robotiq_Hand_E",
+  "tags": [
+   "openusd",
+   "simready",
+   "Robotiq-Official/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:robotiq-official-robotiq-hand-e-9254b29d",
+  "id": "robotiq-official-robotiq-hand-e-9254b29d",
+  "name": "Robotiq Hand E",
+  "category": "robotika/gripper",
+  "region": "umum",
+  "source": "simready",
+  "author": "Robotiq-Official/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/Robotiq-Official/simready-assets/resolve/9254b29d4e99bac89de2004a4922f8facf0179b1/Robotiq_Hand_E/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/Robotiq-Official/simready-assets/tree/9254b29d4e99bac89de2004a4922f8facf0179b1/Robotiq_Hand_E",
+  "tags": [
+   "openusd",
+   "simready",
+   "Robotiq-Official/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:robotiq-official-robotiq-hand-e-c10",
+  "id": "robotiq-official-robotiq-hand-e-c10",
+  "name": "Robotiq Hand E C10",
+  "category": "robotika/gripper",
+  "region": "umum",
+  "source": "simready",
+  "author": "Robotiq-Official/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/Robotiq-Official/simready-assets/resolve/98562c3ee3a113e3b1d7422f881761e949c783be/Robotiq_Hand_E_C10/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/Robotiq-Official/simready-assets/tree/98562c3ee3a113e3b1d7422f881761e949c783be/Robotiq_Hand_E_C10",
+  "tags": [
+   "openusd",
+   "simready",
+   "Robotiq-Official/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-robotiq-hand-e-robotiq-hand-e-base-a0d9dfba",
+  "id": "nvidia-robotiq-hand-e-robotiq-hand-e-base-a0d9dfba",
+  "name": "Robotiq hand e robotiq hand e base",
+  "category": "robotika/gripper",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/isaacsim-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/isaacsim-assets/resolve/a0d9dfbac5163a7005442ae4fe8f954ff6780093/robotiq_hand_e_robotiq_hand_e_base/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/isaacsim-assets/tree/a0d9dfbac5163a7005442ae4fe8f954ff6780093/robotiq_hand_e_robotiq_hand_e_base",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/isaacsim-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-robotiq-hand-e-robotiq-hand-e-base-c74182d2",
+  "id": "nvidia-robotiq-hand-e-robotiq-hand-e-base-c74182d2",
+  "name": "Robotiq hand e robotiq hand e base",
+  "category": "robotika/gripper",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/isaacsim-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/isaacsim-assets/resolve/c74182d26508a5dcc5fffe8c0915d95f01a19947/robotiq_hand_e_robotiq_hand_e_base/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/isaacsim-assets/tree/c74182d26508a5dcc5fffe8c0915d95f01a19947/robotiq_hand_e_robotiq_hand_e_base",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/isaacsim-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-schunk-egk-25-schunk-egk-25-a0d9dfba",
+  "id": "nvidia-schunk-egk-25-schunk-egk-25-a0d9dfba",
+  "name": "Schunk egk 25 schunk egk 25",
+  "category": "robotika/gripper",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/isaacsim-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/isaacsim-assets/resolve/a0d9dfbac5163a7005442ae4fe8f954ff6780093/schunk_egk_25_schunk_egk_25/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/isaacsim-assets/tree/a0d9dfbac5163a7005442ae4fe8f954ff6780093/schunk_egk_25_schunk_egk_25",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/isaacsim-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-schunk-egk-25-schunk-egk-25-c74182d2",
+  "id": "nvidia-schunk-egk-25-schunk-egk-25-c74182d2",
+  "name": "Schunk egk 25 schunk egk 25",
+  "category": "robotika/gripper",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/isaacsim-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/isaacsim-assets/resolve/c74182d26508a5dcc5fffe8c0915d95f01a19947/schunk_egk_25_schunk_egk_25/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/isaacsim-assets/tree/c74182d26508a5dcc5fffe8c0915d95f01a19947/schunk_egk_25_schunk_egk_25",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/isaacsim-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-schunk-egu-50-schunk-egu-50-a0d9dfba",
+  "id": "nvidia-schunk-egu-50-schunk-egu-50-a0d9dfba",
+  "name": "Schunk egu 50 schunk egu 50",
+  "category": "robotika/gripper",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/isaacsim-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/isaacsim-assets/resolve/a0d9dfbac5163a7005442ae4fe8f954ff6780093/schunk_egu_50_schunk_egu_50/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/isaacsim-assets/tree/a0d9dfbac5163a7005442ae4fe8f954ff6780093/schunk_egu_50_schunk_egu_50",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/isaacsim-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-schunk-egu-50-schunk-egu-50-c74182d2",
+  "id": "nvidia-schunk-egu-50-schunk-egu-50-c74182d2",
+  "name": "Schunk egu 50 schunk egu 50",
+  "category": "robotika/gripper",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/isaacsim-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/isaacsim-assets/resolve/c74182d26508a5dcc5fffe8c0915d95f01a19947/schunk_egu_50_schunk_egu_50/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/isaacsim-assets/tree/c74182d26508a5dcc5fffe8c0915d95f01a19947/schunk_egu_50_schunk_egu_50",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/isaacsim-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-schunk-ezu-35-schunk-ezu-35-a0d9dfba",
+  "id": "nvidia-schunk-ezu-35-schunk-ezu-35-a0d9dfba",
+  "name": "Schunk ezu 35 schunk ezu 35",
+  "category": "robotika/gripper",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/isaacsim-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/isaacsim-assets/resolve/a0d9dfbac5163a7005442ae4fe8f954ff6780093/schunk_ezu_35_schunk_ezu_35/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/isaacsim-assets/tree/a0d9dfbac5163a7005442ae4fe8f954ff6780093/schunk_ezu_35_schunk_ezu_35",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/isaacsim-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-schunk-ezu-35-schunk-ezu-35-c74182d2",
+  "id": "nvidia-schunk-ezu-35-schunk-ezu-35-c74182d2",
+  "name": "Schunk ezu 35 schunk ezu 35",
+  "category": "robotika/gripper",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/isaacsim-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/isaacsim-assets/resolve/c74182d26508a5dcc5fffe8c0915d95f01a19947/schunk_ezu_35_schunk_ezu_35/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/isaacsim-assets/tree/c74182d26508a5dcc5fffe8c0915d95f01a19947/schunk_ezu_35_schunk_ezu_35",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/isaacsim-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-schunk-svh-flat-l-svh-flat-l-v2-a0d9dfba",
+  "id": "nvidia-schunk-svh-flat-l-svh-flat-l-v2-a0d9dfba",
+  "name": "Schunk svh flat l svh flat l v2",
+  "category": "robotika/gripper",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/isaacsim-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/isaacsim-assets/resolve/a0d9dfbac5163a7005442ae4fe8f954ff6780093/schunk_svh_flat_l_svh_flat_l_v2/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/isaacsim-assets/tree/a0d9dfbac5163a7005442ae4fe8f954ff6780093/schunk_svh_flat_l_svh_flat_l_v2",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/isaacsim-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-schunk-svh-flat-l-svh-flat-l-v2-c74182d2",
+  "id": "nvidia-schunk-svh-flat-l-svh-flat-l-v2-c74182d2",
+  "name": "Schunk svh flat l svh flat l v2",
+  "category": "robotika/gripper",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/isaacsim-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/isaacsim-assets/resolve/c74182d26508a5dcc5fffe8c0915d95f01a19947/schunk_svh_flat_l_svh_flat_l_v2/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/isaacsim-assets/tree/c74182d26508a5dcc5fffe8c0915d95f01a19947/schunk_svh_flat_l_svh_flat_l_v2",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/isaacsim-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-schunk-svh-flat-r-svh-flat-r-v2-a0d9dfba",
+  "id": "nvidia-schunk-svh-flat-r-svh-flat-r-v2-a0d9dfba",
+  "name": "Schunk svh flat r svh flat r v2",
+  "category": "robotika/gripper",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/isaacsim-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/isaacsim-assets/resolve/a0d9dfbac5163a7005442ae4fe8f954ff6780093/schunk_svh_flat_r_svh_flat_r_v2/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/isaacsim-assets/tree/a0d9dfbac5163a7005442ae4fe8f954ff6780093/schunk_svh_flat_r_svh_flat_r_v2",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/isaacsim-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-schunk-svh-flat-r-svh-flat-r-v2-c74182d2",
+  "id": "nvidia-schunk-svh-flat-r-svh-flat-r-v2-c74182d2",
+  "name": "Schunk svh flat r svh flat r v2",
+  "category": "robotika/gripper",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/isaacsim-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/isaacsim-assets/resolve/c74182d26508a5dcc5fffe8c0915d95f01a19947/schunk_svh_flat_r_svh_flat_r_v2/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/isaacsim-assets/tree/c74182d26508a5dcc5fffe8c0915d95f01a19947/schunk_svh_flat_r_svh_flat_r_v2",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/isaacsim-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-wonikrobotics-allegrohand-allegro-a0d9dfba",
+  "id": "nvidia-wonikrobotics-allegrohand-allegro-a0d9dfba",
+  "name": "Wonikrobotics allegrohand allegro",
+  "category": "robotika/gripper",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/isaacsim-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/isaacsim-assets/resolve/a0d9dfbac5163a7005442ae4fe8f954ff6780093/wonikrobotics_allegrohand_allegro/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/isaacsim-assets/tree/a0d9dfbac5163a7005442ae4fe8f954ff6780093/wonikrobotics_allegrohand_allegro",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/isaacsim-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-wonikrobotics-allegrohand-allegro-c74182d2",
+  "id": "nvidia-wonikrobotics-allegrohand-allegro-c74182d2",
+  "name": "Wonikrobotics allegrohand allegro",
+  "category": "robotika/gripper",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/isaacsim-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/isaacsim-assets/resolve/c74182d26508a5dcc5fffe8c0915d95f01a19947/wonikrobotics_allegrohand_allegro/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/isaacsim-assets/tree/c74182d26508a5dcc5fffe8c0915d95f01a19947/wonikrobotics_allegrohand_allegro",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/isaacsim-assets"
+  ]
+ }
+]

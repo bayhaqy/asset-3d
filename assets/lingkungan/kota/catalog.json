@@ -1,5 +1,62 @@
 [
  {
+  "uid": "simready:forgecad-articulation-test-bench",
+  "id": "forgecad-articulation-test-bench",
+  "name": "Articulation test bench",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "ForgeCAD/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/ForgeCAD/simready-assets/resolve/72ba38c2422acaba6875bd9206ddd4976dd7c16b/articulation_test_bench/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/ForgeCAD/simready-assets/tree/72ba38c2422acaba6875bd9206ddd4976dd7c16b/articulation_test_bench",
+  "tags": [
+   "openusd",
+   "simready",
+   "ForgeCAD/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:bangku-taman-1",
+  "id": "bangku-taman-1",
+  "name": "Bangku taman 1",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": 81751,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/1e8e2642d339ee7f15c7f1f2c292051bebab9b72/urbanverse_bench_531b7f9d/usd/urbanverse_bench_531b7f9d.usd",
+  "preview": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/1e8e2642d339ee7f15c7f1f2c292051bebab9b72/urbanverse_bench_531b7f9d/usd/.thumbs/256x256/urbanverse_bench_531b7f9d.usd.png",
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/blob/1e8e2642d339ee7f15c7f1f2c292051bebab9b72/urbanverse_bench_531b7f9d/usd/urbanverse_bench_531b7f9d.usd",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:bangku-taman-2",
+  "id": "bangku-taman-2",
+  "name": "Bangku taman 2",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": 7221267,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/1e8e2642d339ee7f15c7f1f2c292051bebab9b72/urbanverse_bench_84426d65/usd/urbanverse_bench_84426d65.usd",
+  "preview": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/1e8e2642d339ee7f15c7f1f2c292051bebab9b72/urbanverse_bench_84426d65/usd/.thumbs/256x256/urbanverse_bench_84426d65.usd.png",
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/blob/1e8e2642d339ee7f15c7f1f2c292051bebab9b72/urbanverse_bench_84426d65/usd/urbanverse_bench_84426d65.usd",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
   "uid": "kaykit:city-builder-bits-base",
   "id": "city-builder-bits-base",
   "name": "base",
@@ -26,6 +83,139 @@
   "download_url": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-City-Builder-Bits-1.0/63976910ca04d16f0fc531b9c614244be8128713/addons/kaykit_city_builder_bits/Assets/gltf/bench.gltf",
   "preview": null,
   "page": "https://github.com/KayKit-Game-Assets/KayKit-City-Builder-Bits-1.0"
+ },
+ {
+  "uid": "simready:physicl-bench-00666607",
+  "id": "physicl-bench-00666607",
+  "name": "Bench 00666607",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/bench_00666607/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/bench_00666607",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-bench-2829dbfe",
+  "id": "physicl-bench-2829dbfe",
+  "name": "Bench 2829dbfe",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/bench_2829dbfe/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/bench_2829dbfe",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-bench-3425538e",
+  "id": "physicl-bench-3425538e",
+  "name": "Bench 3425538e",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/bench_3425538e/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/bench_3425538e",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-bench-69e7d15e",
+  "id": "physicl-bench-69e7d15e",
+  "name": "Bench 69e7d15e",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/bench_69e7d15e/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/bench_69e7d15e",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-bench-9186e9b5",
+  "id": "physicl-bench-9186e9b5",
+  "name": "Bench 9186e9b5",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/bench_9186e9b5/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/bench_9186e9b5",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-bench-c900ef80",
+  "id": "physicl-bench-c900ef80",
+  "name": "Bench c900ef80",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/bench_c900ef80/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/bench_c900ef80",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:forgecad-bench-vise",
+  "id": "forgecad-bench-vise",
+  "name": "Bench vise",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "ForgeCAD/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/ForgeCAD/simready-assets/resolve/0573053fa2c9174ca2a4678a462ec4dfd3035d59/bench_vise/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/ForgeCAD/simready-assets/tree/0573053fa2c9174ca2a4678a462ec4dfd3035d59/bench_vise",
+  "tags": [
+   "openusd",
+   "simready",
+   "ForgeCAD/simready-assets"
+  ]
  },
  {
   "uid": "kaykit:city-builder-bits-box_A",
@@ -378,6 +568,44 @@
   "page": "https://github.com/KayKit-Game-Assets/KayKit-City-Builder-Bits-1.0"
  },
  {
+  "uid": "simready:nvidia-equipment-bench-vise-a01",
+  "id": "nvidia-equipment-bench-vise-a01",
+  "name": "Equipment bench vise a01",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/equipment_bench_vise_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/equipment_bench_vise_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-equipment-bench-vise-heavy-b01",
+  "id": "nvidia-equipment-bench-vise-heavy-b01",
+  "name": "Equipment bench vise heavy b01",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/equipment_bench_vise_heavy_b01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/equipment_bench_vise_heavy_b01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
   "uid": "kaykit:city-builder-bits-firehydrant",
   "id": "city-builder-bits-firehydrant",
   "name": "firehydrant",
@@ -390,6 +618,272 @@
   "download_url": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-City-Builder-Bits-1.0/63976910ca04d16f0fc531b9c614244be8128713/addons/kaykit_city_builder_bits/Assets/gltf/firehydrant.gltf",
   "preview": null,
   "page": "https://github.com/KayKit-Game-Assets/KayKit-City-Builder-Bits-1.0"
+ },
+ {
+  "uid": "simready:projectsim-folding-kneeling-bench",
+  "id": "projectsim-folding-kneeling-bench",
+  "name": "Folding kneeling bench",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "projectsim/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/projectsim/simready-assets/resolve/c980bea3bef5d0bb1afbf5cf5583b56504d5fb84/folding_kneeling_bench/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/projectsim/simready-assets/tree/c980bea3bef5d0bb1afbf5cf5583b56504d5fb84/folding_kneeling_bench",
+  "tags": [
+   "openusd",
+   "simready",
+   "projectsim/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:kontainer-sampah",
+  "id": "kontainer-sampah",
+  "name": "Kontainer sampah besar (dumpster)",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": 1014784,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/d9f49b627032dfc5b759c7d4087d355e85d134c9/urbanverse_dumpster_16ec0aa9/usd/urbanverse_dumpster_16ec0aa9.usd",
+  "preview": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/d9f49b627032dfc5b759c7d4087d355e85d134c9/urbanverse_dumpster_16ec0aa9/usd/.thumbs/256x256/urbanverse_dumpster_16ec0aa9.usd.png",
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/blob/d9f49b627032dfc5b759c7d4087d355e85d134c9/urbanverse_dumpster_16ec0aa9/usd/urbanverse_dumpster_16ec0aa9.usd",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:lapak-koran",
+  "id": "lapak-koran",
+  "name": "Lapak koran",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": 2502019,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/b6788f7162ff888336f29adc23f2b230efe36ed5/urbanverse_newspaper_stand_dabb692d/usd/urbanverse_newspaper_stand_dabb692d.usd",
+  "preview": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/b6788f7162ff888336f29adc23f2b230efe36ed5/urbanverse_newspaper_stand_dabb692d/usd/.thumbs/256x256/urbanverse_newspaper_stand_dabb692d.usd.png",
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/blob/b6788f7162ff888336f29adc23f2b230efe36ed5/urbanverse_newspaper_stand_dabb692d/usd/urbanverse_newspaper_stand_dabb692d.usd",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-lighting-tasklight-adjustablearmbench-a01",
+  "id": "nvidia-lighting-tasklight-adjustablearmbench-a01",
+  "name": "Lighting task Light adjustable Arm Bench a01",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/lighting_taskLight_adjustableArmBench_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/lighting_taskLight_adjustableArmBench_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-lighting-tasklight-linearstripbench-a01",
+  "id": "nvidia-lighting-tasklight-linearstripbench-a01",
+  "name": "Lighting task Light linear Strip Bench a01",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/lighting_taskLight_linearStripBench_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/lighting_taskLight_linearStripBench_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-lighting-tasklight-suspendedlinearbench-a01",
+  "id": "nvidia-lighting-tasklight-suspendedlinearbench-a01",
+  "name": "Lighting task Light suspended Linear Bench a01",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/lighting_taskLight_suspendedLinearBench_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/lighting_taskLight_suspendedLinearBench_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:meja-piknik",
+  "id": "meja-piknik",
+  "name": "Meja piknik",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": 2013822,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/b6788f7162ff888336f29adc23f2b230efe36ed5/urbanverse_picnic_table_629fd23c/usd/urbanverse_picnic_table_629fd23c.usd",
+  "preview": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/b6788f7162ff888336f29adc23f2b230efe36ed5/urbanverse_picnic_table_629fd23c/usd/.thumbs/256x256/urbanverse_picnic_table_629fd23c.usd.png",
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/blob/b6788f7162ff888336f29adc23f2b230efe36ed5/urbanverse_picnic_table_629fd23c/usd/urbanverse_picnic_table_629fd23c.usd",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:perancah-beroda",
+  "id": "perancah-beroda",
+  "name": "Perancah baja beroda",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": 22876,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/scaffold_rolling_steel_a03/simready_usd/sm_scaffold_rolling_steel_a03_01.usd",
+  "preview": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/scaffold_rolling_steel_a03/simready_usd/.thumbs/256x256/sm_scaffold_rolling_steel_a03_01.usd.png",
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/blob/653d91e182011f357cf1644013cc94ddf194d349/scaffold_rolling_steel_a03/simready_usd/sm_scaffold_rolling_steel_a03_01.usd",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:perancah-h-frame",
+  "id": "perancah-h-frame",
+  "name": "Perancah H-frame",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "NdotLight/SimReady_Assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": 18363076,
+  "download_url": "https://huggingface.co/datasets/NdotLight/SimReady_Assets/resolve/63fb6fcc4c91dd46a187eff94d69a4fb1c3b8e34/h_frame_scaffolding/simready_usd/h_frame_scaffolding.usd",
+  "preview": "https://huggingface.co/datasets/NdotLight/SimReady_Assets/resolve/63fb6fcc4c91dd46a187eff94d69a4fb1c3b8e34/h_frame_scaffolding/simready_usd/.thumbs/256x256/h_frame_scaffolding.usd.png",
+  "page": "https://huggingface.co/datasets/NdotLight/SimReady_Assets/blob/63fb6fcc4c91dd46a187eff94d69a4fb1c3b8e34/h_frame_scaffolding/simready_usd/h_frame_scaffolding.usd",
+  "tags": [
+   "openusd",
+   "simready",
+   "NdotLight/SimReady_Assets"
+  ]
+ },
+ {
+  "uid": "simready:quiktech-qt-lab-000001-lab-bench-e4f9b160",
+  "id": "quiktech-qt-lab-000001-lab-bench-e4f9b160",
+  "name": "Qt lab 000001 lab bench",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "quiktech/SimReady-Assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/quiktech/SimReady-Assets/resolve/e4f9b160f0550271244eec7ca9e25f33aa4f1708/qt_lab_000001_lab_bench/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/quiktech/SimReady-Assets/tree/e4f9b160f0550271244eec7ca9e25f33aa4f1708/qt_lab_000001_lab_bench",
+  "tags": [
+   "openusd",
+   "simready",
+   "quiktech/SimReady-Assets"
+  ]
+ },
+ {
+  "uid": "simready:quiktech-qt-lab-000001-lab-bench-081f2338",
+  "id": "quiktech-qt-lab-000001-lab-bench-081f2338",
+  "name": "Qt lab 000001 lab bench",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "quiktech/SimReady-Assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/quiktech/SimReady-Assets/resolve/081f23386c5fad6cf2c4466a3758ce4353b69308/qt_lab_000001_lab_bench/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/quiktech/SimReady-Assets/tree/081f23386c5fad6cf2c4466a3758ce4353b69308/qt_lab_000001_lab_bench",
+  "tags": [
+   "openusd",
+   "simready",
+   "quiktech/SimReady-Assets"
+  ]
+ },
+ {
+  "uid": "simready:quiktech-qt-lab-000012-clean-bench-de175f44",
+  "id": "quiktech-qt-lab-000012-clean-bench-de175f44",
+  "name": "Qt lab 000012 clean bench",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "quiktech/SimReady-Assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/quiktech/SimReady-Assets/resolve/de175f4459e0c7f6ecc756d213eaae75432876ff/qt_lab_000012_clean_bench/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/quiktech/SimReady-Assets/tree/de175f4459e0c7f6ecc756d213eaae75432876ff/qt_lab_000012_clean_bench",
+  "tags": [
+   "openusd",
+   "simready",
+   "quiktech/SimReady-Assets"
+  ]
+ },
+ {
+  "uid": "simready:quiktech-qt-lab-000012-clean-bench-081f2338",
+  "id": "quiktech-qt-lab-000012-clean-bench-081f2338",
+  "name": "Qt lab 000012 clean bench",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "quiktech/SimReady-Assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/quiktech/SimReady-Assets/resolve/081f23386c5fad6cf2c4466a3758ce4353b69308/qt_lab_000012_clean_bench/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/quiktech/SimReady-Assets/tree/081f23386c5fad6cf2c4466a3758ce4353b69308/qt_lab_000012_clean_bench",
+  "tags": [
+   "openusd",
+   "simready",
+   "quiktech/SimReady-Assets"
+  ]
+ },
+ {
+  "uid": "simready:quiktech-qt-lab-000014-lab-bench",
+  "id": "quiktech-qt-lab-000014-lab-bench",
+  "name": "Qt lab 000014 lab bench",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "quiktech/SimReady-Assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/quiktech/SimReady-Assets/resolve/12942d85ab0413771a7fc59414810a24dd0c7c3c/qt_lab_000014_lab_bench/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/quiktech/SimReady-Assets/tree/12942d85ab0413771a7fc59414810a24dd0c7c3c/qt_lab_000014_lab_bench",
+  "tags": [
+   "openusd",
+   "simready",
+   "quiktech/SimReady-Assets"
+  ]
  },
  {
   "uid": "kaykit:city-builder-bits-road_corner",
@@ -476,6 +970,82 @@
   "page": "https://github.com/KayKit-Game-Assets/KayKit-City-Builder-Bits-1.0"
  },
  {
+  "uid": "simready:nvidia-servicetool-spraygunstand-benchmount-a01",
+  "id": "nvidia-servicetool-spraygunstand-benchmount-a01",
+  "name": "Service Tool spray Gun Stand bench Mount a01",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/serviceTool_sprayGunStand_benchMount_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/serviceTool_sprayGunStand_benchMount_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:projectsim-sliding-transfer-bench",
+  "id": "projectsim-sliding-transfer-bench",
+  "name": "Sliding transfer bench",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "projectsim/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/projectsim/simready-assets/resolve/00df61f5cd6c5b7430307506983c694006dd3400/sliding_transfer_bench/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/projectsim/simready-assets/tree/00df61f5cd6c5b7430307506983c694006dd3400/sliding_transfer_bench",
+  "tags": [
+   "openusd",
+   "simready",
+   "projectsim/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-storage-locker-double-bench-b01",
+  "id": "nvidia-storage-locker-double-bench-b01",
+  "name": "Storage locker double bench b01",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/storage_locker_double_bench_b01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/storage_locker_double_bench_b01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-storage-locker-double-bench-b03",
+  "id": "nvidia-storage-locker-double-bench-b03",
+  "name": "Storage locker double bench b03",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/storage_locker_double_bench_b03/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/storage_locker_double_bench_b03",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
   "uid": "kaykit:city-builder-bits-streetlight",
   "id": "city-builder-bits-streetlight",
   "name": "streetlight",
@@ -488,6 +1058,44 @@
   "download_url": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-City-Builder-Bits-1.0/63976910ca04d16f0fc531b9c614244be8128713/addons/kaykit_city_builder_bits/Assets/gltf/streetlight.gltf",
   "preview": null,
   "page": "https://github.com/KayKit-Game-Assets/KayKit-City-Builder-Bits-1.0"
+ },
+ {
+  "uid": "simready:tempat-sampah-jalan",
+  "id": "tempat-sampah-jalan",
+  "name": "Tempat sampah jalan",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": 61257,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/268bfef74d551bbeb196f3febd9d1274e2295150/urbanverse_trash_bin_79380cb7/usd/urbanverse_trash_bin_79380cb7.usd",
+  "preview": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/268bfef74d551bbeb196f3febd9d1274e2295150/urbanverse_trash_bin_79380cb7/usd/.thumbs/256x256/urbanverse_trash_bin_79380cb7.usd.png",
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/blob/268bfef74d551bbeb196f3febd9d1274e2295150/urbanverse_trash_bin_79380cb7/usd/urbanverse_trash_bin_79380cb7.usd",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:tong-sampah-beroda",
+  "id": "tong-sampah-beroda",
+  "name": "Tong sampah beroda",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "ForgeCAD/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": 6671,
+  "download_url": "https://huggingface.co/datasets/ForgeCAD/simready-assets/resolve/65920f9ea74b580e137ba9886964ca256256b421/wheelie_bin/simready_usd/wheelie_bin.usda",
+  "preview": "https://huggingface.co/datasets/ForgeCAD/simready-assets/resolve/65920f9ea74b580e137ba9886964ca256256b421/wheelie_bin/simready_usd/.thumbs/256x256/wheelie_bin.usda.png",
+  "page": "https://huggingface.co/datasets/ForgeCAD/simready-assets/blob/65920f9ea74b580e137ba9886964ca256256b421/wheelie_bin/simready_usd/wheelie_bin.usda",
+  "tags": [
+   "openusd",
+   "simready",
+   "ForgeCAD/simready-assets"
+  ]
  },
  {
   "uid": "kaykit:city-builder-bits-trafficlight_A",
@@ -558,6 +1166,1108 @@
   "download_url": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-City-Builder-Bits-1.0/63976910ca04d16f0fc531b9c614244be8128713/addons/kaykit_city_builder_bits/Assets/gltf/trash_B.gltf",
   "preview": null,
   "page": "https://github.com/KayKit-Game-Assets/KayKit-City-Builder-Bits-1.0"
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-advertising-board-69b45f00",
+  "id": "ucla-vail-urbanverse-advertising-board-69b45f00",
+  "name": "Urbanverse advertising board 69b45f00",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/a6392e8a57f6aa193587ec0ded2c7926a1cd8dbf/urbanverse_advertising_board_69b45f00/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/a6392e8a57f6aa193587ec0ded2c7926a1cd8dbf/urbanverse_advertising_board_69b45f00",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-bench-01a5b644",
+  "id": "ucla-vail-urbanverse-bench-01a5b644",
+  "name": "Urbanverse bench 01a5b644",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/12a95b22f3348a33bf63e6bc8a5bee79c153ebee/urbanverse_bench_01a5b644/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/12a95b22f3348a33bf63e6bc8a5bee79c153ebee/urbanverse_bench_01a5b644",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-bench-2ba35573",
+  "id": "ucla-vail-urbanverse-bench-2ba35573",
+  "name": "Urbanverse bench 2ba35573",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/8d82138ba361303dc7af8904498f73e2d169c1e6/urbanverse_bench_2ba35573/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/8d82138ba361303dc7af8904498f73e2d169c1e6/urbanverse_bench_2ba35573",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-bench-2e2a5748",
+  "id": "ucla-vail-urbanverse-bench-2e2a5748",
+  "name": "Urbanverse bench 2e2a5748",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/8d82138ba361303dc7af8904498f73e2d169c1e6/urbanverse_bench_2e2a5748/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/8d82138ba361303dc7af8904498f73e2d169c1e6/urbanverse_bench_2e2a5748",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-bench-2eec0b2d",
+  "id": "ucla-vail-urbanverse-bench-2eec0b2d",
+  "name": "Urbanverse bench 2eec0b2d",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/aabec84139b62b7e68717589c56211ceb79e9615/urbanverse_bench_2eec0b2d/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/aabec84139b62b7e68717589c56211ceb79e9615/urbanverse_bench_2eec0b2d",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-bench-43dfa281",
+  "id": "ucla-vail-urbanverse-bench-43dfa281",
+  "name": "Urbanverse bench 43dfa281",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/1e8e2642d339ee7f15c7f1f2c292051bebab9b72/urbanverse_bench_43dfa281/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/1e8e2642d339ee7f15c7f1f2c292051bebab9b72/urbanverse_bench_43dfa281",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-bench-4ae7c7c3",
+  "id": "ucla-vail-urbanverse-bench-4ae7c7c3",
+  "name": "Urbanverse bench 4ae7c7c3",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/1e8e2642d339ee7f15c7f1f2c292051bebab9b72/urbanverse_bench_4ae7c7c3/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/1e8e2642d339ee7f15c7f1f2c292051bebab9b72/urbanverse_bench_4ae7c7c3",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-bench-7d54260d",
+  "id": "ucla-vail-urbanverse-bench-7d54260d",
+  "name": "Urbanverse bench 7d54260d",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/1e8e2642d339ee7f15c7f1f2c292051bebab9b72/urbanverse_bench_7d54260d/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/1e8e2642d339ee7f15c7f1f2c292051bebab9b72/urbanverse_bench_7d54260d",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-bench-82cadef8",
+  "id": "ucla-vail-urbanverse-bench-82cadef8",
+  "name": "Urbanverse bench 82cadef8",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/1e8e2642d339ee7f15c7f1f2c292051bebab9b72/urbanverse_bench_82cadef8/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/1e8e2642d339ee7f15c7f1f2c292051bebab9b72/urbanverse_bench_82cadef8",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-bench-89293f60",
+  "id": "ucla-vail-urbanverse-bench-89293f60",
+  "name": "Urbanverse bench 89293f60",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/1e8e2642d339ee7f15c7f1f2c292051bebab9b72/urbanverse_bench_89293f60/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/1e8e2642d339ee7f15c7f1f2c292051bebab9b72/urbanverse_bench_89293f60",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-bench-8fa1515f",
+  "id": "ucla-vail-urbanverse-bench-8fa1515f",
+  "name": "Urbanverse bench 8fa1515f",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/1e8e2642d339ee7f15c7f1f2c292051bebab9b72/urbanverse_bench_8fa1515f/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/1e8e2642d339ee7f15c7f1f2c292051bebab9b72/urbanverse_bench_8fa1515f",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-bench-94344063",
+  "id": "ucla-vail-urbanverse-bench-94344063",
+  "name": "Urbanverse bench 94344063",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/1e8e2642d339ee7f15c7f1f2c292051bebab9b72/urbanverse_bench_94344063/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/1e8e2642d339ee7f15c7f1f2c292051bebab9b72/urbanverse_bench_94344063",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-bench-a44c0a41",
+  "id": "ucla-vail-urbanverse-bench-a44c0a41",
+  "name": "Urbanverse bench a44c0a41",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/1e8e2642d339ee7f15c7f1f2c292051bebab9b72/urbanverse_bench_a44c0a41/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/1e8e2642d339ee7f15c7f1f2c292051bebab9b72/urbanverse_bench_a44c0a41",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-bench-a6da0dff",
+  "id": "ucla-vail-urbanverse-bench-a6da0dff",
+  "name": "Urbanverse bench a6da0dff",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/1e8e2642d339ee7f15c7f1f2c292051bebab9b72/urbanverse_bench_a6da0dff/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/1e8e2642d339ee7f15c7f1f2c292051bebab9b72/urbanverse_bench_a6da0dff",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-bench-afb45c7c",
+  "id": "ucla-vail-urbanverse-bench-afb45c7c",
+  "name": "Urbanverse bench afb45c7c",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/d36338e9a0d3f07d217fefcfaaa9f462c306d8b2/urbanverse_bench_afb45c7c/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/d36338e9a0d3f07d217fefcfaaa9f462c306d8b2/urbanverse_bench_afb45c7c",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-bench-b7a637e5",
+  "id": "ucla-vail-urbanverse-bench-b7a637e5",
+  "name": "Urbanverse bench b7a637e5",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/d36338e9a0d3f07d217fefcfaaa9f462c306d8b2/urbanverse_bench_b7a637e5/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/d36338e9a0d3f07d217fefcfaaa9f462c306d8b2/urbanverse_bench_b7a637e5",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-bench-bb575382",
+  "id": "ucla-vail-urbanverse-bench-bb575382",
+  "name": "Urbanverse bench bb575382",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/d36338e9a0d3f07d217fefcfaaa9f462c306d8b2/urbanverse_bench_bb575382/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/d36338e9a0d3f07d217fefcfaaa9f462c306d8b2/urbanverse_bench_bb575382",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-bench-c18b7327",
+  "id": "ucla-vail-urbanverse-bench-c18b7327",
+  "name": "Urbanverse bench c18b7327",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/d36338e9a0d3f07d217fefcfaaa9f462c306d8b2/urbanverse_bench_c18b7327/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/d36338e9a0d3f07d217fefcfaaa9f462c306d8b2/urbanverse_bench_c18b7327",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-bench-c214a034",
+  "id": "ucla-vail-urbanverse-bench-c214a034",
+  "name": "Urbanverse bench c214a034",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/d36338e9a0d3f07d217fefcfaaa9f462c306d8b2/urbanverse_bench_c214a034/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/d36338e9a0d3f07d217fefcfaaa9f462c306d8b2/urbanverse_bench_c214a034",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-bench-d03d0edd",
+  "id": "ucla-vail-urbanverse-bench-d03d0edd",
+  "name": "Urbanverse bench d03d0edd",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/d36338e9a0d3f07d217fefcfaaa9f462c306d8b2/urbanverse_bench_d03d0edd/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/d36338e9a0d3f07d217fefcfaaa9f462c306d8b2/urbanverse_bench_d03d0edd",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-caution-sign-1a15ec7e",
+  "id": "ucla-vail-urbanverse-caution-sign-1a15ec7e",
+  "name": "Urbanverse caution sign 1a15ec7e",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/26a8a585e3b2a48e690d736a7ae3b11eafdab695/urbanverse_caution_sign_1a15ec7e/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/26a8a585e3b2a48e690d736a7ae3b11eafdab695/urbanverse_caution_sign_1a15ec7e",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-caution-sign-de34d408",
+  "id": "ucla-vail-urbanverse-caution-sign-de34d408",
+  "name": "Urbanverse caution sign de34d408",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/aabec84139b62b7e68717589c56211ceb79e9615/urbanverse_caution_sign_de34d408/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/aabec84139b62b7e68717589c56211ceb79e9615/urbanverse_caution_sign_de34d408",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-chair-c9335640",
+  "id": "ucla-vail-urbanverse-chair-c9335640",
+  "name": "Urbanverse chair c9335640",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/a6392e8a57f6aa193587ec0ded2c7926a1cd8dbf/urbanverse_chair_c9335640/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/a6392e8a57f6aa193587ec0ded2c7926a1cd8dbf/urbanverse_chair_c9335640",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-fence-9c5ad29c",
+  "id": "ucla-vail-urbanverse-fence-9c5ad29c",
+  "name": "Urbanverse fence 9c5ad29c",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/fbd51b1bedd54c30b6b1a2a25ba17075227279c9/urbanverse_fence_9c5ad29c/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/fbd51b1bedd54c30b6b1a2a25ba17075227279c9/urbanverse_fence_9c5ad29c",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-gate-9320129d",
+  "id": "ucla-vail-urbanverse-gate-9320129d",
+  "name": "Urbanverse gate 9320129d",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/fbd51b1bedd54c30b6b1a2a25ba17075227279c9/urbanverse_gate_9320129d/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/fbd51b1bedd54c30b6b1a2a25ba17075227279c9/urbanverse_gate_9320129d",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-guard-rail-0b32df10",
+  "id": "ucla-vail-urbanverse-guard-rail-0b32df10",
+  "name": "Urbanverse guard rail 0b32df10",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/d9f49b627032dfc5b759c7d4087d355e85d134c9/urbanverse_guard_rail_0b32df10/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/d9f49b627032dfc5b759c7d4087d355e85d134c9/urbanverse_guard_rail_0b32df10",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-guard-rail-6536ee09",
+  "id": "ucla-vail-urbanverse-guard-rail-6536ee09",
+  "name": "Urbanverse guard rail 6536ee09",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/fbd51b1bedd54c30b6b1a2a25ba17075227279c9/urbanverse_guard_rail_6536ee09/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/fbd51b1bedd54c30b6b1a2a25ba17075227279c9/urbanverse_guard_rail_6536ee09",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-guard-rail-74af27a3",
+  "id": "ucla-vail-urbanverse-guard-rail-74af27a3",
+  "name": "Urbanverse guard rail 74af27a3",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/fbd51b1bedd54c30b6b1a2a25ba17075227279c9/urbanverse_guard_rail_74af27a3/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/fbd51b1bedd54c30b6b1a2a25ba17075227279c9/urbanverse_guard_rail_74af27a3",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-guard-rail-bf67351d",
+  "id": "ucla-vail-urbanverse-guard-rail-bf67351d",
+  "name": "Urbanverse guard rail bf67351d",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/d36338e9a0d3f07d217fefcfaaa9f462c306d8b2/urbanverse_guard_rail_bf67351d/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/d36338e9a0d3f07d217fefcfaaa9f462c306d8b2/urbanverse_guard_rail_bf67351d",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-guard-stone-0acbba8f",
+  "id": "ucla-vail-urbanverse-guard-stone-0acbba8f",
+  "name": "Urbanverse guard stone 0acbba8f",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/26a8a585e3b2a48e690d736a7ae3b11eafdab695/urbanverse_guard_stone_0acbba8f/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/26a8a585e3b2a48e690d736a7ae3b11eafdab695/urbanverse_guard_stone_0acbba8f",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-mailbox-1a01e9f7",
+  "id": "ucla-vail-urbanverse-mailbox-1a01e9f7",
+  "name": "Urbanverse mailbox 1a01e9f7",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/aabec84139b62b7e68717589c56211ceb79e9615/urbanverse_mailbox_1a01e9f7/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/aabec84139b62b7e68717589c56211ceb79e9615/urbanverse_mailbox_1a01e9f7",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-mailbox-1dc9dfe1",
+  "id": "ucla-vail-urbanverse-mailbox-1dc9dfe1",
+  "name": "Urbanverse mailbox 1dc9dfe1",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/d9f49b627032dfc5b759c7d4087d355e85d134c9/urbanverse_mailbox_1dc9dfe1/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/d9f49b627032dfc5b759c7d4087d355e85d134c9/urbanverse_mailbox_1dc9dfe1",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-mailbox-232e77fc",
+  "id": "ucla-vail-urbanverse-mailbox-232e77fc",
+  "name": "Urbanverse mailbox 232e77fc",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/8d82138ba361303dc7af8904498f73e2d169c1e6/urbanverse_mailbox_232e77fc/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/8d82138ba361303dc7af8904498f73e2d169c1e6/urbanverse_mailbox_232e77fc",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-mailbox-3376b03e",
+  "id": "ucla-vail-urbanverse-mailbox-3376b03e",
+  "name": "Urbanverse mailbox 3376b03e",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/aabec84139b62b7e68717589c56211ceb79e9615/urbanverse_mailbox_3376b03e/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/aabec84139b62b7e68717589c56211ceb79e9615/urbanverse_mailbox_3376b03e",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-mailbox-496244e6",
+  "id": "ucla-vail-urbanverse-mailbox-496244e6",
+  "name": "Urbanverse mailbox 496244e6",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/75062c78b7607258c9cee34189b4391bcef3d689/urbanverse_mailbox_496244e6/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/75062c78b7607258c9cee34189b4391bcef3d689/urbanverse_mailbox_496244e6",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-mailbox-4a3f79ee",
+  "id": "ucla-vail-urbanverse-mailbox-4a3f79ee",
+  "name": "Urbanverse mailbox 4a3f79ee",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/75062c78b7607258c9cee34189b4391bcef3d689/urbanverse_mailbox_4a3f79ee/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/75062c78b7607258c9cee34189b4391bcef3d689/urbanverse_mailbox_4a3f79ee",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-mailbox-6cf41ee1",
+  "id": "ucla-vail-urbanverse-mailbox-6cf41ee1",
+  "name": "Urbanverse mailbox 6cf41ee1",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/75062c78b7607258c9cee34189b4391bcef3d689/urbanverse_mailbox_6cf41ee1/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/75062c78b7607258c9cee34189b4391bcef3d689/urbanverse_mailbox_6cf41ee1",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-mailbox-ca4040f4",
+  "id": "ucla-vail-urbanverse-mailbox-ca4040f4",
+  "name": "Urbanverse mailbox ca4040f4",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/d36338e9a0d3f07d217fefcfaaa9f462c306d8b2/urbanverse_mailbox_ca4040f4/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/d36338e9a0d3f07d217fefcfaaa9f462c306d8b2/urbanverse_mailbox_ca4040f4",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-parcels-707147fb",
+  "id": "ucla-vail-urbanverse-parcels-707147fb",
+  "name": "Urbanverse parcels 707147fb",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/75062c78b7607258c9cee34189b4391bcef3d689/urbanverse_parcels_707147fb/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/75062c78b7607258c9cee34189b4391bcef3d689/urbanverse_parcels_707147fb",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-parcels-73f58862",
+  "id": "ucla-vail-urbanverse-parcels-73f58862",
+  "name": "Urbanverse parcels 73f58862",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/75062c78b7607258c9cee34189b4391bcef3d689/urbanverse_parcels_73f58862/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/75062c78b7607258c9cee34189b4391bcef3d689/urbanverse_parcels_73f58862",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-parcels-761d50df",
+  "id": "ucla-vail-urbanverse-parcels-761d50df",
+  "name": "Urbanverse parcels 761d50df",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/75062c78b7607258c9cee34189b4391bcef3d689/urbanverse_parcels_761d50df/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/75062c78b7607258c9cee34189b4391bcef3d689/urbanverse_parcels_761d50df",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-parcels-c42a1290",
+  "id": "ucla-vail-urbanverse-parcels-c42a1290",
+  "name": "Urbanverse parcels c42a1290",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/d36338e9a0d3f07d217fefcfaaa9f462c306d8b2/urbanverse_parcels_c42a1290/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/d36338e9a0d3f07d217fefcfaaa9f462c306d8b2/urbanverse_parcels_c42a1290",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-plant-pot-1c900ca6",
+  "id": "ucla-vail-urbanverse-plant-pot-1c900ca6",
+  "name": "Urbanverse plant pot 1c900ca6",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/d9f49b627032dfc5b759c7d4087d355e85d134c9/urbanverse_plant_pot_1c900ca6/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/d9f49b627032dfc5b759c7d4087d355e85d134c9/urbanverse_plant_pot_1c900ca6",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-postbox-46d91bc6",
+  "id": "ucla-vail-urbanverse-postbox-46d91bc6",
+  "name": "Urbanverse postbox 46d91bc6",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/1463428ac64e9e7200b3defa3cd44650973cd1ac/urbanverse_postbox_46d91bc6/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/1463428ac64e9e7200b3defa3cd44650973cd1ac/urbanverse_postbox_46d91bc6",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-postbox-b5702c67",
+  "id": "ucla-vail-urbanverse-postbox-b5702c67",
+  "name": "Urbanverse postbox b5702c67",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/d36338e9a0d3f07d217fefcfaaa9f462c306d8b2/urbanverse_postbox_b5702c67/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/d36338e9a0d3f07d217fefcfaaa9f462c306d8b2/urbanverse_postbox_b5702c67",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-street-food-stall-e451f91d",
+  "id": "ucla-vail-urbanverse-street-food-stall-e451f91d",
+  "name": "Urbanverse street food stall e451f91d",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/12a95b22f3348a33bf63e6bc8a5bee79c153ebee/urbanverse_street_food_stall_e451f91d/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/12a95b22f3348a33bf63e6bc8a5bee79c153ebee/urbanverse_street_food_stall_e451f91d",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-surveillance-camera-a81e0115",
+  "id": "ucla-vail-urbanverse-surveillance-camera-a81e0115",
+  "name": "Urbanverse surveillance camera a81e0115",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/d36338e9a0d3f07d217fefcfaaa9f462c306d8b2/urbanverse_surveillance_camera_a81e0115/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/d36338e9a0d3f07d217fefcfaaa9f462c306d8b2/urbanverse_surveillance_camera_a81e0115",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-telephone-booth-66ab8d58",
+  "id": "ucla-vail-urbanverse-telephone-booth-66ab8d58",
+  "name": "Urbanverse telephone booth 66ab8d58",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/920d08b96eeeaa600fb96a1278cb740760b68097/urbanverse_telephone_booth_66ab8d58/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/920d08b96eeeaa600fb96a1278cb740760b68097/urbanverse_telephone_booth_66ab8d58",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-telephone-booth-b9033372",
+  "id": "ucla-vail-urbanverse-telephone-booth-b9033372",
+  "name": "Urbanverse telephone booth b9033372",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/d36338e9a0d3f07d217fefcfaaa9f462c306d8b2/urbanverse_telephone_booth_b9033372/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/d36338e9a0d3f07d217fefcfaaa9f462c306d8b2/urbanverse_telephone_booth_b9033372",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-trash-bin-1497fe85",
+  "id": "ucla-vail-urbanverse-trash-bin-1497fe85",
+  "name": "Urbanverse trash bin 1497fe85",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/121de7864631b512ce697b13ad88a26998debde8/urbanverse_trash_bin_1497fe85/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/121de7864631b512ce697b13ad88a26998debde8/urbanverse_trash_bin_1497fe85",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-trash-bin-2b359b9b",
+  "id": "ucla-vail-urbanverse-trash-bin-2b359b9b",
+  "name": "Urbanverse trash bin 2b359b9b",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/a6392e8a57f6aa193587ec0ded2c7926a1cd8dbf/urbanverse_trash_bin_2b359b9b/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/a6392e8a57f6aa193587ec0ded2c7926a1cd8dbf/urbanverse_trash_bin_2b359b9b",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-trash-bin-3057e7f5",
+  "id": "ucla-vail-urbanverse-trash-bin-3057e7f5",
+  "name": "Urbanverse trash bin 3057e7f5",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/05540e3bb305dd6a1052b152ea3666a95d02e4db/urbanverse_trash_bin_3057e7f5/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/05540e3bb305dd6a1052b152ea3666a95d02e4db/urbanverse_trash_bin_3057e7f5",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-trash-bin-40ec271e",
+  "id": "ucla-vail-urbanverse-trash-bin-40ec271e",
+  "name": "Urbanverse trash bin 40ec271e",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/920d08b96eeeaa600fb96a1278cb740760b68097/urbanverse_trash_bin_40ec271e/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/920d08b96eeeaa600fb96a1278cb740760b68097/urbanverse_trash_bin_40ec271e",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-trash-bin-4f14b949",
+  "id": "ucla-vail-urbanverse-trash-bin-4f14b949",
+  "name": "Urbanverse trash bin 4f14b949",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/920d08b96eeeaa600fb96a1278cb740760b68097/urbanverse_trash_bin_4f14b949/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/920d08b96eeeaa600fb96a1278cb740760b68097/urbanverse_trash_bin_4f14b949",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-trash-bin-6793e373",
+  "id": "ucla-vail-urbanverse-trash-bin-6793e373",
+  "name": "Urbanverse trash bin 6793e373",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/268bfef74d551bbeb196f3febd9d1274e2295150/urbanverse_trash_bin_6793e373/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/268bfef74d551bbeb196f3febd9d1274e2295150/urbanverse_trash_bin_6793e373",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-trash-bin-6be8f9bd",
+  "id": "ucla-vail-urbanverse-trash-bin-6be8f9bd",
+  "name": "Urbanverse trash bin 6be8f9bd",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/a6392e8a57f6aa193587ec0ded2c7926a1cd8dbf/urbanverse_trash_bin_6be8f9bd/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/a6392e8a57f6aa193587ec0ded2c7926a1cd8dbf/urbanverse_trash_bin_6be8f9bd",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-trash-bin-8f933c82",
+  "id": "ucla-vail-urbanverse-trash-bin-8f933c82",
+  "name": "Urbanverse trash bin 8f933c82",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/268bfef74d551bbeb196f3febd9d1274e2295150/urbanverse_trash_bin_8f933c82/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/268bfef74d551bbeb196f3febd9d1274e2295150/urbanverse_trash_bin_8f933c82",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-vending-machine-47685551",
+  "id": "ucla-vail-urbanverse-vending-machine-47685551",
+  "name": "Urbanverse vending machine 47685551",
+  "category": "lingkungan/kota",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/268bfef74d551bbeb196f3febd9d1274e2295150/urbanverse_vending_machine_47685551/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/268bfef74d551bbeb196f3febd9d1274e2295150/urbanverse_vending_machine_47685551",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
  },
  {
   "uid": "kaykit:city-builder-bits-watertower",

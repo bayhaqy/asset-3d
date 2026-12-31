@@ -1,16 +1,21 @@
 # asset-3d
 
-Katalog 2754 model 3D dari 4 sumber, dikelompokkan per kategori dan sub-kategori.
+Katalog 9237 model 3D dari 5 sumber, dikelompokkan per kategori dan sub-kategori.
 Repo ini menyimpan katalog dan pengunduh, bukan file modelnya (totalnya beberapa GB). File diambil langsung dari repo pembuatnya.
+Katalog utama terpecah menjadi `catalog.json` (sumber lama) dan `catalog-simready-1.json`, `catalog-simready-2.json`, dan seterusnya (SimReady); `tools/ambil.mjs` menggabungkannya otomatis.
+Sumber `simready` berisi seluruh 6483 aset publik NVIDIA SimReady Central (OpenUSD untuk simulasi).
 
 ## Pakai (Node 18+)
 
     node tools/ambil.mjs --cari angkot
     node tools/ambil.mjs --kategori kendaraan
     node tools/ambil.mjs chalidade:becak pandhu:angkot --ke downloads
+    node tools/ambil.mjs --cari simready
+    node tools/ambil.mjs simready:truk-jungkit-abu --ke downloads
 
 Hasil unduhan tersusun per kategori/sub-kategori, disertai ATTRIBUTION.md.
 Aset dengan nama mirip dari sumber berbeda sengaja dipertahankan sebagai alternatif.
+Aset `simready:` berformat OpenUSD (.usd/.usda) untuk simulasi (mis. Isaac Sim/Omniverse), bukan GLB game browser; pengunduh mengambil seluruh paket foldernya karena file utama mereferensikan payload/tekstur relatif. Ukuran paket bisa jauh lebih besar dari ukuran file utama; sebagian entri simready ukuran file utamanya tidak dicatat di katalog.
 
 ## Sumber dan lisensi
 
@@ -18,9 +23,9 @@ Lihat [SOURCES.md](SOURCES.md). Lisensi mengikuti sumber masing-masing, baca seb
 
 ## Kategori
 
-### bangunan (136)
+### bangunan (251)
 
-- [fasilitas-publik](assets/bangunan/fasilitas-publik/) (11)
+- [fasilitas-publik](assets/bangunan/fasilitas-publik/) (126)
 - [hunian](assets/bangunan/hunian/) (26)
 - [ibadah-gerbang-makam](assets/bangunan/ibadah-gerbang-makam/) (12)
 - [jasa](assets/bangunan/jasa/) (8)
@@ -30,15 +35,15 @@ Lihat [SOURCES.md](SOURCES.md). Lisensi mengikuti sumber masing-masing, baca seb
 - [olahraga](assets/bangunan/olahraga/) (3)
 - [toko-usaha](assets/bangunan/toko-usaha/) (26)
 
-### barang (334)
+### barang (5594)
 
 - [alat-musik](assets/barang/alat-musik/) (8)
-- [dapur-makanan](assets/barang/dapur-makanan/) (144)
-- [olahraga-hobi](assets/barang/olahraga-hobi/) (8)
-- [perintilan](assets/barang/perintilan/) (49)
-- [produk-elektronik](assets/barang/produk-elektronik/) (23)
+- [dapur-makanan](assets/barang/dapur-makanan/) (1481)
+- [olahraga-hobi](assets/barang/olahraga-hobi/) (60)
+- [perintilan](assets/barang/perintilan/) (3571)
+- [produk-elektronik](assets/barang/produk-elektronik/) (29)
 - [prototipe](assets/barang/prototipe/) (72)
-- [rumah-tangga](assets/barang/rumah-tangga/) (15)
+- [rumah-tangga](assets/barang/rumah-tangga/) (358)
 - [tas-perlengkapan](assets/barang/tas-perlengkapan/) (15)
 
 ### dunia-virtual (991)
@@ -70,18 +75,18 @@ Lihat [SOURCES.md](SOURCES.md). Lisensi mengikuti sumber masing-masing, baca seb
 - [luar-angkasa](assets/fantasi/luar-angkasa/) (57)
 - [medieval](assets/fantasi/medieval/) (221)
 
-### hewan (44)
+### hewan (49)
 
 - [air](assets/hewan/air/) (6)
-- [burung](assets/hewan/burung/) (3)
-- [peliharaan](assets/hewan/peliharaan/) (5)
+- [burung](assets/hewan/burung/) (4)
+- [peliharaan](assets/hewan/peliharaan/) (9)
 - [reptil](assets/hewan/reptil/) (16)
 - [ternak](assets/hewan/ternak/) (14)
 
-### interior (122)
+### interior (548)
 
-- [elektronik](assets/interior/elektronik/) (15)
-- [furnitur](assets/interior/furnitur/) (74)
+- [elektronik](assets/interior/elektronik/) (220)
+- [furnitur](assets/interior/furnitur/) (295)
 - [pintu](assets/interior/pintu/) (6)
 - [ruangan](assets/interior/ruangan/) (15)
 - [ruangan-lantai](assets/interior/ruangan-lantai/) (12)
@@ -96,42 +101,48 @@ Lihat [SOURCES.md](SOURCES.md). Lisensi mengikuti sumber masing-masing, baca seb
 - [profesi](assets/karakter/profesi/) (32)
 - [warga](assets/karakter/warga/) (56)
 
-### kendaraan (59)
+### kendaraan (87)
 
 - [air](assets/kendaraan/air/) (1)
-- [angkutan-umum](assets/kendaraan/angkutan-umum/) (8)
+- [angkutan-umum](assets/kendaraan/angkutan-umum/) (10)
 - [layanan-darurat](assets/kendaraan/layanan-darurat/) (3)
-- [mobil](assets/kendaraan/mobil/) (13)
+- [mobil](assets/kendaraan/mobil/) (17)
 - [motor](assets/kendaraan/motor/) (15)
-- [niaga](assets/kendaraan/niaga/) (7)
-- [sepeda](assets/kendaraan/sepeda/) (9)
-- [tradisional](assets/kendaraan/tradisional/) (3)
+- [niaga](assets/kendaraan/niaga/) (22)
+- [sepeda](assets/kendaraan/sepeda/) (15)
+- [tradisional](assets/kendaraan/tradisional/) (4)
 
-### komponen (110)
+### komponen (257)
 
 - [angkot](assets/komponen/angkot/) (19)
 - [bus](assets/komponen/bus/) (44)
-- [mobil](assets/komponen/mobil/) (5)
+- [mobil](assets/komponen/mobil/) (152)
 - [motor](assets/komponen/motor/) (22)
 - [sepeda](assets/komponen/sepeda/) (20)
 
-### lapak-usaha (51)
+### lapak-usaha (52)
 
 - [gerobak](assets/lapak-usaha/gerobak/) (18)
 - [perlengkapan](assets/lapak-usaha/perlengkapan/) (3)
-- [reklame](assets/lapak-usaha/reklame/) (1)
+- [reklame](assets/lapak-usaha/reklame/) (2)
 - [stand-kios](assets/lapak-usaha/stand-kios/) (18)
 - [tenda-angkringan](assets/lapak-usaha/tenda-angkringan/) (11)
 
-### lingkungan (119)
+### lingkungan (282)
 
 - [air](assets/lingkungan/air/) (13)
 - [alam](assets/lingkungan/alam/) (18)
-- [jalan-utilitas](assets/lingkungan/jalan-utilitas/) (27)
-- [kota](assets/lingkungan/kota/) (41)
-- [tanaman](assets/lingkungan/tanaman/) (20)
+- [jalan-utilitas](assets/lingkungan/jalan-utilitas/) (74)
+- [kota](assets/lingkungan/kota/) (131)
+- [tanaman](assets/lingkungan/tanaman/) (46)
 
-### pakaian (30)
+### pakaian (65)
 
-- [aksesori](assets/pakaian/aksesori/) (14)
+- [aksesori](assets/pakaian/aksesori/) (49)
 - [baju](assets/pakaian/baju/) (16)
+
+### robotika (303)
+
+- [gripper](assets/robotika/gripper/) (35)
+- [komponen](assets/robotika/komponen/) (4)
+- [robot](assets/robotika/robot/) (264)
