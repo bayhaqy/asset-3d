@@ -2,6 +2,7 @@
 
 Katalog 9237 model 3D dari 5 sumber, dikelompokkan per kategori dan sub-kategori.
 Repo ini menyimpan katalog dan pengunduh, bukan file modelnya (totalnya beberapa GB). File diambil langsung dari repo pembuatnya.
+Katalog utama terpecah menjadi `catalog.json` (sumber lama) dan `catalog-simready-1.json`, `catalog-simready-2.json`, dan seterusnya (SimReady); `tools/ambil.mjs` menggabungkannya otomatis.
 Sumber `simready` berisi seluruh 6483 aset publik NVIDIA SimReady Central (OpenUSD untuk simulasi).
 
 ## Pakai (Node 18+)

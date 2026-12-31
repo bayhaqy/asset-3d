@@ -1,11 +1,13 @@
 #!/usr/bin/env node
-// Cari dan unduh aset dari catalog.json. Contoh: node tools/ambil.mjs --cari becak | chalidade:becak --ke downloads
-import { readFile, writeFile, mkdir } from 'node:fs/promises';
+// Cari dan unduh aset dari catalog.json + catalog-simready-*.json. Contoh: node tools/ambil.mjs --cari becak | chalidade:becak --ke downloads
+import { readFile, writeFile, mkdir, readdir } from 'node:fs/promises';
 import { dirname, join, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
-const all = JSON.parse(await readFile(join(root, 'catalog.json'), 'utf8'));
+const berkas = (await readdir(root)).filter((f) => /^catalog(-simready-\d+)?\.json$/.test(f)).sort();
+const all = [];
+for (const f of berkas) all.push(...JSON.parse(await readFile(join(root, f), 'utf8')));
 const args = process.argv.slice(2), ids = [];
 let out = 'downloads', find = null, cat = null;
 for (let i = 0; i < args.length; i++) {

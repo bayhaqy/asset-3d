@@ -317,7 +317,18 @@ for cat, items in groups.items():
         rows.append(f"| `{e['uid']}` | {e['name'].replace('|', '/')} | {e['source']} | {e['license']} | {mb} | {pv} | [unduh]({e['download_url']}) |")
     write(f'assets/{cat}/README.md', f'# {cat}\n\n{len(items)} aset.\n\n| id | Nama | Sumber | Lisensi | Ukuran | Gambar | File |\n|---|---|---|---|---|---|---|\n' + '\n'.join(rows) + '\n')
     write(f'assets/{cat}/catalog.json', json.dumps(items, ensure_ascii=False, indent=1))
-write('catalog.json', json.dumps(entries, ensure_ascii=False, separators=(',', ':')))
+lama = [e for e in entries if e['source'] != 'simready']
+sim = [e for e in entries if e['source'] == 'simready']
+write('catalog.json', json.dumps(lama, ensure_ascii=False, separators=(',', ':')))
+chunks, cur, size = [], [], 2
+for e in sim:
+    s = len(json.dumps(e, ensure_ascii=False, separators=(',', ':')).encode()) + 1
+    if cur and size + s > 2_300_000:
+        chunks.append(cur); cur, size = [], 2
+    cur.append(e); size += s
+if cur: chunks.append(cur)
+for n, c in enumerate(chunks, 1):
+    write(f'catalog-simready-{n}.json', json.dumps(c, ensure_ascii=False, separators=(',', ':')))
 
 top = defaultdict(list)
 for cat in sorted(groups): top[cat.split('/')[0]].append(cat)
@@ -330,6 +341,7 @@ write('README.md', f"""# asset-3d
 
 Katalog {len(entries)} model 3D dari {len(count)} sumber, dikelompokkan per kategori dan sub-kategori.
 Repo ini menyimpan katalog dan pengunduh, bukan file modelnya (totalnya beberapa GB). File diambil langsung dari repo pembuatnya.
+Katalog utama terpecah menjadi `catalog.json` (sumber lama) dan `catalog-simready-1.json`, `catalog-simready-2.json`, dan seterusnya (SimReady); `tools/ambil.mjs` menggabungkannya otomatis.
 Sumber `simready` berisi seluruh {count['simready']} aset publik NVIDIA SimReady Central (OpenUSD untuk simulasi).
 
 ## Pakai (Node 18+)
