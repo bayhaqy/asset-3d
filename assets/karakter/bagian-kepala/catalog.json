@@ -1,0 +1,199 @@
+[
+ {
+  "uid": "pandhu:head_man_02",
+  "id": "head_man_02",
+  "name": "Man, East Asian, 20s",
+  "category": "karakter/bagian-kepala",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0 (turunan Microsoft Rocketbox: MIT)",
+  "size": 6591676,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/heads/head_man_02/head_man_02.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/heads/head_man_02/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#head_man_02",
+  "triangles": 18080,
+  "size_m": null,
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/heads/head_man_02/head_man_02_lod1.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/head_man_02_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:head_man_03",
+  "id": "head_man_03",
+  "name": "Man, South Asian, 30s, bearded",
+  "category": "karakter/bagian-kepala",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0 (turunan Microsoft Rocketbox: MIT)",
+  "size": 6443700,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/heads/head_man_03/head_man_03.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/heads/head_man_03/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#head_man_03",
+  "triangles": 18080,
+  "size_m": null,
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/heads/head_man_03/head_man_03_lod1.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/head_man_03_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:head_man_01",
+  "id": "head_man_01",
+  "name": "Man, Southeast Asian, 20s",
+  "category": "karakter/bagian-kepala",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0 (turunan Microsoft Rocketbox: MIT)",
+  "size": 6480148,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/heads/head_man_01/head_man_01.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/heads/head_man_01/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#head_man_01",
+  "triangles": 18080,
+  "size_m": null,
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/heads/head_man_01/head_man_01_lod1.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/head_man_01_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:head_man_04",
+  "id": "head_man_04",
+  "name": "Man, Southeast Asian, 60s",
+  "category": "karakter/bagian-kepala",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0 (turunan Microsoft Rocketbox: MIT)",
+  "size": 6769968,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/heads/head_man_04/head_man_04.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/heads/head_man_04/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#head_man_04",
+  "triangles": 18080,
+  "size_m": null,
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/heads/head_man_04/head_man_04_lod1.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/head_man_04_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:head_man_05_parts",
+  "id": "head_man_05_parts",
+  "name": "Old man's head in 22 parts",
+  "category": "karakter/bagian-kepala",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0 (turunan Microsoft Rocketbox: MIT)",
+  "size": 5797020,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/heads/head_man_05_parts/head_man_05_parts.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/heads/head_man_05_parts/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#head_man_05_parts",
+  "triangles": 77140,
+  "size_m": null,
+  "lod_files": []
+ },
+ {
+  "uid": "pandhu:head_man_05",
+  "id": "head_man_05",
+  "name": "Old man, South Asian, 70s, with hair and beard",
+  "category": "karakter/bagian-kepala",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0 (turunan Microsoft Rocketbox: MIT)",
+  "size": 14958584,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/heads/head_man_05/head_man_05.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/heads/head_man_05/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#head_man_05",
+  "triangles": 59578,
+  "size_m": null,
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/heads/head_man_05/head_man_05_lod1.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/head_man_05_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:head_woman_02",
+  "id": "head_woman_02",
+  "name": "Woman, East Asian, 20s",
+  "category": "karakter/bagian-kepala",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0 (turunan Microsoft Rocketbox: MIT)",
+  "size": 7439796,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/heads/head_woman_02/head_woman_02.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/heads/head_woman_02/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#head_woman_02",
+  "triangles": 19004,
+  "size_m": null,
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/heads/head_woman_02/head_woman_02_lod1.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/head_woman_02_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:head_woman_03",
+  "id": "head_woman_03",
+  "name": "Woman, South Asian, 30s",
+  "category": "karakter/bagian-kepala",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0 (turunan Microsoft Rocketbox: MIT)",
+  "size": 7317716,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/heads/head_woman_03/head_woman_03.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/heads/head_woman_03/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#head_woman_03",
+  "triangles": 19004,
+  "size_m": null,
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/heads/head_woman_03/head_woman_03_lod1.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/head_woman_03_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:head_woman_01",
+  "id": "head_woman_01",
+  "name": "Woman, Southeast Asian, 20s",
+  "category": "karakter/bagian-kepala",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0 (turunan Microsoft Rocketbox: MIT)",
+  "size": 7389700,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/heads/head_woman_01/head_woman_01.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/heads/head_woman_01/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#head_woman_01",
+  "triangles": 19004,
+  "size_m": null,
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/heads/head_woman_01/head_woman_01_lod1.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/head_woman_01_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:head_woman_04",
+  "id": "head_woman_04",
+  "name": "Woman, Southeast Asian, 60s",
+  "category": "karakter/bagian-kepala",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0 (turunan Microsoft Rocketbox: MIT)",
+  "size": 7613408,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/heads/head_woman_04/head_woman_04.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/heads/head_woman_04/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#head_woman_04",
+  "triangles": 19004,
+  "size_m": null,
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/heads/head_woman_04/head_woman_04_lod1.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/head_woman_04_hero_{size}.glb"
+ }
+]

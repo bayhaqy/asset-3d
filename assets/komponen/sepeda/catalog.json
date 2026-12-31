@@ -1,0 +1,502 @@
+[
+ {
+  "uid": "pandhu:bike_chain",
+  "id": "bike_chain",
+  "name": "Bike chain",
+  "category": "komponen/sepeda",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 822316,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_chain/bike_chain.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_chain/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#bike_chain",
+  "triangles": 15264,
+  "size_m": {
+   "length": 0.561,
+   "width": 0.231,
+   "height": 0.007
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_chain/bike_chain_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_chain/bike_chain_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/bike_chain_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:bike_rim",
+  "id": "bike_rim",
+  "name": "Bike rim",
+  "category": "komponen/sepeda",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 117436,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_rim/bike_rim.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_rim/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#bike_rim",
+  "triangles": 2844,
+  "size_m": {
+   "length": 0.599,
+   "width": 0.035,
+   "height": 0.599
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_rim/bike_rim_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_rim/bike_rim_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/bike_rim_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:bike_saddle",
+  "id": "bike_saddle",
+  "name": "Bike saddle",
+  "category": "komponen/sepeda",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 354072,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_saddle/bike_saddle.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_saddle/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#bike_saddle",
+  "triangles": 12688,
+  "size_m": {
+   "length": 0.281,
+   "width": 0.141,
+   "height": 0.054
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_saddle/bike_saddle_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_saddle/bike_saddle_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/bike_saddle_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:bike_brake_disc",
+  "id": "bike_brake_disc",
+  "name": "Brake disc",
+  "category": "komponen/sepeda",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 162996,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_brake_disc/bike_brake_disc.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_brake_disc/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#bike_brake_disc",
+  "triangles": 3658,
+  "size_m": {
+   "length": 0.203,
+   "width": 0.201,
+   "height": 0.007
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_brake_disc/bike_brake_disc_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_brake_disc/bike_brake_disc_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/bike_brake_disc_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:bike_cassette",
+  "id": "bike_cassette",
+  "name": "Cassette",
+  "category": "komponen/sepeda",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 367128,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_cassette/bike_cassette.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_cassette/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#bike_cassette",
+  "triangles": 8008,
+  "size_m": {
+   "length": 0.105,
+   "width": 0.105,
+   "height": 0.041
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_cassette/bike_cassette_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_cassette/bike_cassette_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/bike_cassette_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:bike_chain_guide",
+  "id": "bike_chain_guide",
+  "name": "Chain guide",
+  "category": "komponen/sepeda",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 373184,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_chain_guide/bike_chain_guide.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_chain_guide/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#bike_chain_guide",
+  "triangles": 9108,
+  "size_m": {
+   "length": 0.173,
+   "width": 0.181,
+   "height": 0.028
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_chain_guide/bike_chain_guide_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_chain_guide/bike_chain_guide_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/bike_chain_guide_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:bike_shock",
+  "id": "bike_shock",
+  "name": "Coil shock",
+  "category": "komponen/sepeda",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 481912,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_shock/bike_shock.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_shock/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#bike_shock",
+  "triangles": 10968,
+  "size_m": {
+   "length": 0.195,
+   "width": 0.209,
+   "height": 0.086
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_shock/bike_shock_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_shock/bike_shock_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/bike_shock_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:bike_crankset",
+  "id": "bike_crankset",
+  "name": "Crankset",
+  "category": "komponen/sepeda",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 731996,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_crankset/bike_crankset.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_crankset/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#bike_crankset",
+  "triangles": 18658,
+  "size_m": {
+   "length": 0.362,
+   "width": 0.15,
+   "height": 0.184
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_crankset/bike_crankset_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_crankset/bike_crankset_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/bike_crankset_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:bike_frame",
+  "id": "bike_frame",
+  "name": "Downhill bike frame",
+  "category": "komponen/sepeda",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 2473976,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_frame/bike_frame.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_frame/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#bike_frame",
+  "triangles": 59765,
+  "size_m": {
+   "length": 0.973,
+   "width": 0.178,
+   "height": 0.649
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_frame/bike_frame_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_frame/bike_frame_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/bike_frame_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:bike_tyre",
+  "id": "bike_tyre",
+  "name": "Downhill tyre",
+  "category": "komponen/sepeda",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 807268,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_tyre/bike_tyre.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_tyre/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#bike_tyre",
+  "triangles": 16368,
+  "size_m": {
+   "length": 0.708,
+   "width": 0.075,
+   "height": 0.708
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_tyre/bike_tyre_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_tyre/bike_tyre_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/bike_tyre_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:bike_fork",
+  "id": "bike_fork",
+  "name": "Dual-crown fork",
+  "category": "komponen/sepeda",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 1574848,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_fork/bike_fork.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_fork/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#bike_fork",
+  "triangles": 39502,
+  "size_m": {
+   "length": 0.793,
+   "width": 0.21,
+   "height": 0.133
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_fork/bike_fork_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_fork/bike_fork_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/bike_fork_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:bike_pedal",
+  "id": "bike_pedal",
+  "name": "Flat pedal",
+  "category": "komponen/sepeda",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 366672,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_pedal/bike_pedal.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_pedal/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#bike_pedal",
+  "triangles": 7864,
+  "size_m": {
+   "length": 0.105,
+   "width": 0.117,
+   "height": 0.026
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_pedal/bike_pedal_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_pedal/bike_pedal_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/bike_pedal_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:bike_wheel_front",
+  "id": "bike_wheel_front",
+  "name": "Front bike wheel",
+  "category": "komponen/sepeda",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 1454348,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_wheel_front/bike_wheel_front.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_wheel_front/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#bike_wheel_front",
+  "triangles": 31102,
+  "size_m": {
+   "length": 0.708,
+   "width": 0.109,
+   "height": 0.708
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_wheel_front/bike_wheel_front_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_wheel_front/bike_wheel_front_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/bike_wheel_front_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:bike_brake_front",
+  "id": "bike_brake_front",
+  "name": "Front disc brake",
+  "category": "komponen/sepeda",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 907600,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_brake_front/bike_brake_front.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_brake_front/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#bike_brake_front",
+  "triangles": 22107,
+  "size_m": {
+   "length": 0.256,
+   "width": 0.787,
+   "height": 0.29
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_brake_front/bike_brake_front_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_brake_front/bike_brake_front_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/bike_brake_front_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:bike_handlebar",
+  "id": "bike_handlebar",
+  "name": "Handlebar and stem",
+  "category": "komponen/sepeda",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 617016,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_handlebar/bike_handlebar.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_handlebar/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#bike_handlebar",
+  "triangles": 15889,
+  "size_m": {
+   "length": 0.081,
+   "width": 0.803,
+   "height": 0.114
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_handlebar/bike_handlebar_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_handlebar/bike_handlebar_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/bike_handlebar_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:bike_wheel_rear",
+  "id": "bike_wheel_rear",
+  "name": "Rear bike wheel",
+  "category": "komponen/sepeda",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 1463984,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_wheel_rear/bike_wheel_rear.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_wheel_rear/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#bike_wheel_rear",
+  "triangles": 31374,
+  "size_m": {
+   "length": 0.708,
+   "width": 0.15,
+   "height": 0.708
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_wheel_rear/bike_wheel_rear_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_wheel_rear/bike_wheel_rear_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/bike_wheel_rear_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:bike_derailleur",
+  "id": "bike_derailleur",
+  "name": "Rear derailleur",
+  "category": "komponen/sepeda",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 558648,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_derailleur/bike_derailleur.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_derailleur/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#bike_derailleur",
+  "triangles": 13649,
+  "size_m": {
+   "length": 0.127,
+   "width": 0.161,
+   "height": 0.067
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_derailleur/bike_derailleur_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_derailleur/bike_derailleur_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/bike_derailleur_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:bike_brake_rear",
+  "id": "bike_brake_rear",
+  "name": "Rear disc brake",
+  "category": "komponen/sepeda",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 1193020,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_brake_rear/bike_brake_rear.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_brake_rear/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#bike_brake_rear",
+  "triangles": 27947,
+  "size_m": {
+   "length": 1.046,
+   "width": 0.812,
+   "height": 0.291
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_brake_rear/bike_brake_rear_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_brake_rear/bike_brake_rear_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/bike_brake_rear_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:bike_seatpost",
+  "id": "bike_seatpost",
+  "name": "Seatpost with clamp",
+  "category": "komponen/sepeda",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 319456,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_seatpost/bike_seatpost.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_seatpost/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#bike_seatpost",
+  "triangles": 8420,
+  "size_m": {
+   "length": 0.142,
+   "width": 0.217,
+   "height": 0.066
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_seatpost/bike_seatpost_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_seatpost/bike_seatpost_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/bike_seatpost_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:bike_shifter",
+  "id": "bike_shifter",
+  "name": "Shifter with cable",
+  "category": "komponen/sepeda",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 362436,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_shifter/bike_shifter.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_shifter/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#bike_shifter",
+  "triangles": 7816,
+  "size_m": {
+   "length": 1.12,
+   "width": 0.801,
+   "height": 0.17
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_shifter/bike_shifter_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bike_shifter/bike_shifter_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/bike_shifter_hero_{size}.glb"
+ }
+]

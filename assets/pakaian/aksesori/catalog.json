@@ -1,0 +1,352 @@
+[
+ {
+  "uid": "pandhu:beret",
+  "id": "beret",
+  "name": "Beret, green",
+  "category": "pakaian/aksesori",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 1695372,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/clothing/beret/beret.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/clothing/beret/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#beret",
+  "triangles": 5908,
+  "size_m": {
+   "length": 0.272,
+   "width": 0.227,
+   "height": 0.086
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/clothing/beret/beret_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/clothing/beret/beret_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/beret_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:combat_boots",
+  "id": "combat_boots",
+  "name": "Combat boots",
+  "category": "pakaian/aksesori",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 2240184,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/clothing/combat_boots/combat_boots.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/clothing/combat_boots/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#combat_boots",
+  "triangles": 36480,
+  "size_m": {
+   "length": 0.283,
+   "width": 0.265,
+   "height": 0.215
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/clothing/combat_boots/combat_boots_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/clothing/combat_boots/combat_boots_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/combat_boots_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:belt_field",
+  "id": "belt_field",
+  "name": "Field belt, green",
+  "category": "pakaian/aksesori",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 1954668,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/clothing/belt_field/belt_field.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/clothing/belt_field/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#belt_field",
+  "triangles": 2676,
+  "size_m": {
+   "length": 0.242,
+   "width": 0.329,
+   "height": 0.052
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/clothing/belt_field/belt_field_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/clothing/belt_field/belt_field_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/belt_field_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:belt_black",
+  "id": "belt_black",
+  "name": "Leather belt, black",
+  "category": "pakaian/aksesori",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 1946424,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/clothing/belt_black/belt_black.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/clothing/belt_black/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#belt_black",
+  "triangles": 1864,
+  "size_m": {
+   "length": 0.244,
+   "width": 0.329,
+   "height": 0.052
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/clothing/belt_black/belt_black_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/clothing/belt_black/belt_black_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/belt_black_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:belt_brown",
+  "id": "belt_brown",
+  "name": "Leather belt, brown",
+  "category": "pakaian/aksesori",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 1982740,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/clothing/belt_brown/belt_brown.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/clothing/belt_brown/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#belt_brown",
+  "triangles": 1864,
+  "size_m": {
+   "length": 0.244,
+   "width": 0.329,
+   "height": 0.052
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/clothing/belt_brown/belt_brown_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/clothing/belt_brown/belt_brown_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/belt_brown_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:leather_shoes_black",
+  "id": "leather_shoes_black",
+  "name": "Leather shoes, black",
+  "category": "pakaian/aksesori",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 1814124,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/clothing/leather_shoes_black/leather_shoes_black.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/clothing/leather_shoes_black/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#leather_shoes_black",
+  "triangles": 24456,
+  "size_m": {
+   "length": 0.283,
+   "width": 0.254,
+   "height": 0.107
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/clothing/leather_shoes_black/leather_shoes_black_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/clothing/leather_shoes_black/leather_shoes_black_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/leather_shoes_black_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:leather_shoes_brown",
+  "id": "leather_shoes_brown",
+  "name": "Leather shoes, brown",
+  "category": "pakaian/aksesori",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 1797236,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/clothing/leather_shoes_brown/leather_shoes_brown.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/clothing/leather_shoes_brown/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#leather_shoes_brown",
+  "triangles": 24456,
+  "size_m": {
+   "length": 0.283,
+   "width": 0.254,
+   "height": 0.107
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/clothing/leather_shoes_brown/leather_shoes_brown_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/clothing/leather_shoes_brown/leather_shoes_brown_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/leather_shoes_brown_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:peaked_cap",
+  "id": "peaked_cap",
+  "name": "Peaked cap",
+  "category": "pakaian/aksesori",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 1857872,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/clothing/peaked_cap/peaked_cap.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/clothing/peaked_cap/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#peaked_cap",
+  "triangles": 8168,
+  "size_m": {
+   "length": 0.276,
+   "width": 0.225,
+   "height": 0.134
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/clothing/peaked_cap/peaked_cap_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/clothing/peaked_cap/peaked_cap_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/peaked_cap_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:rubber_sandals",
+  "id": "rubber_sandals",
+  "name": "Rubber sandals, blue",
+  "category": "pakaian/aksesori",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 840092,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/clothing/rubber_sandals/rubber_sandals.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/clothing/rubber_sandals/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#rubber_sandals",
+  "triangles": 5312,
+  "size_m": {
+   "length": 0.264,
+   "width": 0.221,
+   "height": 0.058
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/clothing/rubber_sandals/rubber_sandals_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/clothing/rubber_sandals/rubber_sandals_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/rubber_sandals_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:belt_service",
+  "id": "belt_service",
+  "name": "Service belt with plate buckle",
+  "category": "pakaian/aksesori",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 2011636,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/clothing/belt_service/belt_service.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/clothing/belt_service/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#belt_service",
+  "triangles": 2676,
+  "size_m": {
+   "length": 0.242,
+   "width": 0.329,
+   "height": 0.05
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/clothing/belt_service/belt_service_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/clothing/belt_service/belt_service_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/belt_service_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:songkok",
+  "id": "songkok",
+  "name": "Songkok",
+  "category": "pakaian/aksesori",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 1921156,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/clothing/songkok/songkok.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/clothing/songkok/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#songkok",
+  "triangles": 6400,
+  "size_m": {
+   "length": 0.209,
+   "width": 0.163,
+   "height": 0.107
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/clothing/songkok/songkok_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/clothing/songkok/songkok_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/songkok_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:staff_card_blue",
+  "id": "staff_card_blue",
+  "name": "Staff card on a blue ribbon",
+  "category": "pakaian/aksesori",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 299044,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/clothing/staff_card_blue/staff_card_blue.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/clothing/staff_card_blue/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#staff_card_blue",
+  "triangles": 2564,
+  "size_m": {
+   "length": 0.453,
+   "width": 0.172,
+   "height": 0.016
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/clothing/staff_card_blue/staff_card_blue_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/clothing/staff_card_blue/staff_card_blue_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/staff_card_blue_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:staff_card_yellow",
+  "id": "staff_card_yellow",
+  "name": "Staff card on a yellow ribbon",
+  "category": "pakaian/aksesori",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 307388,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/clothing/staff_card_yellow/staff_card_yellow.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/clothing/staff_card_yellow/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#staff_card_yellow",
+  "triangles": 2564,
+  "size_m": {
+   "length": 0.453,
+   "width": 0.172,
+   "height": 0.016
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/clothing/staff_card_yellow/staff_card_yellow_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/clothing/staff_card_yellow/staff_card_yellow_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/staff_card_yellow_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:uniform_badges",
+  "id": "uniform_badges",
+  "name": "Uniform badges and straps",
+  "category": "pakaian/aksesori",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 1460684,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/clothing/uniform_badges/uniform_badges.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/clothing/uniform_badges/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#uniform_badges",
+  "triangles": 2608,
+  "size_m": {
+   "length": 0.162,
+   "width": 0.201,
+   "height": 0.007
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/clothing/uniform_badges/uniform_badges_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/clothing/uniform_badges/uniform_badges_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/uniform_badges_hero_{size}.glb"
+ }
+]

@@ -1,0 +1,605 @@
+[
+ {
+  "uid": "pandhu:broken_concrete_road",
+  "id": "broken_concrete_road",
+  "name": "Broken concrete road (jalan beton pecah)",
+  "category": "lingkungan/jalan-utilitas",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 9372932,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/broken_concrete_road/broken_concrete_road.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/broken_concrete_road/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#broken_concrete_road",
+  "triangles": 55261,
+  "size_m": {
+   "length": 8.0,
+   "width": 8.191,
+   "height": 0.725
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/broken_concrete_road/broken_concrete_road_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/broken_concrete_road/broken_concrete_road_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/broken_concrete_road_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:city_avenue",
+  "id": "city_avenue",
+  "name": "City avenue with lane names (jalan protokol)",
+  "category": "lingkungan/jalan-utilitas",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 31797496,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/city_avenue/city_avenue.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/city_avenue/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#city_avenue",
+  "triangles": 196940,
+  "size_m": {
+   "length": 24.149,
+   "width": 14.814,
+   "height": 1.418
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/city_avenue/city_avenue_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/city_avenue/city_avenue_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/city_avenue_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:collapsed_road",
+  "id": "collapsed_road",
+  "name": "Collapsed road (jalan amblas)",
+  "category": "lingkungan/jalan-utilitas",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 13559624,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/collapsed_road/collapsed_road.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/collapsed_road/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#collapsed_road",
+  "triangles": 86411,
+  "size_m": {
+   "length": 10.143,
+   "width": 10.207,
+   "height": 4.229
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/collapsed_road/collapsed_road_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/collapsed_road/collapsed_road_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/collapsed_road_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:country_road",
+  "id": "country_road",
+  "name": "Country road (jalan desa)",
+  "category": "lingkungan/jalan-utilitas",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 23000504,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/country_road/country_road.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/country_road/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#country_road",
+  "triangles": 150080,
+  "size_m": {
+   "length": 8.103,
+   "width": 7.382,
+   "height": 0.491
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/country_road/country_road_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/country_road/country_road_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/country_road_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:cracked_road",
+  "id": "cracked_road",
+  "name": "Cracked road (jalan retak)",
+  "category": "lingkungan/jalan-utilitas",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 11537704,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/cracked_road/cracked_road.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/cracked_road/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#cracked_road",
+  "triangles": 59958,
+  "size_m": {
+   "length": 8.137,
+   "width": 8.279,
+   "height": 0.68
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/cracked_road/cracked_road_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/cracked_road/cracked_road_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/cracked_road_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:double_yellow_highway",
+  "id": "double_yellow_highway",
+  "name": "Double yellow highway (jalan raya)",
+  "category": "lingkungan/jalan-utilitas",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 15188628,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/double_yellow_highway/double_yellow_highway.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/double_yellow_highway/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#double_yellow_highway",
+  "triangles": 52210,
+  "size_m": {
+   "length": 8.281,
+   "width": 18.996,
+   "height": 0.555
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/double_yellow_highway/double_yellow_highway_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/double_yellow_highway/double_yellow_highway_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/double_yellow_highway_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:grooved_highway",
+  "id": "grooved_highway",
+  "name": "Grooved highway (jalan tol)",
+  "category": "lingkungan/jalan-utilitas",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 21270340,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/grooved_highway/grooved_highway.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/grooved_highway/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#grooved_highway",
+  "triangles": 38472,
+  "size_m": {
+   "length": 8.313,
+   "width": 14.022,
+   "height": 1.539
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/grooved_highway/grooved_highway_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/grooved_highway/grooved_highway_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/grooved_highway_hero_{size}.glb"
+ },
+ {
+  "uid": "chalidade:lampu-merah",
+  "id": "lampu-merah",
+  "name": "Lampu merah",
+  "category": "lingkungan/jalan-utilitas",
+  "region": "indonesia",
+  "source": "chalidade",
+  "author": "chalidade",
+  "license": "Lisensi chalidade (kredit wajib, dilarang jual aset)",
+  "size": 778976,
+  "download_url": "https://raw.githubusercontent.com/chalidade/character-3d/main/assets/lampu-merah.glb",
+  "preview": "https://3d.covatom.com/gambar/lampu-merah.webp",
+  "page": "https://3d.covatom.com/#lampu-merah",
+  "controller_class": "Furniture",
+  "module": "src/furniture.js"
+ },
+ {
+  "uid": "pandhu:muddy_road",
+  "id": "muddy_road",
+  "name": "Muddy road (jalan hancur)",
+  "category": "lingkungan/jalan-utilitas",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 12718608,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/muddy_road/muddy_road.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/muddy_road/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#muddy_road",
+  "triangles": 81453,
+  "size_m": {
+   "length": 8.114,
+   "width": 8.339,
+   "height": 0.707
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/muddy_road/muddy_road_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/muddy_road/muddy_road_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/muddy_road_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:open_highway",
+  "id": "open_highway",
+  "name": "Open highway (jalan lintas)",
+  "category": "lingkungan/jalan-utilitas",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 19511796,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/open_highway/open_highway.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/open_highway/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#open_highway",
+  "triangles": 46152,
+  "size_m": {
+   "length": 8.128,
+   "width": 13.365,
+   "height": 0.676
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/open_highway/open_highway_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/open_highway/open_highway_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/open_highway_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:pecel_lele_banner",
+  "id": "pecel_lele_banner",
+  "name": "Pecel lele banner",
+  "category": "lingkungan/jalan-utilitas",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 1405136,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/pecel_lele_banner/pecel_lele_banner.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/pecel_lele_banner/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#pecel_lele_banner",
+  "triangles": 5812,
+  "size_m": {
+   "length": 0.085,
+   "width": 5.041,
+   "height": 1.505
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/pecel_lele_banner/pecel_lele_banner_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/pecel_lele_banner/pecel_lele_banner_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/pecel_lele_banner_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:pedestrian_bridge",
+  "id": "pedestrian_bridge",
+  "name": "Pedestrian bridge (JPO)",
+  "category": "lingkungan/jalan-utilitas",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 454340,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/pedestrian_bridge/pedestrian_bridge.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/pedestrian_bridge/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#pedestrian_bridge",
+  "triangles": 5380,
+  "size_m": {
+   "length": 22.31,
+   "width": 35.6,
+   "height": 9.15
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/pedestrian_bridge/pedestrian_bridge_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/pedestrian_bridge/pedestrian_bridge_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/pedestrian_bridge_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:potholed_road",
+  "id": "potholed_road",
+  "name": "Potholed road (jalan berlubang)",
+  "category": "lingkungan/jalan-utilitas",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 10003788,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/potholed_road/potholed_road.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/potholed_road/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#potholed_road",
+  "triangles": 51858,
+  "size_m": {
+   "length": 8.155,
+   "width": 8.412,
+   "height": 0.698
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/potholed_road/potholed_road_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/potholed_road/potholed_road_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/potholed_road_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:road_layers",
+  "id": "road_layers",
+  "name": "Road layers in a cut (lapisan jalan raya)",
+  "category": "lingkungan/jalan-utilitas",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 18605420,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/road_layers/road_layers.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/road_layers/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#road_layers",
+  "triangles": 84507,
+  "size_m": {
+   "length": 4.138,
+   "width": 5.309,
+   "height": 1.552
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/road_layers/road_layers_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/road_layers/road_layers_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/road_layers_hero_{size}.glb"
+ },
+ {
+  "uid": "chalidade:sumur-genteng",
+  "id": "sumur-genteng",
+  "name": "Sumur beratap genteng",
+  "category": "lingkungan/jalan-utilitas",
+  "region": "indonesia",
+  "source": "chalidade",
+  "author": "chalidade",
+  "license": "Lisensi chalidade (kredit wajib, dilarang jual aset)",
+  "size": 2087132,
+  "download_url": "https://raw.githubusercontent.com/chalidade/character-3d/main/assets/sumur-genteng.glb",
+  "preview": "https://3d.covatom.com/gambar/sumur-genteng.webp",
+  "page": "https://3d.covatom.com/#sumur-genteng",
+  "controller_class": "Furniture",
+  "module": "src/furniture.js"
+ },
+ {
+  "uid": "chalidade:sumur-timba",
+  "id": "sumur-timba",
+  "name": "Sumur timba",
+  "category": "lingkungan/jalan-utilitas",
+  "region": "indonesia",
+  "source": "chalidade",
+  "author": "chalidade",
+  "license": "Lisensi chalidade (kredit wajib, dilarang jual aset)",
+  "size": 1602632,
+  "download_url": "https://raw.githubusercontent.com/chalidade/character-3d/main/assets/sumur-timba.glb",
+  "preview": "https://3d.covatom.com/gambar/sumur-timba.webp",
+  "page": "https://3d.covatom.com/#sumur-timba",
+  "controller_class": "Furniture",
+  "module": "src/furniture.js"
+ },
+ {
+  "uid": "chalidade:sumur-pompa",
+  "id": "sumur-pompa",
+  "name": "Sumur tua dan pompa",
+  "category": "lingkungan/jalan-utilitas",
+  "region": "indonesia",
+  "source": "chalidade",
+  "author": "chalidade",
+  "license": "Lisensi chalidade (kredit wajib, dilarang jual aset)",
+  "size": 2529772,
+  "download_url": "https://raw.githubusercontent.com/chalidade/character-3d/main/assets/sumur-pompa.glb",
+  "preview": "https://3d.covatom.com/gambar/sumur-pompa.webp",
+  "page": "https://3d.covatom.com/#sumur-pompa",
+  "controller_class": "Furniture",
+  "module": "src/furniture.js"
+ },
+ {
+  "uid": "pandhu:three_lane_road",
+  "id": "three_lane_road",
+  "name": "Three-lane city road (jalan kota tiga lajur)",
+  "category": "lingkungan/jalan-utilitas",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 22370264,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/three_lane_road/three_lane_road.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/three_lane_road/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#three_lane_road",
+  "triangles": 37534,
+  "size_m": {
+   "length": 8.056,
+   "width": 16.309,
+   "height": 1.763
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/three_lane_road/three_lane_road_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/three_lane_road/three_lane_road_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/three_lane_road_hero_{size}.glb"
+ },
+ {
+  "uid": "chalidade:tiang-listrik",
+  "id": "tiang-listrik",
+  "name": "Tiang listrik",
+  "category": "lingkungan/jalan-utilitas",
+  "region": "indonesia",
+  "source": "chalidade",
+  "author": "chalidade",
+  "license": "Lisensi chalidade (kredit wajib, dilarang jual aset)",
+  "size": 3258600,
+  "download_url": "https://raw.githubusercontent.com/chalidade/character-3d/main/assets/tiang-listrik.glb",
+  "preview": "https://3d.covatom.com/gambar/tiang-listrik.webp",
+  "page": "https://3d.covatom.com/#tiang-listrik",
+  "controller_class": "Furniture",
+  "module": "src/furniture.js"
+ },
+ {
+  "uid": "chalidade:toren-atap",
+  "id": "toren-atap",
+  "name": "Toren air di atap",
+  "category": "lingkungan/jalan-utilitas",
+  "region": "indonesia",
+  "source": "chalidade",
+  "author": "chalidade",
+  "license": "Lisensi chalidade (kredit wajib, dilarang jual aset)",
+  "size": 725768,
+  "download_url": "https://raw.githubusercontent.com/chalidade/character-3d/main/assets/toren-atap.glb",
+  "preview": "https://3d.covatom.com/gambar/toren-atap.webp",
+  "page": "https://3d.covatom.com/#toren-atap",
+  "controller_class": "Furniture",
+  "module": "src/furniture.js"
+ },
+ {
+  "uid": "chalidade:toren-gang",
+  "id": "toren-gang",
+  "name": "Toren air di gang",
+  "category": "lingkungan/jalan-utilitas",
+  "region": "indonesia",
+  "source": "chalidade",
+  "author": "chalidade",
+  "license": "Lisensi chalidade (kredit wajib, dilarang jual aset)",
+  "size": 951460,
+  "download_url": "https://raw.githubusercontent.com/chalidade/character-3d/main/assets/toren-gang.glb",
+  "preview": "https://3d.covatom.com/gambar/toren-gang.webp",
+  "page": "https://3d.covatom.com/#toren-gang",
+  "controller_class": "Furniture",
+  "module": "src/furniture.js"
+ },
+ {
+  "uid": "chalidade:toren-menara",
+  "id": "toren-menara",
+  "name": "Toren air di menara",
+  "category": "lingkungan/jalan-utilitas",
+  "region": "indonesia",
+  "source": "chalidade",
+  "author": "chalidade",
+  "license": "Lisensi chalidade (kredit wajib, dilarang jual aset)",
+  "size": 1226500,
+  "download_url": "https://raw.githubusercontent.com/chalidade/character-3d/main/assets/toren-menara.glb",
+  "preview": "https://3d.covatom.com/gambar/toren-menara.webp",
+  "page": "https://3d.covatom.com/#toren-menara",
+  "controller_class": "Furniture",
+  "module": "src/furniture.js"
+ },
+ {
+  "uid": "pandhu:traffic_light",
+  "id": "traffic_light",
+  "name": "Traffic light with countdown timer",
+  "category": "lingkungan/jalan-utilitas",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 101996,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/traffic_light/traffic_light.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/traffic_light/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#traffic_light",
+  "triangles": 842,
+  "size_m": {
+   "length": 0.98,
+   "width": 5.74,
+   "height": 6.26
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/traffic_light/traffic_light_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/traffic_light/traffic_light_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/traffic_light_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:utility_pole",
+  "id": "utility_pole",
+  "name": "Utility pole with tangled cables",
+  "category": "lingkungan/jalan-utilitas",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 1975044,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/utility_pole/utility_pole.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/utility_pole/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#utility_pole",
+  "triangles": 62508,
+  "size_m": {
+   "length": 3.11,
+   "width": 30.002,
+   "height": 9.014
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/utility_pole/utility_pole_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/utility_pole/utility_pole_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/utility_pole_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:washed_out_road",
+  "id": "washed_out_road",
+  "name": "Washed-out road (jalan putus diterjang banjir)",
+  "category": "lingkungan/jalan-utilitas",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 13575892,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/washed_out_road/washed_out_road.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/washed_out_road/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#washed_out_road",
+  "triangles": 91620,
+  "size_m": {
+   "length": 10.179,
+   "width": 10.3,
+   "height": 3.971
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/washed_out_road/washed_out_road_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/washed_out_road/washed_out_road_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/washed_out_road_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:waterfront_road",
+  "id": "waterfront_road",
+  "name": "Waterfront road (jalan tepi teluk)",
+  "category": "lingkungan/jalan-utilitas",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 26453804,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/waterfront_road/waterfront_road.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/waterfront_road/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#waterfront_road",
+  "triangles": 68630,
+  "size_m": {
+   "length": 8.084,
+   "width": 11.95,
+   "height": 1.159
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/waterfront_road/waterfront_road_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/waterfront_road/waterfront_road_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/waterfront_road_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:yellow_box_junction",
+  "id": "yellow_box_junction",
+  "name": "Yellow box junction (persimpangan kotak kuning)",
+  "category": "lingkungan/jalan-utilitas",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 20943288,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/yellow_box_junction/yellow_box_junction.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/yellow_box_junction/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#yellow_box_junction",
+  "triangles": 121245,
+  "size_m": {
+   "length": 30.0,
+   "width": 30.0,
+   "height": 0.646
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/yellow_box_junction/yellow_box_junction_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/yellow_box_junction/yellow_box_junction_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/yellow_box_junction_hero_{size}.glb"
+ }
+]

@@ -1,0 +1,273 @@
+[
+ {
+  "uid": "pandhu:water_crown",
+  "id": "water_crown",
+  "name": "Crown splash",
+  "category": "lingkungan/air",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 2348448,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/water/water_crown/water_crown.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/water/water_crown/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#water_crown",
+  "triangles": 81594,
+  "size_m": {
+   "length": 0.16,
+   "width": 0.16,
+   "height": 0.106
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/water/water_crown/water_crown_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/water/water_crown/water_crown_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/water_crown_hero_{size}.glb"
+ },
+ {
+  "uid": "chalidade:kanal-lurus",
+  "id": "kanal-lurus",
+  "name": "Kanal lurus",
+  "category": "lingkungan/air",
+  "region": "indonesia",
+  "source": "chalidade",
+  "author": "chalidade",
+  "license": "Lisensi chalidade (kredit wajib, dilarang jual aset)",
+  "size": 2224436,
+  "download_url": "https://raw.githubusercontent.com/chalidade/character-3d/main/assets/kanal-lurus.glb",
+  "preview": "https://3d.covatom.com/gambar/kanal-lurus.webp",
+  "page": "https://3d.covatom.com/#kanal-lurus",
+  "controller_class": "Building",
+  "module": "src/building.js"
+ },
+ {
+  "uid": "chalidade:kanal-dok",
+  "id": "kanal-dok",
+  "name": "Landasan pemeliharaan kanal",
+  "category": "lingkungan/air",
+  "region": "indonesia",
+  "source": "chalidade",
+  "author": "chalidade",
+  "license": "Lisensi chalidade (kredit wajib, dilarang jual aset)",
+  "size": 1061052,
+  "download_url": "https://raw.githubusercontent.com/chalidade/character-3d/main/assets/kanal-dok.glb",
+  "preview": "https://3d.covatom.com/gambar/kanal-dok.webp",
+  "page": "https://3d.covatom.com/#kanal-dok",
+  "controller_class": "Building",
+  "module": "src/building.js"
+ },
+ {
+  "uid": "chalidade:kanal-outlet",
+  "id": "kanal-outlet",
+  "name": "Outlet drainase kanal",
+  "category": "lingkungan/air",
+  "region": "indonesia",
+  "source": "chalidade",
+  "author": "chalidade",
+  "license": "Lisensi chalidade (kredit wajib, dilarang jual aset)",
+  "size": 2272412,
+  "download_url": "https://raw.githubusercontent.com/chalidade/character-3d/main/assets/kanal-outlet.glb",
+  "preview": "https://3d.covatom.com/gambar/kanal-outlet.webp",
+  "page": "https://3d.covatom.com/#kanal-outlet",
+  "controller_class": "Building",
+  "module": "src/building.js"
+ },
+ {
+  "uid": "chalidade:kanal-pintu-air",
+  "id": "kanal-pintu-air",
+  "name": "Pintu air tanggul",
+  "category": "lingkungan/air",
+  "region": "indonesia",
+  "source": "chalidade",
+  "author": "chalidade",
+  "license": "Lisensi chalidade (kredit wajib, dilarang jual aset)",
+  "size": 1111648,
+  "download_url": "https://raw.githubusercontent.com/chalidade/character-3d/main/assets/kanal-pintu-air.glb",
+  "preview": "https://3d.covatom.com/gambar/kanal-pintu-air.webp",
+  "page": "https://3d.covatom.com/#kanal-pintu-air",
+  "controller_class": "Building",
+  "module": "src/building.js"
+ },
+ {
+  "uid": "pandhu:air_bubbles",
+  "id": "air_bubbles",
+  "name": "Swarm of air bubbles",
+  "category": "lingkungan/air",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 4191000,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/water/air_bubbles/air_bubbles.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/water/air_bubbles/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#air_bubbles",
+  "triangles": 92320,
+  "size_m": {
+   "length": 0.537,
+   "width": 0.503,
+   "height": 0.622
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/water/air_bubbles/air_bubbles_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/water/air_bubbles/air_bubbles_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/air_bubbles_hero_{size}.glb"
+ },
+ {
+  "uid": "chalidade:kanal-tangga",
+  "id": "kanal-tangga",
+  "name": "Tangga dan dermaga kanal",
+  "category": "lingkungan/air",
+  "region": "indonesia",
+  "source": "chalidade",
+  "author": "chalidade",
+  "license": "Lisensi chalidade (kredit wajib, dilarang jual aset)",
+  "size": 1766628,
+  "download_url": "https://raw.githubusercontent.com/chalidade/character-3d/main/assets/kanal-tangga.glb",
+  "preview": "https://3d.covatom.com/gambar/kanal-tangga.webp",
+  "page": "https://3d.covatom.com/#kanal-tangga",
+  "controller_class": "Building",
+  "module": "src/building.js"
+ },
+ {
+  "uid": "pandhu:water_teardrop",
+  "id": "water_teardrop",
+  "name": "Teardrop of water",
+  "category": "lingkungan/air",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 1225800,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/water/water_teardrop/water_teardrop.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/water/water_teardrop/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#water_teardrop",
+  "triangles": 46656,
+  "size_m": {
+   "length": 0.16,
+   "width": 0.16,
+   "height": 0.153
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/water/water_teardrop/water_teardrop_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/water/water_teardrop/water_teardrop_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/water_teardrop_hero_{size}.glb"
+ },
+ {
+  "uid": "chalidade:kanal-tikungan",
+  "id": "kanal-tikungan",
+  "name": "Tikungan kanal",
+  "category": "lingkungan/air",
+  "region": "indonesia",
+  "source": "chalidade",
+  "author": "chalidade",
+  "license": "Lisensi chalidade (kredit wajib, dilarang jual aset)",
+  "size": 1931608,
+  "download_url": "https://raw.githubusercontent.com/chalidade/character-3d/main/assets/kanal-tikungan.glb",
+  "preview": "https://3d.covatom.com/gambar/kanal-tikungan.webp",
+  "page": "https://3d.covatom.com/#kanal-tikungan",
+  "controller_class": "Building",
+  "module": "src/building.js"
+ },
+ {
+  "uid": "pandhu:water_drop",
+  "id": "water_drop",
+  "name": "Water drop above its rings",
+  "category": "lingkungan/air",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 1080920,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/water/water_drop/water_drop.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/water/water_drop/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#water_drop",
+  "triangles": 40652,
+  "size_m": {
+   "length": 0.16,
+   "width": 0.16,
+   "height": 0.119
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/water/water_drop/water_drop_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/water/water_drop/water_drop_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/water_drop_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:water_jet",
+  "id": "water_jet",
+  "name": "Water jet with two drops",
+  "category": "lingkungan/air",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 1293704,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/water/water_jet/water_jet.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/water/water_jet/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#water_jet",
+  "triangles": 46276,
+  "size_m": {
+   "length": 0.16,
+   "width": 0.16,
+   "height": 0.127
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/water/water_jet/water_jet_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/water/water_jet/water_jet_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/water_jet_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:water_pour",
+  "id": "water_pour",
+  "name": "Water poured into a glass",
+  "category": "lingkungan/air",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 4378348,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/water/water_pour/water_pour.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/water/water_pour/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#water_pour",
+  "triangles": 150859,
+  "size_m": {
+   "length": 0.083,
+   "width": 0.304,
+   "height": 0.29
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/water/water_pour/water_pour_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/water/water_pour/water_pour_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/water_pour_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:water_rebound",
+  "id": "water_rebound",
+  "name": "Water springing back",
+  "category": "lingkungan/air",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 1047324,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/water/water_rebound/water_rebound.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/water/water_rebound/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#water_rebound",
+  "triangles": 36934,
+  "size_m": {
+   "length": 0.16,
+   "width": 0.16,
+   "height": 0.102
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/water/water_rebound/water_rebound_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/water/water_rebound/water_rebound_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/water_rebound_hero_{size}.glb"
+ }
+]

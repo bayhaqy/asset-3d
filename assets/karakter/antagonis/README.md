@@ -1,0 +1,20 @@
+# karakter/antagonis
+
+14 aset.
+
+| id | Nama | Sumber | Lisensi | Ukuran | Gambar | File |
+|---|---|---|---|---|---|---|
+| `chalidade:bandar-judi` | Bandar judi | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 8.5 MB | [lihat](https://3d.covatom.com/gambar/bandar-judi.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/bandar-judi.glb) |
+| `chalidade:bandar-togel` | Bandar togel | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 8.1 MB | [lihat](https://3d.covatom.com/gambar/bandar-togel.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/bandar-togel.glb) |
+| `chalidade:bos-mafia` | Bos mafia | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 9.9 MB | [lihat](https://3d.covatom.com/gambar/bos-mafia.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/bos-mafia.glb) |
+| `chalidade:copet-pria` | Copet bertopi | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 8.3 MB | [lihat](https://3d.covatom.com/gambar/copet-pria.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/copet-pria.glb) |
+| `chalidade:copet-wanita` | Copet wanita | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 9.4 MB | [lihat](https://3d.covatom.com/gambar/copet-wanita.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/copet-wanita.glb) |
+| `chalidade:maling` | Maling | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 8.9 MB | [lihat](https://3d.covatom.com/gambar/maling.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/maling.glb) |
+| `chalidade:maling-malam` | Maling bersenter | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 8.9 MB | [lihat](https://3d.covatom.com/gambar/maling-malam.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/maling-malam.glb) |
+| `chalidade:maling-panjat` | Maling pemanjat | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 6.5 MB | [lihat](https://3d.covatom.com/gambar/maling-panjat.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/maling-panjat.glb) |
+| `chalidade:pencopet` | Pencopet pasar | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 9.0 MB | [lihat](https://3d.covatom.com/gambar/pencopet.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/pencopet.glb) |
+| `chalidade:perampok-topeng` | Perampok bertopeng | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 6.7 MB | [lihat](https://3d.covatom.com/gambar/perampok-topeng.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/perampok-topeng.glb) |
+| `chalidade:perampok-bandana` | Perampok bertudung | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 7.4 MB | [lihat](https://3d.covatom.com/gambar/perampok-bandana.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/perampok-bandana.glb) |
+| `chalidade:preman-jalanan` | Preman jalanan | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 9.7 MB | [lihat](https://3d.covatom.com/gambar/preman-jalanan.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/preman-jalanan.glb) |
+| `chalidade:preman-penagih` | Preman penagih utang | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 8.8 MB | [lihat](https://3d.covatom.com/gambar/preman-penagih.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/preman-penagih.glb) |
+| `chalidade:tangan-kanan-mafia` | Tangan kanan bos mafia | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 7.6 MB | [lihat](https://3d.covatom.com/gambar/tangan-kanan-mafia.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/tangan-kanan-mafia.glb) |

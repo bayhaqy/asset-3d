@@ -1,0 +1,452 @@
+[
+ {
+  "uid": "pandhu:bamboo_clump",
+  "id": "bamboo_clump",
+  "name": "Bamboo clump",
+  "category": "lingkungan/alam",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 1273464,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/nature/bamboo_clump/bamboo_clump.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/nature/bamboo_clump/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#bamboo_clump",
+  "triangles": 41480,
+  "size_m": {
+   "length": 7.59,
+   "width": 6.95,
+   "height": 9.24
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/nature/bamboo_clump/bamboo_clump_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/nature/bamboo_clump/bamboo_clump_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/bamboo_clump_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:banana_plant",
+  "id": "banana_plant",
+  "name": "Banana plants",
+  "category": "lingkungan/alam",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 910016,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/nature/banana_plant/banana_plant.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/nature/banana_plant/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#banana_plant",
+  "triangles": 11044,
+  "size_m": {
+   "length": 4.35,
+   "width": 4.71,
+   "height": 4.85
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/nature/banana_plant/banana_plant_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/nature/banana_plant/banana_plant_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/banana_plant_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:boulders",
+  "id": "boulders",
+  "name": "Boulders",
+  "category": "lingkungan/alam",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 2060592,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/nature/boulders/boulders.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/nature/boulders/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#boulders",
+  "triangles": 30720,
+  "size_m": {
+   "length": 2.32,
+   "width": 3.81,
+   "height": 1.31
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/nature/boulders/boulders_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/nature/boulders/boulders_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/boulders_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:coconut_palm",
+  "id": "coconut_palm",
+  "name": "Coconut palm",
+  "category": "lingkungan/alam",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 1655764,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/nature/coconut_palm/coconut_palm.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/nature/coconut_palm/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#coconut_palm",
+  "triangles": 13108,
+  "size_m": {
+   "length": 6.9,
+   "width": 6.81,
+   "height": 11.51
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/nature/coconut_palm/coconut_palm_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/nature/coconut_palm/coconut_palm_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/coconut_palm_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:rice_growing",
+  "id": "rice_growing",
+  "name": "Growing rice",
+  "category": "lingkungan/alam",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 109188,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/nature/rice_growing/rice_growing.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/nature/rice_growing/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#rice_growing",
+  "triangles": 300,
+  "size_m": {
+   "length": 1.487,
+   "width": 1.507,
+   "height": 0.744
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/nature/rice_growing/rice_growing_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/nature/rice_growing/rice_growing_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/rice_growing_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:irrigation_canal",
+  "id": "irrigation_canal",
+  "name": "Irrigation canal",
+  "category": "lingkungan/alam",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 392764,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/nature/irrigation_canal/irrigation_canal.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/nature/irrigation_canal/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#irrigation_canal",
+  "triangles": 52,
+  "size_m": {
+   "length": 1.04,
+   "width": 4.0,
+   "height": 0.7
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/nature/irrigation_canal/irrigation_canal_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/nature/irrigation_canal/irrigation_canal_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/irrigation_canal_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:mango_tree",
+  "id": "mango_tree",
+  "name": "Mango tree",
+  "category": "lingkungan/alam",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 1751172,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/nature/mango_tree/mango_tree.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/nature/mango_tree/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#mango_tree",
+  "triangles": 13812,
+  "size_m": {
+   "length": 7.55,
+   "width": 6.98,
+   "height": 7.07
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/nature/mango_tree/mango_tree_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/nature/mango_tree/mango_tree_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/mango_tree_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:paddy_field",
+  "id": "paddy_field",
+  "name": "Paddy field",
+  "category": "lingkungan/alam",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 1859756,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/nature/paddy_field/paddy_field.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/nature/paddy_field/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#paddy_field",
+  "triangles": 13098,
+  "size_m": {
+   "length": 6.169,
+   "width": 6.172,
+   "height": 0.961
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/nature/paddy_field/paddy_field_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/nature/paddy_field/paddy_field_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/paddy_field_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:pond",
+  "id": "pond",
+  "name": "Pond",
+  "category": "lingkungan/alam",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 1492804,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/nature/pond/pond.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/nature/pond/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#pond",
+  "triangles": 7321,
+  "size_m": {
+   "length": 10.2,
+   "width": 10.2,
+   "height": 1.327
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/nature/pond/pond_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/nature/pond/pond_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/pond_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:puddle",
+  "id": "puddle",
+  "name": "Puddle",
+  "category": "lingkungan/alam",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 1164592,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/nature/puddle/puddle.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/nature/puddle/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#puddle",
+  "triangles": 166,
+  "size_m": {
+   "length": 1.567,
+   "width": 2.841,
+   "height": 0.005
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/nature/puddle/puddle_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/nature/puddle/puddle_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/puddle_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:rain_tree",
+  "id": "rain_tree",
+  "name": "Rain tree",
+  "category": "lingkungan/alam",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 1785004,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/nature/rain_tree/rain_tree.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/nature/rain_tree/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#rain_tree",
+  "triangles": 13812,
+  "size_m": {
+   "length": 12.47,
+   "width": 11.69,
+   "height": 8.97
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/nature/rain_tree/rain_tree_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/nature/rain_tree/rain_tree_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/rain_tree_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:rice_plants",
+  "id": "rice_plants",
+  "name": "Rice plants",
+  "category": "lingkungan/alam",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 197436,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/nature/rice_plants/rice_plants.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/nature/rice_plants/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#rice_plants",
+  "triangles": 300,
+  "size_m": {
+   "length": 1.77,
+   "width": 1.72,
+   "height": 0.98
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/nature/rice_plants/rice_plants_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/nature/rice_plants/rice_plants_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/rice_plants_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:rice_seedlings",
+  "id": "rice_seedlings",
+  "name": "Rice seedlings",
+  "category": "lingkungan/alam",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 99324,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/nature/rice_seedlings/rice_seedlings.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/nature/rice_seedlings/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#rice_seedlings",
+  "triangles": 300,
+  "size_m": {
+   "length": 1.078,
+   "width": 1.087,
+   "height": 0.328
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/nature/rice_seedlings/rice_seedlings_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/nature/rice_seedlings/rice_seedlings_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/rice_seedlings_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:rice_sheaf",
+  "id": "rice_sheaf",
+  "name": "Rice sheaf",
+  "category": "lingkungan/alam",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 266868,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/nature/rice_sheaf/rice_sheaf.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/nature/rice_sheaf/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#rice_sheaf",
+  "triangles": 2004,
+  "size_m": {
+   "length": 0.868,
+   "width": 0.866,
+   "height": 0.915
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/nature/rice_sheaf/rice_sheaf_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/nature/rice_sheaf/rice_sheaf_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/rice_sheaf_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:rice_terrace",
+  "id": "rice_terrace",
+  "name": "Rice terrace",
+  "category": "lingkungan/alam",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 4766408,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/nature/rice_terrace/rice_terrace.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/nature/rice_terrace/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#rice_terrace",
+  "triangles": 63378,
+  "size_m": {
+   "length": 18.58,
+   "width": 24.56,
+   "height": 7.08
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/nature/rice_terrace/rice_terrace_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/nature/rice_terrace/rice_terrace_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/rice_terrace_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:grass_clump",
+  "id": "grass_clump",
+  "name": "Tall grass",
+  "category": "lingkungan/alam",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 101024,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/nature/grass_clump/grass_clump.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/nature/grass_clump/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#grass_clump",
+  "triangles": 2080,
+  "size_m": {
+   "length": 1.37,
+   "width": 1.2,
+   "height": 0.75
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/nature/grass_clump/grass_clump_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/nature/grass_clump/grass_clump_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/grass_clump_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:volcano",
+  "id": "volcano",
+  "name": "Volcano (background)",
+  "category": "lingkungan/alam",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 1234280,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/nature/volcano/volcano.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/nature/volcano/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#volcano",
+  "triangles": 44000,
+  "size_m": {
+   "length": 2000.0,
+   "width": 2000.0,
+   "height": 521.85
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/nature/volcano/volcano_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/nature/volcano/volcano_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/volcano_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:water_surface",
+  "id": "water_surface",
+  "name": "Water surface",
+  "category": "lingkungan/alam",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 173504,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/nature/water_surface/water_surface.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/nature/water_surface/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#water_surface",
+  "triangles": 2,
+  "size_m": {
+   "length": 10.0,
+   "width": 10.0,
+   "height": 0.0
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/nature/water_surface/water_surface_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/nature/water_surface/water_surface_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/water_surface_hero_{size}.glb"
+ }
+]

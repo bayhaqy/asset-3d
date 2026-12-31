@@ -1,0 +1,222 @@
+[
+ {
+  "uid": "pandhu:hair_bowl",
+  "id": "hair_bowl",
+  "name": "Bowl cut",
+  "category": "karakter/bagian-rambut",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 1346816,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/hair/hair_bowl/hair_bowl.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/hair/hair_bowl/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#hair_bowl",
+  "triangles": 12800,
+  "size_m": null,
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/hair/hair_bowl/hair_bowl_lod1.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/hair_bowl_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:hair_curtain",
+  "id": "hair_curtain",
+  "name": "Centre-part curtain hair",
+  "category": "karakter/bagian-rambut",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 1374016,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/hair/hair_curtain/hair_curtain.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/hair/hair_curtain/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#hair_curtain",
+  "triangles": 13460,
+  "size_m": null,
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/hair/hair_curtain/hair_curtain_lod1.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/hair_curtain_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:hair_bob",
+  "id": "hair_bob",
+  "name": "Chin-length bob, side part",
+  "category": "karakter/bagian-rambut",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 2258180,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/hair/hair_bob/hair_bob.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/hair/hair_bob/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#hair_bob",
+  "triangles": 35968,
+  "size_m": null,
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/hair/hair_bob/hair_bob_lod1.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/hair_bob_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:hair_curly_fringe",
+  "id": "hair_curly_fringe",
+  "name": "Curly fringe",
+  "category": "karakter/bagian-rambut",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 1478860,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/hair/hair_curly_fringe/hair_curly_fringe.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/hair/hair_curly_fringe/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#hair_curly_fringe",
+  "triangles": 12800,
+  "size_m": null,
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/hair/hair_curly_fringe/hair_curly_fringe_lod1.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/hair_curly_fringe_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:hair_wavy_long",
+  "id": "hair_wavy_long",
+  "name": "Long loose waves, side part",
+  "category": "karakter/bagian-rambut",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 2395340,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/hair/hair_wavy_long/hair_wavy_long.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/hair/hair_wavy_long/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#hair_wavy_long",
+  "triangles": 36096,
+  "size_m": null,
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/hair/hair_wavy_long/hair_wavy_long_lod1.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/hair_wavy_long_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:hair_long_bangs",
+  "id": "hair_long_bangs",
+  "name": "Long straight with bangs",
+  "category": "karakter/bagian-rambut",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 2272272,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/hair/hair_long_bangs/hair_long_bangs.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/hair/hair_long_bangs/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#hair_long_bangs",
+  "triangles": 36320,
+  "size_m": null,
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/hair/hair_long_bangs/hair_long_bangs_lod1.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/hair_long_bangs_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:hair_long_straight",
+  "id": "hair_long_straight",
+  "name": "Long straight, centre part",
+  "category": "karakter/bagian-rambut",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 2258200,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/hair/hair_long_straight/hair_long_straight.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/hair/hair_long_straight/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#hair_long_straight",
+  "triangles": 35968,
+  "size_m": null,
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/hair/hair_long_straight/hair_long_straight_lod1.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/hair_long_straight_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:hair_ponytail",
+  "id": "hair_ponytail",
+  "name": "Ponytail",
+  "category": "karakter/bagian-rambut",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 2310888,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/hair/hair_ponytail/hair_ponytail.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/hair/hair_ponytail/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#hair_ponytail",
+  "triangles": 37440,
+  "size_m": null,
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/hair/hair_ponytail/hair_ponytail_lod1.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/hair_ponytail_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:hair_brush_up",
+  "id": "hair_brush_up",
+  "name": "Short brush-up with a fade",
+  "category": "karakter/bagian-rambut",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 1643468,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/hair/hair_brush_up/hair_brush_up.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/hair/hair_brush_up/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#hair_brush_up",
+  "triangles": 20000,
+  "size_m": null,
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/hair/hair_brush_up/hair_brush_up_lod1.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/hair_brush_up_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:hair_side_swept",
+  "id": "hair_side_swept",
+  "name": "Side-swept undercut",
+  "category": "karakter/bagian-rambut",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 1280908,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/hair/hair_side_swept/hair_side_swept.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/hair/hair_side_swept/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#hair_side_swept",
+  "triangles": 11200,
+  "size_m": null,
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/hair/hair_side_swept/hair_side_swept_lod1.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/hair_side_swept_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:hair_textured_fringe",
+  "id": "hair_textured_fringe",
+  "name": "Textured fringe with tapered sides",
+  "category": "karakter/bagian-rambut",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 1330356,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/hair/hair_textured_fringe/hair_textured_fringe.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/hair/hair_textured_fringe/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#hair_textured_fringe",
+  "triangles": 12400,
+  "size_m": null,
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/hair/hair_textured_fringe/hair_textured_fringe_lod1.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/hair_textured_fringe_hero_{size}.glb"
+ }
+]

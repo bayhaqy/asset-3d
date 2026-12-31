@@ -1,0 +1,202 @@
+[
+ {
+  "uid": "pandhu:bonang",
+  "id": "bonang",
+  "name": "Bonang barung",
+  "category": "barang/alat-musik",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 1108636,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/instruments/bonang/bonang.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/instruments/bonang/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#bonang",
+  "triangles": 26620,
+  "size_m": {
+   "length": 0.77,
+   "width": 1.839,
+   "height": 0.47
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/instruments/bonang/bonang_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/instruments/bonang/bonang_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/bonang_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:gambang",
+  "id": "gambang",
+  "name": "Gambang",
+  "category": "barang/alat-musik",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 459340,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/instruments/gambang/gambang.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/instruments/gambang/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#gambang",
+  "triangles": 2848,
+  "size_m": {
+   "length": 0.554,
+   "width": 1.523,
+   "height": 0.371
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/instruments/gambang/gambang_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/instruments/gambang/gambang_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/gambang_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:gamelan_set",
+  "id": "gamelan_set",
+  "name": "Gamelan set",
+  "category": "barang/alat-musik",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 2996744,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/instruments/gamelan_set/gamelan_set.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/instruments/gamelan_set/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#gamelan_set",
+  "triangles": 73152,
+  "size_m": {
+   "length": 4.527,
+   "width": 6.037,
+   "height": 2.257
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/instruments/gamelan_set/gamelan_set_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/instruments/gamelan_set/gamelan_set_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/gamelan_set_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:gender",
+  "id": "gender",
+  "name": "Gender barung",
+  "category": "barang/alat-musik",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 749708,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/instruments/gender/gender.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/instruments/gender/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#gender",
+  "triangles": 8964,
+  "size_m": {
+   "length": 0.31,
+   "width": 1.234,
+   "height": 0.475
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/instruments/gender/gender_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/instruments/gender/gender_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/gender_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:gong",
+  "id": "gong",
+  "name": "Gong and kempul",
+  "category": "barang/alat-musik",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 1203264,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/instruments/gong/gong.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/instruments/gong/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#gong",
+  "triangles": 32636,
+  "size_m": {
+   "length": 1.06,
+   "width": 3.696,
+   "height": 2.257
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/instruments/gong/gong_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/instruments/gong/gong_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/gong_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:kendang",
+  "id": "kendang",
+  "name": "Kendang and ketipung",
+  "category": "barang/alat-musik",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 875244,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/instruments/kendang/kendang.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/instruments/kendang/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#kendang",
+  "triangles": 26144,
+  "size_m": {
+   "length": 0.557,
+   "width": 1.409,
+   "height": 0.561
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/instruments/kendang/kendang_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/instruments/kendang/kendang_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/kendang_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:kenong",
+  "id": "kenong",
+  "name": "Kenong",
+  "category": "barang/alat-musik",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 1343884,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/instruments/kenong/kenong.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/instruments/kenong/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#kenong",
+  "triangles": 35480,
+  "size_m": {
+   "length": 0.738,
+   "width": 2.378,
+   "height": 0.494
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/instruments/kenong/kenong_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/instruments/kenong/kenong_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/kenong_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:saron",
+  "id": "saron",
+  "name": "Saron barung",
+  "category": "barang/alat-musik",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 581836,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/instruments/saron/saron.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/instruments/saron/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#saron",
+  "triangles": 4668,
+  "size_m": {
+   "length": 0.285,
+   "width": 0.964,
+   "height": 0.345
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/instruments/saron/saron_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/instruments/saron/saron_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/saron_hero_{size}.glb"
+ }
+]

@@ -1,0 +1,77 @@
+[
+ {
+  "uid": "pandhu:goods_sack",
+  "id": "goods_sack",
+  "name": "Burlap sacks",
+  "category": "lapak-usaha/perlengkapan",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 691776,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/market/goods_sack/goods_sack.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/market/goods_sack/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#goods_sack",
+  "triangles": 7172,
+  "size_m": {
+   "length": 0.538,
+   "width": 1.321,
+   "height": 0.812
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/market/goods_sack/goods_sack_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/market/goods_sack/goods_sack_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/goods_sack_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:market_umbrella",
+  "id": "market_umbrella",
+  "name": "Market umbrella",
+  "category": "lapak-usaha/perlengkapan",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 309748,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/market/market_umbrella/market_umbrella.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/market/market_umbrella/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#market_umbrella",
+  "triangles": 1824,
+  "size_m": {
+   "length": 2.7,
+   "width": 2.7,
+   "height": 2.36
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/market/market_umbrella/market_umbrella_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/market/market_umbrella/market_umbrella_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/market_umbrella_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:wooden_crate",
+  "id": "wooden_crate",
+  "name": "Wooden crate",
+  "category": "lapak-usaha/perlengkapan",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 404052,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/market/wooden_crate/wooden_crate.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/market/wooden_crate/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#wooden_crate",
+  "triangles": 1992,
+  "size_m": {
+   "length": 0.457,
+   "width": 0.62,
+   "height": 0.294
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/market/wooden_crate/wooden_crate_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/market/wooden_crate/wooden_crate_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/wooden_crate_hero_{size}.glb"
+ }
+]

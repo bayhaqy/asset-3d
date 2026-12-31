@@ -1,0 +1,18 @@
+# bangunan/ibadah-gerbang-makam
+
+12 aset.
+
+| id | Nama | Sumber | Lisensi | Ukuran | Gambar | File |
+|---|---|---|---|---|---|---|
+| `chalidade:gapura-makam` | Gapura makam | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 2.1 MB | [lihat](https://3d.covatom.com/gambar/gapura-makam.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/gapura-makam.glb) |
+| `pandhu:cluster_gate` | Housing cluster gate | pandhu | CC BY 4.0 | 0.2 MB | [lihat](https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/buildings/cluster_gate/preview.png) | [unduh](https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/buildings/cluster_gate/cluster_gate.glb) |
+| `chalidade:kijing-putih` | Kijing putih | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 1.9 MB | [lihat](https://3d.covatom.com/gambar/kijing-putih.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/kijing-putih.glb) |
+| `chalidade:kijing-semen` | Kijing semen | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 2.1 MB | [lihat](https://3d.covatom.com/gambar/kijing-semen.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/kijing-semen.glb) |
+| `chalidade:kuburan-kampung` | Kuburan kampung | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 9.6 MB | [lihat](https://3d.covatom.com/gambar/kuburan-kampung.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/kuburan-kampung.glb) |
+| `chalidade:makam-beratap` | Makam beratap | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 2.6 MB | [lihat](https://3d.covatom.com/gambar/makam-beratap.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/makam-beratap.glb) |
+| `chalidade:makam-cungkup` | Makam cungkup semen | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 3.0 MB | [lihat](https://3d.covatom.com/gambar/makam-cungkup.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/makam-cungkup.glb) |
+| `chalidade:makam-klasik` | Makam kampung klasik | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 2.3 MB | [lihat](https://3d.covatom.com/gambar/makam-klasik.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/makam-klasik.glb) |
+| `chalidade:nisan-kayu` | Makam nisan kayu | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 1.8 MB | [lihat](https://3d.covatom.com/gambar/nisan-kayu.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/nisan-kayu.glb) |
+| `chalidade:masjid-kampung` | Masjid Kampung | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 4.7 MB | [lihat](https://3d.covatom.com/gambar/masjid-kampung.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/masjid-kampung.glb) |
+| `pandhu:small_mosque` | Neighbourhood mosque (musholla) | pandhu | CC BY 4.0 | 2.0 MB | [lihat](https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/buildings/small_mosque/preview.png) | [unduh](https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/buildings/small_mosque/small_mosque.glb) |
+| `pandhu:split_gate` | Split gate (candi bentar) | pandhu | CC BY 4.0 | 1.3 MB | [lihat](https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/buildings/split_gate/preview.png) | [unduh](https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/buildings/split_gate/split_gate.glb) |

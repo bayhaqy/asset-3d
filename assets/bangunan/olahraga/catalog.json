@@ -1,0 +1,50 @@
+[
+ {
+  "uid": "chalidade:lapangan-bola-kampung",
+  "id": "lapangan-bola-kampung",
+  "name": "Lapangan bola kampung",
+  "category": "bangunan/olahraga",
+  "region": "indonesia",
+  "source": "chalidade",
+  "author": "chalidade",
+  "license": "Lisensi chalidade (kredit wajib, dilarang jual aset)",
+  "size": 4082500,
+  "download_url": "https://raw.githubusercontent.com/chalidade/character-3d/main/assets/lapangan-bola-kampung.glb",
+  "preview": "https://3d.covatom.com/gambar/lapangan-bola-kampung.webp",
+  "page": "https://3d.covatom.com/#lapangan-bola-kampung",
+  "controller_class": "Building",
+  "module": "src/building.js"
+ },
+ {
+  "uid": "chalidade:lapangan-mini-soccer",
+  "id": "lapangan-mini-soccer",
+  "name": "Lapangan mini soccer",
+  "category": "bangunan/olahraga",
+  "region": "indonesia",
+  "source": "chalidade",
+  "author": "chalidade",
+  "license": "Lisensi chalidade (kredit wajib, dilarang jual aset)",
+  "size": 2307664,
+  "download_url": "https://raw.githubusercontent.com/chalidade/character-3d/main/assets/lapangan-mini-soccer.glb",
+  "preview": "https://3d.covatom.com/gambar/lapangan-mini-soccer.webp",
+  "page": "https://3d.covatom.com/#lapangan-mini-soccer",
+  "controller_class": "Building",
+  "module": "src/building.js"
+ },
+ {
+  "uid": "chalidade:stadion-lokal",
+  "id": "stadion-lokal",
+  "name": "Stadion lokal",
+  "category": "bangunan/olahraga",
+  "region": "indonesia",
+  "source": "chalidade",
+  "author": "chalidade",
+  "license": "Lisensi chalidade (kredit wajib, dilarang jual aset)",
+  "size": 5224432,
+  "download_url": "https://raw.githubusercontent.com/chalidade/character-3d/main/assets/stadion-lokal.glb",
+  "preview": "https://3d.covatom.com/gambar/stadion-lokal.webp",
+  "page": "https://3d.covatom.com/#stadion-lokal",
+  "controller_class": "Building",
+  "module": "src/building.js"
+ }
+]

@@ -1,0 +1,301 @@
+[
+ {
+  "uid": "pandhu:abandoned_corridor",
+  "id": "abandoned_corridor",
+  "name": "Abandoned corridor",
+  "category": "interior/ruangan-lantai",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 2740956,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/interiors/abandoned_corridor/abandoned_corridor.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/interiors/abandoned_corridor/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#abandoned_corridor",
+  "triangles": 4114,
+  "size_m": {
+   "length": 24.04,
+   "width": 4.762,
+   "height": 3.81
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/interiors/abandoned_corridor/abandoned_corridor_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/interiors/abandoned_corridor/abandoned_corridor_lod2.glb"
+  ]
+ },
+ {
+  "uid": "pandhu:floor_ceramic",
+  "id": "floor_ceramic",
+  "name": "Ceramic tile floor",
+  "category": "interior/ruangan-lantai",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 377264,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/interiors/floor_ceramic/floor_ceramic.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/interiors/floor_ceramic/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#floor_ceramic",
+  "triangles": 10,
+  "size_m": {
+   "length": 3.6,
+   "width": 3.6,
+   "height": 0.02
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/interiors/floor_ceramic/floor_ceramic_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/interiors/floor_ceramic/floor_ceramic_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/floor_ceramic_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:desktop_computer",
+  "id": "desktop_computer",
+  "name": "Desktop computer",
+  "category": "interior/ruangan-lantai",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 236424,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/interiors/desktop_computer/desktop_computer.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/interiors/desktop_computer/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#desktop_computer",
+  "triangles": 4452,
+  "size_m": {
+   "length": 0.412,
+   "width": 0.62,
+   "height": 0.543
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/interiors/desktop_computer/desktop_computer_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/interiors/desktop_computer/desktop_computer_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/desktop_computer_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:glass_door",
+  "id": "glass_door",
+  "name": "Glass door",
+  "category": "interior/ruangan-lantai",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 49784,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/interiors/glass_door/glass_door.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/interiors/glass_door/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#glass_door",
+  "triangles": 1448,
+  "size_m": {
+   "length": 0.116,
+   "width": 1.2,
+   "height": 2.6
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/interiors/glass_door/glass_door_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/interiors/glass_door/glass_door_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/glass_door_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:glass_partition",
+  "id": "glass_partition",
+  "name": "Glass partition",
+  "category": "interior/ruangan-lantai",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 9228,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/interiors/glass_partition/glass_partition.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/interiors/glass_partition/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#glass_partition",
+  "triangles": 88,
+  "size_m": {
+   "length": 0.05,
+   "width": 1.2,
+   "height": 2.6
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/interiors/glass_partition/glass_partition_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/interiors/glass_partition/glass_partition_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/glass_partition_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:floor_carpet",
+  "id": "floor_carpet",
+  "name": "Office carpet floor",
+  "category": "interior/ruangan-lantai",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 1066240,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/interiors/floor_carpet/floor_carpet.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/interiors/floor_carpet/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#floor_carpet",
+  "triangles": 10,
+  "size_m": {
+   "length": 3.0,
+   "width": 3.0,
+   "height": 0.02
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/interiors/floor_carpet/floor_carpet_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/interiors/floor_carpet/floor_carpet_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/floor_carpet_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:office_room",
+  "id": "office_room",
+  "name": "Office room",
+  "category": "interior/ruangan-lantai",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 5321972,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/interiors/office_room/office_room.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/interiors/office_room/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#office_room",
+  "triangles": 143412,
+  "size_m": {
+   "length": 6.115,
+   "width": 8.128,
+   "height": 2.8
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/interiors/office_room/office_room_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/interiors/office_room/office_room_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/office_room_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:floor_parquet",
+  "id": "floor_parquet",
+  "name": "Parquet floor",
+  "category": "interior/ruangan-lantai",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 635252,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/interiors/floor_parquet/floor_parquet.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/interiors/floor_parquet/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#floor_parquet",
+  "triangles": 10,
+  "size_m": {
+   "length": 3.92,
+   "width": 3.92,
+   "height": 0.02
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/interiors/floor_parquet/floor_parquet_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/interiors/floor_parquet/floor_parquet_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/floor_parquet_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:floor_cement_tile",
+  "id": "floor_cement_tile",
+  "name": "Patterned cement tile floor",
+  "category": "interior/ruangan-lantai",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 572392,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/interiors/floor_cement_tile/floor_cement_tile.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/interiors/floor_cement_tile/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#floor_cement_tile",
+  "triangles": 10,
+  "size_m": {
+   "length": 3.2,
+   "width": 3.2,
+   "height": 0.02
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/interiors/floor_cement_tile/floor_cement_tile_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/interiors/floor_cement_tile/floor_cement_tile_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/floor_cement_tile_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:potted_plant",
+  "id": "potted_plant",
+  "name": "Potted plant",
+  "category": "interior/ruangan-lantai",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 38532,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/interiors/potted_plant/potted_plant.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/interiors/potted_plant/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#potted_plant",
+  "triangles": 848,
+  "size_m": {
+   "length": 0.82,
+   "width": 0.878,
+   "height": 1.051
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/interiors/potted_plant/potted_plant_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/interiors/potted_plant/potted_plant_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/potted_plant_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:floor_terrazzo",
+  "id": "floor_terrazzo",
+  "name": "Terrazzo floor",
+  "category": "interior/ruangan-lantai",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 624008,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/interiors/floor_terrazzo/floor_terrazzo.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/interiors/floor_terrazzo/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#floor_terrazzo",
+  "triangles": 10,
+  "size_m": {
+   "length": 3.0,
+   "width": 3.0,
+   "height": 0.02
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/interiors/floor_terrazzo/floor_terrazzo_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/interiors/floor_terrazzo/floor_terrazzo_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/floor_terrazzo_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:water_dispenser",
+  "id": "water_dispenser",
+  "name": "Water dispenser",
+  "category": "interior/ruangan-lantai",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 212704,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/interiors/water_dispenser/water_dispenser.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/interiors/water_dispenser/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#water_dispenser",
+  "triangles": 5218,
+  "size_m": {
+   "length": 0.41,
+   "width": 0.31,
+   "height": 1.425
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/interiors/water_dispenser/water_dispenser_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/interiors/water_dispenser/water_dispenser_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/water_dispenser_hero_{size}.glb"
+ }
+]

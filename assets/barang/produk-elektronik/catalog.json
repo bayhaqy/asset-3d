@@ -1,0 +1,577 @@
+[
+ {
+  "uid": "pandhu:water_gallon",
+  "id": "water_gallon",
+  "name": "19-litre water gallon",
+  "category": "barang/produk-elektronik",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 115748,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/water_gallon/water_gallon.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/water_gallon/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#water_gallon",
+  "triangles": 1946,
+  "size_m": {
+   "length": 0.272,
+   "width": 0.272,
+   "height": 0.491
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/water_gallon/water_gallon_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/water_gallon/water_gallon_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/water_gallon_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:gas_cylinder",
+  "id": "gas_cylinder",
+  "name": "3 kg cooking gas cylinder",
+  "category": "barang/produk-elektronik",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 83436,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/gas_cylinder/gas_cylinder.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/gas_cylinder/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#gas_cylinder",
+  "triangles": 1968,
+  "size_m": {
+   "length": 0.265,
+   "width": 0.265,
+   "height": 0.315
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/gas_cylinder/gas_cylinder_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/gas_cylinder/gas_cylinder_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/gas_cylinder_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:camera_strap_mount",
+  "id": "camera_strap_mount",
+  "name": "Backpack strap mount for a pocket camera",
+  "category": "barang/produk-elektronik",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 1938068,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/camera_strap_mount/camera_strap_mount.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/camera_strap_mount/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#camera_strap_mount",
+  "triangles": 51504,
+  "size_m": {
+   "length": 0.1134,
+   "width": 0.0838,
+   "height": 0.1492
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/camera_strap_mount/camera_strap_mount_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/camera_strap_mount/camera_strap_mount_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/camera_strap_mount_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:camera_battery_handle",
+  "id": "camera_battery_handle",
+  "name": "Battery handle for a pocket camera",
+  "category": "barang/produk-elektronik",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 1453492,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/camera_battery_handle/camera_battery_handle.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/camera_battery_handle/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#camera_battery_handle",
+  "triangles": 32612,
+  "size_m": {
+   "length": 0.0332,
+   "width": 0.0404,
+   "height": 0.0781
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/camera_battery_handle/camera_battery_handle_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/camera_battery_handle/camera_battery_handle_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/camera_battery_handle_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:chili_sauce",
+  "id": "chili_sauce",
+  "name": "Chilli sauce bottle",
+  "category": "barang/produk-elektronik",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 99824,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/chili_sauce/chili_sauce.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/chili_sauce/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#chili_sauce",
+  "triangles": 1048,
+  "size_m": {
+   "length": 0.063,
+   "width": 0.063,
+   "height": 0.2
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/chili_sauce/chili_sauce_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/chili_sauce/chili_sauce_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/chili_sauce_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:camera_clip_microphone",
+  "id": "camera_clip_microphone",
+  "name": "Clip microphone with wind muff",
+  "category": "barang/produk-elektronik",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 3125076,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/camera_clip_microphone/camera_clip_microphone.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/camera_clip_microphone/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#camera_clip_microphone",
+  "triangles": 43572,
+  "size_m": {
+   "length": 0.0313,
+   "width": 0.0611,
+   "height": 0.0432
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/camera_clip_microphone/camera_clip_microphone_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/camera_clip_microphone/camera_clip_microphone_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/camera_clip_microphone_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:condensed_milk",
+  "id": "condensed_milk",
+  "name": "Condensed milk can",
+  "category": "barang/produk-elektronik",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 112424,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/condensed_milk/condensed_milk.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/condensed_milk/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#condensed_milk",
+  "triangles": 822,
+  "size_m": {
+   "length": 0.077,
+   "width": 0.077,
+   "height": 0.08
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/condensed_milk/condensed_milk_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/condensed_milk/condensed_milk_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/condensed_milk_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:camera_cover",
+  "id": "camera_cover",
+  "name": "Cover for a pocket camera",
+  "category": "barang/produk-elektronik",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 902872,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/camera_cover/camera_cover.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/camera_cover/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#camera_cover",
+  "triangles": 22114,
+  "size_m": {
+   "length": 0.0417,
+   "width": 0.0481,
+   "height": 0.1465
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/camera_cover/camera_cover_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/camera_cover/camera_cover_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/camera_cover_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:energy_drink",
+  "id": "energy_drink",
+  "name": "Energy drink bottle",
+  "category": "barang/produk-elektronik",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 107768,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/energy_drink/energy_drink.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/energy_drink/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#energy_drink",
+  "triangles": 786,
+  "size_m": {
+   "length": 0.052,
+   "width": 0.052,
+   "height": 0.133
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/energy_drink/energy_drink_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/energy_drink/energy_drink_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/energy_drink_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:fish_sauce",
+  "id": "fish_sauce",
+  "name": "Fish sauce bottle",
+  "category": "barang/produk-elektronik",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 99352,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/fish_sauce/fish_sauce.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/fish_sauce/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#fish_sauce",
+  "triangles": 994,
+  "size_m": {
+   "length": 0.067,
+   "width": 0.067,
+   "height": 0.256
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/fish_sauce/fish_sauce_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/fish_sauce/fish_sauce_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/fish_sauce_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:iced_tea_glass",
+  "id": "iced_tea_glass",
+  "name": "Glass of iced tea",
+  "category": "barang/produk-elektronik",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 92232,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/iced_tea_glass/iced_tea_glass.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/iced_tea_glass/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#iced_tea_glass",
+  "triangles": 3248,
+  "size_m": {
+   "length": 0.072,
+   "width": 0.072,
+   "height": 0.173
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/iced_tea_glass/iced_tea_glass_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/iced_tea_glass/iced_tea_glass_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/iced_tea_glass_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:instant_noodle_cup",
+  "id": "instant_noodle_cup",
+  "name": "Instant noodle cup",
+  "category": "barang/produk-elektronik",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 120556,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/instant_noodle_cup/instant_noodle_cup.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/instant_noodle_cup/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#instant_noodle_cup",
+  "triangles": 502,
+  "size_m": {
+   "length": 0.101,
+   "width": 0.101,
+   "height": 0.105
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/instant_noodle_cup/instant_noodle_cup_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/instant_noodle_cup/instant_noodle_cup_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/instant_noodle_cup_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:instant_noodle_pack",
+  "id": "instant_noodle_pack",
+  "name": "Instant noodle pack",
+  "category": "barang/produk-elektronik",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 105988,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/instant_noodle_pack/instant_noodle_pack.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/instant_noodle_pack/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#instant_noodle_pack",
+  "triangles": 784,
+  "size_m": {
+   "length": 0.034,
+   "width": 0.135,
+   "height": 0.094
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/instant_noodle_pack/instant_noodle_pack_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/instant_noodle_pack/instant_noodle_pack_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/instant_noodle_pack_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:tea_bottle",
+  "id": "tea_bottle",
+  "name": "Jasmine tea bottle",
+  "category": "barang/produk-elektronik",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 109204,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/tea_bottle/tea_bottle.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/tea_bottle/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#tea_bottle",
+  "triangles": 2026,
+  "size_m": {
+   "length": 0.062,
+   "width": 0.062,
+   "height": 0.208
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/tea_bottle/tea_bottle_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/tea_bottle/tea_bottle_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/tea_bottle_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:feature_phone",
+  "id": "feature_phone",
+  "name": "Keypad phone",
+  "category": "barang/produk-elektronik",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 292604,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/feature_phone/feature_phone.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/feature_phone/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#feature_phone",
+  "triangles": 9226,
+  "size_m": {
+   "length": 0.016,
+   "width": 0.05,
+   "height": 0.112
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/feature_phone/feature_phone_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/feature_phone/feature_phone_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/feature_phone_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:camera_mini_tripod",
+  "id": "camera_mini_tripod",
+  "name": "Mini tripod for a pocket camera",
+  "category": "barang/produk-elektronik",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 650540,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/camera_mini_tripod/camera_mini_tripod.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/camera_mini_tripod/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#camera_mini_tripod",
+  "triangles": 29996,
+  "size_m": {
+   "length": 0.1402,
+   "width": 0.1594,
+   "height": 0.0607
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/camera_mini_tripod/camera_mini_tripod_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/camera_mini_tripod/camera_mini_tripod_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/camera_mini_tripod_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:pocket_gimbal_camera",
+  "id": "pocket_gimbal_camera",
+  "name": "Pocket gimbal camera",
+  "category": "barang/produk-elektronik",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 2141900,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/pocket_gimbal_camera/pocket_gimbal_camera.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/pocket_gimbal_camera/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#pocket_gimbal_camera",
+  "triangles": 49929,
+  "size_m": {
+   "length": 0.0471,
+   "width": 0.05,
+   "height": 0.1394
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/pocket_gimbal_camera/pocket_gimbal_camera_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/pocket_gimbal_camera/pocket_gimbal_camera_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/pocket_gimbal_camera_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:camera_pouch",
+  "id": "camera_pouch",
+  "name": "Pouch for a pocket camera",
+  "category": "barang/produk-elektronik",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 1226324,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/camera_pouch/camera_pouch.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/camera_pouch/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#camera_pouch",
+  "triangles": 33109,
+  "size_m": {
+   "length": 0.0905,
+   "width": 0.2467,
+   "height": 0.105
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/camera_pouch/camera_pouch_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/camera_pouch/camera_pouch_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/camera_pouch_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:smartphone",
+  "id": "smartphone",
+  "name": "Smartphone",
+  "category": "barang/produk-elektronik",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 203864,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/smartphone/smartphone.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/smartphone/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#smartphone",
+  "triangles": 4890,
+  "size_m": {
+   "length": 0.011,
+   "width": 0.075,
+   "height": 0.16
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/smartphone/smartphone_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/smartphone/smartphone_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/smartphone_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:store_shelf",
+  "id": "store_shelf",
+  "name": "Stocked shop shelf",
+  "category": "barang/produk-elektronik",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 1437932,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/store_shelf/store_shelf.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/store_shelf/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#store_shelf",
+  "triangles": 28322,
+  "size_m": {
+   "length": 0.395,
+   "width": 1.23,
+   "height": 1.6
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/store_shelf/store_shelf_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/store_shelf/store_shelf_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/store_shelf_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:coffee_sachets",
+  "id": "coffee_sachets",
+  "name": "Strip of coffee sachets",
+  "category": "barang/produk-elektronik",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 124860,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/coffee_sachets/coffee_sachets.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/coffee_sachets/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#coffee_sachets",
+  "triangles": 4000,
+  "size_m": {
+   "length": 0.011,
+   "width": 0.186,
+   "height": 0.222
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/coffee_sachets/coffee_sachets_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/coffee_sachets/coffee_sachets_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/coffee_sachets_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:usb_c_cable",
+  "id": "usb_c_cable",
+  "name": "USB-C cable",
+  "category": "barang/produk-elektronik",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 2160160,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/usb_c_cable/usb_c_cable.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/usb_c_cable/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#usb_c_cable",
+  "triangles": 35278,
+  "size_m": {
+   "length": 0.0882,
+   "width": 0.14,
+   "height": 0.0066
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/usb_c_cable/usb_c_cable_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/usb_c_cable/usb_c_cable_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/usb_c_cable_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:camera_wrist_strap",
+  "id": "camera_wrist_strap",
+  "name": "Wrist strap for a pocket camera",
+  "category": "barang/produk-elektronik",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 1243164,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/camera_wrist_strap/camera_wrist_strap.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/camera_wrist_strap/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#camera_wrist_strap",
+  "triangles": 19406,
+  "size_m": {
+   "length": 0.2305,
+   "width": 0.0592,
+   "height": 0.0071
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/camera_wrist_strap/camera_wrist_strap_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/camera_wrist_strap/camera_wrist_strap_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/camera_wrist_strap_hero_{size}.glb"
+ }
+]

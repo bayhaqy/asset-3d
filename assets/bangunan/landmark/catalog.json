@@ -1,0 +1,297 @@
+[
+ {
+  "uid": "pandhu:ampera_bridge",
+  "id": "ampera_bridge",
+  "name": "Ampera Bridge, Palembang",
+  "category": "bangunan/landmark",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0 (data OpenStreetMap: ODbL)",
+  "size": 2571764,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/landmarks/ampera_bridge/ampera_bridge.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/landmarks/ampera_bridge/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#ampera_bridge",
+  "triangles": 35924,
+  "size_m": {
+   "length": 768.0,
+   "width": 27.0,
+   "height": 62.9
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/landmarks/ampera_bridge/ampera_bridge_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/landmarks/ampera_bridge/ampera_bridge_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/ampera_bridge_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:blenduk_church",
+  "id": "blenduk_church",
+  "name": "Blenduk Church, Semarang",
+  "category": "bangunan/landmark",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0 (data OpenStreetMap: ODbL)",
+  "size": 2828920,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/landmarks/blenduk_church/blenduk_church.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/landmarks/blenduk_church/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#blenduk_church",
+  "triangles": 24626,
+  "size_m": {
+   "length": 39.38,
+   "width": 31.62,
+   "height": 32.7
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/landmarks/blenduk_church/blenduk_church_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/landmarks/blenduk_church/blenduk_church_lod2.glb"
+  ]
+ },
+ {
+  "uid": "pandhu:borobudur",
+  "id": "borobudur",
+  "name": "Borobudur, Magelang",
+  "category": "bangunan/landmark",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0 (data OpenStreetMap: ODbL)",
+  "size": 29441348,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/landmarks/borobudur/borobudur.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/landmarks/borobudur/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#borobudur",
+  "triangles": 472912,
+  "size_m": {
+   "length": 127.12,
+   "width": 127.12,
+   "height": 39.3
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/landmarks/borobudur/borobudur_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/landmarks/borobudur/borobudur_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/borobudur_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:gedung_sate",
+  "id": "gedung_sate",
+  "name": "Gedung Sate, Bandung",
+  "category": "bangunan/landmark",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0 (data OpenStreetMap: ODbL)",
+  "size": 2723012,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/landmarks/gedung_sate/gedung_sate.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/landmarks/gedung_sate/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#gedung_sate",
+  "triangles": 38734,
+  "size_m": {
+   "length": 87.6,
+   "width": 115.6,
+   "height": 46.4
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/landmarks/gedung_sate/gedung_sate_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/landmarks/gedung_sate/gedung_sate_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/gedung_sate_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:gbk_stadium",
+  "id": "gbk_stadium",
+  "name": "Gelora Bung Karno main stadium, Jakarta",
+  "category": "bangunan/landmark",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0 (data OpenStreetMap: ODbL)",
+  "size": 2650864,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/landmarks/gbk_stadium/gbk_stadium.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/landmarks/gbk_stadium/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#gbk_stadium",
+  "triangles": 36592,
+  "size_m": {
+   "length": 319.95,
+   "width": 268.29,
+   "height": 33.2
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/landmarks/gbk_stadium/gbk_stadium_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/landmarks/gbk_stadium/gbk_stadium_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/gbk_stadium_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:kl_tower",
+  "id": "kl_tower",
+  "name": "Kuala Lumpur Tower (Menara KL)",
+  "category": "bangunan/landmark",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0 (data OpenStreetMap: ODbL)",
+  "size": 3343680,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/landmarks/kl_tower/kl_tower.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/landmarks/kl_tower/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#kl_tower",
+  "triangles": 48033,
+  "size_m": {
+   "length": 69.01,
+   "width": 63.24,
+   "height": 421.0
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/landmarks/kl_tower/kl_tower_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/landmarks/kl_tower/kl_tower_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/kl_tower_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:lawang_sewu",
+  "id": "lawang_sewu",
+  "name": "Lawang Sewu (building A), Semarang",
+  "category": "bangunan/landmark",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0 (data OpenStreetMap: ODbL)",
+  "size": 4380092,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/landmarks/lawang_sewu/lawang_sewu.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/landmarks/lawang_sewu/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#lawang_sewu",
+  "triangles": 45966,
+  "size_m": {
+   "length": 68.38,
+   "width": 88.28,
+   "height": 26.35
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/landmarks/lawang_sewu/lawang_sewu_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/landmarks/lawang_sewu/lawang_sewu_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/lawang_sewu_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:marba_building",
+  "id": "marba_building",
+  "name": "Marba Building, Semarang",
+  "category": "bangunan/landmark",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0 (data OpenStreetMap: ODbL)",
+  "size": 2112248,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/landmarks/marba_building/marba_building.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/landmarks/marba_building/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#marba_building",
+  "triangles": 5612,
+  "size_m": {
+   "length": 31.09,
+   "width": 34.77,
+   "height": 15.69
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/landmarks/marba_building/marba_building_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/landmarks/marba_building/marba_building_lod2.glb"
+  ]
+ },
+ {
+  "uid": "pandhu:monas",
+  "id": "monas",
+  "name": "National Monument (Monas), Jakarta",
+  "category": "bangunan/landmark",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0 (data OpenStreetMap: ODbL)",
+  "size": 788812,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/landmarks/monas/monas.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/landmarks/monas/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#monas",
+  "triangles": 10422,
+  "size_m": {
+   "length": 91.0,
+   "width": 91.0,
+   "height": 132.0
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/landmarks/monas/monas_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/landmarks/monas/monas_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/monas_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:borobudur_stupa_open",
+  "id": "borobudur_stupa_open",
+  "name": "Opened stupa of Borobudur, with its Buddha in view",
+  "category": "bangunan/landmark",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0 (data OpenStreetMap: ODbL)",
+  "size": 3905408,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/landmarks/borobudur_stupa_open/borobudur_stupa_open.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/landmarks/borobudur_stupa_open/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#borobudur_stupa_open",
+  "triangles": 11112,
+  "size_m": {
+   "length": 3.56,
+   "width": 3.56,
+   "height": 2.0
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/landmarks/borobudur_stupa_open/borobudur_stupa_open_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/landmarks/borobudur_stupa_open/borobudur_stupa_open_lod2.glb"
+  ]
+ },
+ {
+  "uid": "pandhu:borobudur_stupa",
+  "id": "borobudur_stupa",
+  "name": "Pierced stupa of Borobudur, with its Buddha",
+  "category": "bangunan/landmark",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0 (data OpenStreetMap: ODbL)",
+  "size": 3963768,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/landmarks/borobudur_stupa/borobudur_stupa.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/landmarks/borobudur_stupa/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#borobudur_stupa",
+  "triangles": 12204,
+  "size_m": {
+   "length": 3.56,
+   "width": 3.56,
+   "height": 3.46
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/landmarks/borobudur_stupa/borobudur_stupa_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/landmarks/borobudur_stupa/borobudur_stupa_lod2.glb"
+  ]
+ },
+ {
+  "uid": "pandhu:spiegel_building",
+  "id": "spiegel_building",
+  "name": "Spiegel Building, Semarang",
+  "category": "bangunan/landmark",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0 (data OpenStreetMap: ODbL)",
+  "size": 1463240,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/landmarks/spiegel_building/spiegel_building.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/landmarks/spiegel_building/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#spiegel_building",
+  "triangles": 3095,
+  "size_m": {
+   "length": 25.63,
+   "width": 27.14,
+   "height": 16.7
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/landmarks/spiegel_building/spiegel_building_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/landmarks/spiegel_building/spiegel_building_lod2.glb"
+  ]
+ }
+]

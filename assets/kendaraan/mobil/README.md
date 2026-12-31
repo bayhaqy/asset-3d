@@ -1,0 +1,19 @@
+# kendaraan/mobil
+
+13 aset.
+
+| id | Nama | Sumber | Lisensi | Ukuran | Gambar | File |
+|---|---|---|---|---|---|---|
+| `chalidade:mobil-crossover-retro` | Crossover retro | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 5.0 MB | [lihat](https://3d.covatom.com/gambar/mobil-crossover-retro.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/mobil-crossover-retro.glb) |
+| `pandhu:electric_suv` | Electric SUV | pandhu | CC BY 4.0 | 9.1 MB | [lihat](https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/vehicles/electric_suv/preview.png) | [unduh](https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/vehicles/electric_suv/electric_suv.glb) |
+| `chalidade:mobil-hatchback-merah` | Hatchback merah | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 5.3 MB | [lihat](https://3d.covatom.com/gambar/mobil-hatchback-merah.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/mobil-hatchback-merah.glb) |
+| `chalidade:mobil-kabin-ganda` | Kabin ganda 4x4 | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 5.4 MB | [lihat](https://3d.covatom.com/gambar/mobil-kabin-ganda.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/mobil-kabin-ganda.glb) |
+| `pandhu:luxury_mpv` | Luxury MPV | pandhu | CC BY 4.0 | 7.5 MB | [lihat](https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/vehicles/luxury_mpv/preview.png) | [unduh](https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/vehicles/luxury_mpv/luxury_mpv.glb) |
+| `chalidade:mobil-hatchback` | Mobil hatchback | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 4.9 MB | [lihat](https://3d.covatom.com/gambar/mobil-hatchback.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/mobil-hatchback.glb) |
+| `chalidade:mobil-keluarga` | Mobil keluarga | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 5.4 MB | [lihat](https://3d.covatom.com/gambar/mobil-keluarga.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/mobil-keluarga.glb) |
+| `chalidade:mobil-keluarga-putih` | Mobil keluarga putih | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 5.4 MB | [lihat](https://3d.covatom.com/gambar/mobil-keluarga-putih.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/mobil-keluarga-putih.glb) |
+| `chalidade:mobil-lcgc` | Mobil kota biru | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 5.0 MB | [lihat](https://3d.covatom.com/gambar/mobil-lcgc.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/mobil-lcgc.glb) |
+| `chalidade:mobil-kotak` | Mobil kotak putih | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 4.7 MB | [lihat](https://3d.covatom.com/gambar/mobil-kotak.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/mobil-kotak.glb) |
+| `chalidade:mobil-listrik-mini` | Mobil listrik mini | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 4.0 MB | [lihat](https://3d.covatom.com/gambar/mobil-listrik-mini.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/mobil-listrik-mini.glb) |
+| `chalidade:mobil-mpv-besar` | MPV besar cokelat | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 5.7 MB | [lihat](https://3d.covatom.com/gambar/mobil-mpv-besar.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/mobil-mpv-besar.glb) |
+| `chalidade:mobil-suv` | SUV perak | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 5.8 MB | [lihat](https://3d.covatom.com/gambar/mobil-suv.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/mobil-suv.glb) |

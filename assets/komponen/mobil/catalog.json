@@ -1,0 +1,127 @@
+[
+ {
+  "uid": "pandhu:mpv_wheel",
+  "id": "mpv_wheel",
+  "name": "MPV wheel",
+  "category": "komponen/mobil",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 2349172,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/mpv_wheel/mpv_wheel.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/mpv_wheel/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#mpv_wheel",
+  "triangles": 66172,
+  "size_m": {
+   "length": 0.257,
+   "width": 0.74,
+   "height": 0.74
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/mpv_wheel/mpv_wheel_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/mpv_wheel/mpv_wheel_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/mpv_wheel_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:suv_body",
+  "id": "suv_body",
+  "name": "SUV body",
+  "category": "komponen/mobil",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 7672996,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/suv_body/suv_body.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/suv_body/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#suv_body",
+  "triangles": 229254,
+  "size_m": {
+   "length": 4.416,
+   "width": 1.85,
+   "height": 1.461
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/suv_body/suv_body_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/suv_body/suv_body_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/suv_body_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:suv_door_front",
+  "id": "suv_door_front",
+  "name": "SUV front door",
+  "category": "komponen/mobil",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 4075796,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/suv_door_front/suv_door_front.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/suv_door_front/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#suv_door_front",
+  "triangles": 136820,
+  "size_m": {
+   "length": 0.506,
+   "width": 1.072,
+   "height": 1.228
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/suv_door_front/suv_door_front_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/suv_door_front/suv_door_front_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/suv_door_front_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:suv_door_rear",
+  "id": "suv_door_rear",
+  "name": "SUV rear door",
+  "category": "komponen/mobil",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 3186004,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/suv_door_rear/suv_door_rear.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/suv_door_rear/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#suv_door_rear",
+  "triangles": 107940,
+  "size_m": {
+   "length": 0.32,
+   "width": 0.991,
+   "height": 1.229
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/suv_door_rear/suv_door_rear_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/suv_door_rear/suv_door_rear_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/suv_door_rear_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:suv_wheel",
+  "id": "suv_wheel",
+  "name": "SUV wheel",
+  "category": "komponen/mobil",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 2433056,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/suv_wheel/suv_wheel.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/suv_wheel/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#suv_wheel",
+  "triangles": 67204,
+  "size_m": {
+   "length": 0.237,
+   "width": 0.716,
+   "height": 0.716
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/suv_wheel/suv_wheel_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/suv_wheel/suv_wheel_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/suv_wheel_hero_{size}.glb"
+ }
+]

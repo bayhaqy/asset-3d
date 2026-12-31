@@ -1,0 +1,1096 @@
+[
+ {
+  "uid": "pandhu:bus_air_conditioner",
+  "id": "bus_air_conditioner",
+  "name": "Bus air conditioner",
+  "category": "komponen/bus",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 1448704,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bus_air_conditioner/bus_air_conditioner.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bus_air_conditioner/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#bus_air_conditioner",
+  "triangles": 35904,
+  "size_m": {
+   "length": 2.901,
+   "width": 1.7,
+   "height": 0.221
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bus_air_conditioner/bus_air_conditioner_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bus_air_conditioner/bus_air_conditioner_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/bus_air_conditioner_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:bus_seat_driver",
+  "id": "bus_seat_driver",
+  "name": "Bus driver seat",
+  "category": "komponen/bus",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 1364752,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bus_seat_driver/bus_seat_driver.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bus_seat_driver/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#bus_seat_driver",
+  "triangles": 50870,
+  "size_m": {
+   "length": 0.69,
+   "width": 0.568,
+   "height": 1.328
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bus_seat_driver/bus_seat_driver_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bus_seat_driver/bus_seat_driver_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/bus_seat_driver_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:bus_wheel_front",
+  "id": "bus_wheel_front",
+  "name": "Bus front wheel",
+  "category": "komponen/bus",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 2769652,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bus_wheel_front/bus_wheel_front.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bus_wheel_front/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#bus_wheel_front",
+  "triangles": 75742,
+  "size_m": {
+   "length": 0.329,
+   "width": 1.0,
+   "height": 1.0
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bus_wheel_front/bus_wheel_front_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bus_wheel_front/bus_wheel_front_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/bus_wheel_front_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:bus_wheel_rear",
+  "id": "bus_wheel_rear",
+  "name": "Bus rear wheels",
+  "category": "komponen/bus",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 5342720,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bus_wheel_rear/bus_wheel_rear.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bus_wheel_rear/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#bus_wheel_rear",
+  "triangles": 147208,
+  "size_m": {
+   "length": 0.608,
+   "width": 1.0,
+   "height": 1.0
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bus_wheel_rear/bus_wheel_rear_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bus_wheel_rear/bus_wheel_rear_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/bus_wheel_rear_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:bus_steering_wheel",
+  "id": "bus_steering_wheel",
+  "name": "Bus steering wheel",
+  "category": "komponen/bus",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 416680,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bus_steering_wheel/bus_steering_wheel.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bus_steering_wheel/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#bus_steering_wheel",
+  "triangles": 13444,
+  "size_m": {
+   "length": 0.573,
+   "width": 0.492,
+   "height": 0.834
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bus_steering_wheel/bus_steering_wheel_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bus_steering_wheel/bus_steering_wheel_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/bus_steering_wheel_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:bus_tyre",
+  "id": "bus_tyre",
+  "name": "Bus tyre",
+  "category": "komponen/bus",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 1953084,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bus_tyre/bus_tyre.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bus_tyre/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#bus_tyre",
+  "triangles": 50984,
+  "size_m": {
+   "length": 0.278,
+   "width": 1.0,
+   "height": 1.0
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bus_tyre/bus_tyre_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/bus_tyre/bus_tyre_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/bus_tyre_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:city_bus_body",
+  "id": "city_bus_body",
+  "name": "City bus body",
+  "category": "komponen/bus",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 13566744,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/city_bus_body/city_bus_body.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/city_bus_body/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#city_bus_body",
+  "triangles": 464320,
+  "size_m": {
+   "length": 12.214,
+   "width": 2.525,
+   "height": 2.866
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/city_bus_body/city_bus_body_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/city_bus_body/city_bus_body_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/city_bus_body_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:city_bus_chassis",
+  "id": "city_bus_chassis",
+  "name": "City bus chassis",
+  "category": "komponen/bus",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 5398832,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/city_bus_chassis/city_bus_chassis.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/city_bus_chassis/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#city_bus_chassis",
+  "triangles": 157454,
+  "size_m": {
+   "length": 11.482,
+   "width": 2.35,
+   "height": 0.71
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/city_bus_chassis/city_bus_chassis_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/city_bus_chassis/city_bus_chassis_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/city_bus_chassis_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:city_bus_window_corner",
+  "id": "city_bus_window_corner",
+  "name": "City bus corner window",
+  "category": "komponen/bus",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 343344,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/city_bus_window_corner/city_bus_window_corner.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/city_bus_window_corner/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#city_bus_window_corner",
+  "triangles": 12746,
+  "size_m": {
+   "length": 0.212,
+   "width": 0.963,
+   "height": 1.325
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/city_bus_window_corner/city_bus_window_corner_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/city_bus_window_corner/city_bus_window_corner_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/city_bus_window_corner_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:city_bus_dashboard",
+  "id": "city_bus_dashboard",
+  "name": "City bus dashboard",
+  "category": "komponen/bus",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 1361344,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/city_bus_dashboard/city_bus_dashboard.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/city_bus_dashboard/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#city_bus_dashboard",
+  "triangles": 43552,
+  "size_m": {
+   "length": 0.874,
+   "width": 2.26,
+   "height": 0.83
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/city_bus_dashboard/city_bus_dashboard_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/city_bus_dashboard/city_bus_dashboard_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/city_bus_dashboard_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:city_bus_sign",
+  "id": "city_bus_sign",
+  "name": "City bus destination sign",
+  "category": "komponen/bus",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 1470592,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/city_bus_sign/city_bus_sign.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/city_bus_sign/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#city_bus_sign",
+  "triangles": 30264,
+  "size_m": {
+   "length": 0.137,
+   "width": 1.754,
+   "height": 0.236
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/city_bus_sign/city_bus_sign_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/city_bus_sign/city_bus_sign_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/city_bus_sign_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:city_bus_seat_pair",
+  "id": "city_bus_seat_pair",
+  "name": "City bus double seat",
+  "category": "komponen/bus",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 1475780,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/city_bus_seat_pair/city_bus_seat_pair.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/city_bus_seat_pair/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#city_bus_seat_pair",
+  "triangles": 50952,
+  "size_m": {
+   "length": 0.573,
+   "width": 0.918,
+   "height": 1.099
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/city_bus_seat_pair/city_bus_seat_pair_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/city_bus_seat_pair/city_bus_seat_pair_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/city_bus_seat_pair_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:city_bus_window_driver",
+  "id": "city_bus_window_driver",
+  "name": "City bus driver window",
+  "category": "komponen/bus",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 1134940,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/city_bus_window_driver/city_bus_window_driver.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/city_bus_window_driver/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#city_bus_window_driver",
+  "triangles": 40240,
+  "size_m": {
+   "length": 0.051,
+   "width": 1.957,
+   "height": 1.325
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/city_bus_window_driver/city_bus_window_driver_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/city_bus_window_driver/city_bus_window_driver_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/city_bus_window_driver_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:city_bus_engine_door",
+  "id": "city_bus_engine_door",
+  "name": "City bus engine door",
+  "category": "komponen/bus",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 1045548,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/city_bus_engine_door/city_bus_engine_door.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/city_bus_engine_door/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#city_bus_engine_door",
+  "triangles": 34180,
+  "size_m": {
+   "length": 0.133,
+   "width": 1.848,
+   "height": 1.218
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/city_bus_engine_door/city_bus_engine_door_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/city_bus_engine_door/city_bus_engine_door_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/city_bus_engine_door_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:city_bus_bumper_front",
+  "id": "city_bus_bumper_front",
+  "name": "City bus front bumper",
+  "category": "komponen/bus",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 146836,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/city_bus_bumper_front/city_bus_bumper_front.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/city_bus_bumper_front/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#city_bus_bumper_front",
+  "triangles": 3518,
+  "size_m": {
+   "length": 0.534,
+   "width": 2.557,
+   "height": 0.227
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/city_bus_bumper_front/city_bus_bumper_front_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/city_bus_bumper_front/city_bus_bumper_front_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/city_bus_bumper_front_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:city_bus_door_front",
+  "id": "city_bus_door_front",
+  "name": "City bus front door",
+  "category": "komponen/bus",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 2210036,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/city_bus_door_front/city_bus_door_front.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/city_bus_door_front/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#city_bus_door_front",
+  "triangles": 71742,
+  "size_m": {
+   "length": 0.116,
+   "width": 1.161,
+   "height": 2.184
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/city_bus_door_front/city_bus_door_front_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/city_bus_door_front/city_bus_door_front_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/city_bus_door_front_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:city_bus_handrails",
+  "id": "city_bus_handrails",
+  "name": "City bus handrails",
+  "category": "komponen/bus",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 2017236,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/city_bus_handrails/city_bus_handrails.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/city_bus_handrails/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#city_bus_handrails",
+  "triangles": 46580,
+  "size_m": {
+   "length": 9.916,
+   "width": 2.386,
+   "height": 2.637
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/city_bus_handrails/city_bus_handrails_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/city_bus_handrails/city_bus_handrails_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/city_bus_handrails_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:city_bus_headlight",
+  "id": "city_bus_headlight",
+  "name": "City bus headlight",
+  "category": "komponen/bus",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 1359596,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/city_bus_headlight/city_bus_headlight.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/city_bus_headlight/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#city_bus_headlight",
+  "triangles": 49468,
+  "size_m": {
+   "length": 0.41,
+   "width": 0.547,
+   "height": 0.273
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/city_bus_headlight/city_bus_headlight_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/city_bus_headlight/city_bus_headlight_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/city_bus_headlight_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:city_bus_door_middle",
+  "id": "city_bus_door_middle",
+  "name": "City bus middle door",
+  "category": "komponen/bus",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 2851072,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/city_bus_door_middle/city_bus_door_middle.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/city_bus_door_middle/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#city_bus_door_middle",
+  "triangles": 100749,
+  "size_m": {
+   "length": 0.116,
+   "width": 1.338,
+   "height": 2.184
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/city_bus_door_middle/city_bus_door_middle_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/city_bus_door_middle/city_bus_door_middle_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/city_bus_door_middle_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:city_bus_mirror",
+  "id": "city_bus_mirror",
+  "name": "City bus mirror",
+  "category": "komponen/bus",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 327388,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/city_bus_mirror/city_bus_mirror.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/city_bus_mirror/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#city_bus_mirror",
+  "triangles": 11222,
+  "size_m": {
+   "length": 0.289,
+   "width": 0.576,
+   "height": 0.904
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/city_bus_mirror/city_bus_mirror_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/city_bus_mirror/city_bus_mirror_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/city_bus_mirror_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:city_bus_bumper_rear",
+  "id": "city_bus_bumper_rear",
+  "name": "City bus rear bumper",
+  "category": "komponen/bus",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 147024,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/city_bus_bumper_rear/city_bus_bumper_rear.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/city_bus_bumper_rear/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#city_bus_bumper_rear",
+  "triangles": 3518,
+  "size_m": {
+   "length": 0.383,
+   "width": 2.535,
+   "height": 0.191
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/city_bus_bumper_rear/city_bus_bumper_rear_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/city_bus_bumper_rear/city_bus_bumper_rear_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/city_bus_bumper_rear_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:city_bus_window_rear",
+  "id": "city_bus_window_rear",
+  "name": "City bus rear window",
+  "category": "komponen/bus",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 377084,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/city_bus_window_rear/city_bus_window_rear.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/city_bus_window_rear/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#city_bus_window_rear",
+  "triangles": 13802,
+  "size_m": {
+   "length": 0.094,
+   "width": 2.105,
+   "height": 0.442
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/city_bus_window_rear/city_bus_window_rear_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/city_bus_window_rear/city_bus_window_rear_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/city_bus_window_rear_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:city_bus_window",
+  "id": "city_bus_window",
+  "name": "City bus side window",
+  "category": "komponen/bus",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 1314716,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/city_bus_window/city_bus_window.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/city_bus_window/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#city_bus_window",
+  "triangles": 46692,
+  "size_m": {
+   "length": 0.074,
+   "width": 1.745,
+   "height": 1.325
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/city_bus_window/city_bus_window_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/city_bus_window/city_bus_window_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/city_bus_window_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:city_bus_tail_light",
+  "id": "city_bus_tail_light",
+  "name": "City bus tail light",
+  "category": "komponen/bus",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 787784,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/city_bus_tail_light/city_bus_tail_light.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/city_bus_tail_light/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#city_bus_tail_light",
+  "triangles": 26904,
+  "size_m": {
+   "length": 0.088,
+   "width": 0.302,
+   "height": 0.771
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/city_bus_tail_light/city_bus_tail_light_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/city_bus_tail_light/city_bus_tail_light_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/city_bus_tail_light_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:city_bus_windscreen",
+  "id": "city_bus_windscreen",
+  "name": "City bus windscreen",
+  "category": "komponen/bus",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 1285780,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/city_bus_windscreen/city_bus_windscreen.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/city_bus_windscreen/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#city_bus_windscreen",
+  "triangles": 47164,
+  "size_m": {
+   "length": 0.624,
+   "width": 2.51,
+   "height": 1.646
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/city_bus_windscreen/city_bus_windscreen_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/city_bus_windscreen/city_bus_windscreen_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/city_bus_windscreen_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:intercity_bus_body",
+  "id": "intercity_bus_body",
+  "name": "Intercity bus body",
+  "category": "komponen/bus",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 18629604,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/intercity_bus_body/intercity_bus_body.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/intercity_bus_body/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#intercity_bus_body",
+  "triangles": 582747,
+  "size_m": {
+   "length": 12.214,
+   "width": 2.525,
+   "height": 3.26
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/intercity_bus_body/intercity_bus_body_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/intercity_bus_body/intercity_bus_body_lod2.glb"
+  ]
+ },
+ {
+  "uid": "pandhu:intercity_bus_chassis",
+  "id": "intercity_bus_chassis",
+  "name": "Intercity bus chassis",
+  "category": "komponen/bus",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 5418700,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/intercity_bus_chassis/intercity_bus_chassis.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/intercity_bus_chassis/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#intercity_bus_chassis",
+  "triangles": 157778,
+  "size_m": {
+   "length": 11.482,
+   "width": 2.35,
+   "height": 0.722
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/intercity_bus_chassis/intercity_bus_chassis_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/intercity_bus_chassis/intercity_bus_chassis_lod2.glb"
+  ]
+ },
+ {
+  "uid": "pandhu:intercity_bus_window_corner",
+  "id": "intercity_bus_window_corner",
+  "name": "Intercity bus corner window",
+  "category": "komponen/bus",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 310024,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/intercity_bus_window_corner/intercity_bus_window_corner.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/intercity_bus_window_corner/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#intercity_bus_window_corner",
+  "triangles": 11358,
+  "size_m": {
+   "length": 0.217,
+   "width": 0.861,
+   "height": 1.115
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/intercity_bus_window_corner/intercity_bus_window_corner_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/intercity_bus_window_corner/intercity_bus_window_corner_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/intercity_bus_window_corner_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:intercity_bus_dashboard",
+  "id": "intercity_bus_dashboard",
+  "name": "Intercity bus dashboard",
+  "category": "komponen/bus",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 1362752,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/intercity_bus_dashboard/intercity_bus_dashboard.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/intercity_bus_dashboard/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#intercity_bus_dashboard",
+  "triangles": 43552,
+  "size_m": {
+   "length": 0.842,
+   "width": 2.26,
+   "height": 0.83
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/intercity_bus_dashboard/intercity_bus_dashboard_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/intercity_bus_dashboard/intercity_bus_dashboard_lod2.glb"
+  ]
+ },
+ {
+  "uid": "pandhu:intercity_bus_sign",
+  "id": "intercity_bus_sign",
+  "name": "Intercity bus destination sign",
+  "category": "komponen/bus",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 1470016,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/intercity_bus_sign/intercity_bus_sign.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/intercity_bus_sign/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#intercity_bus_sign",
+  "triangles": 30248,
+  "size_m": {
+   "length": 0.148,
+   "width": 1.758,
+   "height": 0.237
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/intercity_bus_sign/intercity_bus_sign_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/intercity_bus_sign/intercity_bus_sign_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/intercity_bus_sign_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:intercity_bus_door",
+  "id": "intercity_bus_door",
+  "name": "Intercity bus door",
+  "category": "komponen/bus",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 2334884,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/intercity_bus_door/intercity_bus_door.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/intercity_bus_door/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#intercity_bus_door",
+  "triangles": 75264,
+  "size_m": {
+   "length": 0.11,
+   "width": 0.927,
+   "height": 2.424
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/intercity_bus_door/intercity_bus_door_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/intercity_bus_door/intercity_bus_door_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/intercity_bus_door_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:intercity_bus_seat_pair",
+  "id": "intercity_bus_seat_pair",
+  "name": "Intercity bus double seat",
+  "category": "komponen/bus",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 3010288,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/intercity_bus_seat_pair/intercity_bus_seat_pair.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/intercity_bus_seat_pair/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#intercity_bus_seat_pair",
+  "triangles": 112660,
+  "size_m": {
+   "length": 0.737,
+   "width": 0.983,
+   "height": 1.274
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/intercity_bus_seat_pair/intercity_bus_seat_pair_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/intercity_bus_seat_pair/intercity_bus_seat_pair_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/intercity_bus_seat_pair_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:intercity_bus_window_driver",
+  "id": "intercity_bus_window_driver",
+  "name": "Intercity bus driver window",
+  "category": "komponen/bus",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 1106696,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/intercity_bus_window_driver/intercity_bus_window_driver.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/intercity_bus_window_driver/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#intercity_bus_window_driver",
+  "triangles": 39084,
+  "size_m": {
+   "length": 0.051,
+   "width": 1.989,
+   "height": 1.115
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/intercity_bus_window_driver/intercity_bus_window_driver_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/intercity_bus_window_driver/intercity_bus_window_driver_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/intercity_bus_window_driver_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:intercity_bus_engine_door",
+  "id": "intercity_bus_engine_door",
+  "name": "Intercity bus engine door",
+  "category": "komponen/bus",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 1054724,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/intercity_bus_engine_door/intercity_bus_engine_door.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/intercity_bus_engine_door/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#intercity_bus_engine_door",
+  "triangles": 34439,
+  "size_m": {
+   "length": 0.118,
+   "width": 1.844,
+   "height": 1.218
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/intercity_bus_engine_door/intercity_bus_engine_door_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/intercity_bus_engine_door/intercity_bus_engine_door_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/intercity_bus_engine_door_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:intercity_bus_bumper_front",
+  "id": "intercity_bus_bumper_front",
+  "name": "Intercity bus front bumper",
+  "category": "komponen/bus",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 146624,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/intercity_bus_bumper_front/intercity_bus_bumper_front.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/intercity_bus_bumper_front/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#intercity_bus_bumper_front",
+  "triangles": 3518,
+  "size_m": {
+   "length": 0.587,
+   "width": 2.551,
+   "height": 0.227
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/intercity_bus_bumper_front/intercity_bus_bumper_front_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/intercity_bus_bumper_front/intercity_bus_bumper_front_lod2.glb"
+  ]
+ },
+ {
+  "uid": "pandhu:intercity_bus_headlight",
+  "id": "intercity_bus_headlight",
+  "name": "Intercity bus headlight",
+  "category": "komponen/bus",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 1414316,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/intercity_bus_headlight/intercity_bus_headlight.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/intercity_bus_headlight/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#intercity_bus_headlight",
+  "triangles": 52198,
+  "size_m": {
+   "length": 0.475,
+   "width": 0.539,
+   "height": 0.273
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/intercity_bus_headlight/intercity_bus_headlight_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/intercity_bus_headlight/intercity_bus_headlight_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/intercity_bus_headlight_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:intercity_bus_luggage_door",
+  "id": "intercity_bus_luggage_door",
+  "name": "Intercity bus luggage door",
+  "category": "komponen/bus",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 454584,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/intercity_bus_luggage_door/intercity_bus_luggage_door.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/intercity_bus_luggage_door/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#intercity_bus_luggage_door",
+  "triangles": 14662,
+  "size_m": {
+   "length": 0.078,
+   "width": 1.178,
+   "height": 0.618
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/intercity_bus_luggage_door/intercity_bus_luggage_door_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/intercity_bus_luggage_door/intercity_bus_luggage_door_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/intercity_bus_luggage_door_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:intercity_bus_luggage_rack",
+  "id": "intercity_bus_luggage_rack",
+  "name": "Intercity bus luggage rack",
+  "category": "komponen/bus",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 1441212,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/intercity_bus_luggage_rack/intercity_bus_luggage_rack.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/intercity_bus_luggage_rack/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#intercity_bus_luggage_rack",
+  "triangles": 35946,
+  "size_m": {
+   "length": 0.199,
+   "width": 9.45,
+   "height": 0.412
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/intercity_bus_luggage_rack/intercity_bus_luggage_rack_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/intercity_bus_luggage_rack/intercity_bus_luggage_rack_lod2.glb"
+  ]
+ },
+ {
+  "uid": "pandhu:intercity_bus_mirror",
+  "id": "intercity_bus_mirror",
+  "name": "Intercity bus mirror",
+  "category": "komponen/bus",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 326144,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/intercity_bus_mirror/intercity_bus_mirror.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/intercity_bus_mirror/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#intercity_bus_mirror",
+  "triangles": 11222,
+  "size_m": {
+   "length": 0.546,
+   "width": 0.591,
+   "height": 1.046
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/intercity_bus_mirror/intercity_bus_mirror_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/intercity_bus_mirror/intercity_bus_mirror_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/intercity_bus_mirror_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:intercity_bus_bumper_rear",
+  "id": "intercity_bus_bumper_rear",
+  "name": "Intercity bus rear bumper",
+  "category": "komponen/bus",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 146812,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/intercity_bus_bumper_rear/intercity_bus_bumper_rear.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/intercity_bus_bumper_rear/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#intercity_bus_bumper_rear",
+  "triangles": 3518,
+  "size_m": {
+   "length": 0.436,
+   "width": 2.52,
+   "height": 0.191
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/intercity_bus_bumper_rear/intercity_bus_bumper_rear_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/intercity_bus_bumper_rear/intercity_bus_bumper_rear_lod2.glb"
+  ]
+ },
+ {
+  "uid": "pandhu:intercity_bus_window_rear",
+  "id": "intercity_bus_window_rear",
+  "name": "Intercity bus rear window",
+  "category": "komponen/bus",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 393740,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/intercity_bus_window_rear/intercity_bus_window_rear.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/intercity_bus_window_rear/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#intercity_bus_window_rear",
+  "triangles": 14620,
+  "size_m": {
+   "length": 0.147,
+   "width": 2.107,
+   "height": 0.692
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/intercity_bus_window_rear/intercity_bus_window_rear_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/intercity_bus_window_rear/intercity_bus_window_rear_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/intercity_bus_window_rear_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:intercity_bus_window",
+  "id": "intercity_bus_window",
+  "name": "Intercity bus side window",
+  "category": "komponen/bus",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 1111772,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/intercity_bus_window/intercity_bus_window.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/intercity_bus_window/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#intercity_bus_window",
+  "triangles": 39231,
+  "size_m": {
+   "length": 0.07,
+   "width": 1.447,
+   "height": 1.115
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/intercity_bus_window/intercity_bus_window_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/intercity_bus_window/intercity_bus_window_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/intercity_bus_window_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:intercity_bus_tail_light",
+  "id": "intercity_bus_tail_light",
+  "name": "Intercity bus tail light",
+  "category": "komponen/bus",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 783652,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/intercity_bus_tail_light/intercity_bus_tail_light.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/intercity_bus_tail_light/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#intercity_bus_tail_light",
+  "triangles": 26849,
+  "size_m": {
+   "length": 0.078,
+   "width": 0.305,
+   "height": 0.77
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/intercity_bus_tail_light/intercity_bus_tail_light_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/intercity_bus_tail_light/intercity_bus_tail_light_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/intercity_bus_tail_light_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:intercity_bus_windscreen",
+  "id": "intercity_bus_windscreen",
+  "name": "Intercity bus windscreen",
+  "category": "komponen/bus",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 1319152,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/intercity_bus_windscreen/intercity_bus_windscreen.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/intercity_bus_windscreen/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#intercity_bus_windscreen",
+  "triangles": 48400,
+  "size_m": {
+   "length": 0.731,
+   "width": 2.503,
+   "height": 1.811
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/intercity_bus_windscreen/intercity_bus_windscreen_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/intercity_bus_windscreen/intercity_bus_windscreen_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/intercity_bus_windscreen_hero_{size}.glb"
+ }
+]

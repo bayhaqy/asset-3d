@@ -1,0 +1,191 @@
+[
+ {
+  "uid": "chalidade:menara-kaca",
+  "id": "menara-kaca",
+  "name": "Gedung pencakar langit",
+  "category": "bangunan/kantor-gedung",
+  "region": "indonesia",
+  "source": "chalidade",
+  "author": "chalidade",
+  "license": "Lisensi chalidade (kredit wajib, dilarang jual aset)",
+  "size": 2172028,
+  "download_url": "https://raw.githubusercontent.com/chalidade/character-3d/main/assets/menara-kaca.glb",
+  "preview": "https://3d.covatom.com/gambar/menara-kaca.webp",
+  "page": "https://3d.covatom.com/#menara-kaca",
+  "controller_class": "Building",
+  "module": "src/building.js"
+ },
+ {
+  "uid": "pandhu:tower_glass",
+  "id": "tower_glass",
+  "name": "Glass office tower",
+  "category": "bangunan/kantor-gedung",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 446400,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/buildings/tower_glass/tower_glass.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/buildings/tower_glass/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#tower_glass",
+  "triangles": 3148,
+  "size_m": {
+   "length": 31.9,
+   "width": 37.0,
+   "height": 140.8
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/buildings/tower_glass/tower_glass_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/buildings/tower_glass/tower_glass_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/tower_glass_hero_{size}.glb"
+ },
+ {
+  "uid": "chalidade:kantor-lurah",
+  "id": "kantor-lurah",
+  "name": "Kantor Lurah",
+  "category": "bangunan/kantor-gedung",
+  "region": "indonesia",
+  "source": "chalidade",
+  "author": "chalidade",
+  "license": "Lisensi chalidade (kredit wajib, dilarang jual aset)",
+  "size": 4022360,
+  "download_url": "https://raw.githubusercontent.com/chalidade/character-3d/main/assets/kantor-lurah.glb",
+  "preview": "https://3d.covatom.com/gambar/kantor-lurah.webp",
+  "page": "https://3d.covatom.com/#kantor-lurah",
+  "controller_class": "Building",
+  "module": "src/building.js"
+ },
+ {
+  "uid": "chalidade:kantor-polisi",
+  "id": "kantor-polisi",
+  "name": "Kantor polisi",
+  "category": "bangunan/kantor-gedung",
+  "region": "indonesia",
+  "source": "chalidade",
+  "author": "chalidade",
+  "license": "Lisensi chalidade (kredit wajib, dilarang jual aset)",
+  "size": 1480240,
+  "download_url": "https://raw.githubusercontent.com/chalidade/character-3d/main/assets/kantor-polisi.glb",
+  "preview": "https://3d.covatom.com/gambar/kantor-polisi.webp",
+  "page": "https://3d.covatom.com/#kantor-polisi",
+  "controller_class": "Building",
+  "module": "src/building.js"
+ },
+ {
+  "uid": "chalidade:kantor-tiga-lantai",
+  "id": "kantor-tiga-lantai",
+  "name": "Kantor tiga lantai",
+  "category": "bangunan/kantor-gedung",
+  "region": "indonesia",
+  "source": "chalidade",
+  "author": "chalidade",
+  "license": "Lisensi chalidade (kredit wajib, dilarang jual aset)",
+  "size": 825208,
+  "download_url": "https://raw.githubusercontent.com/chalidade/character-3d/main/assets/kantor-tiga-lantai.glb",
+  "preview": "https://3d.covatom.com/gambar/kantor-tiga-lantai.webp",
+  "page": "https://3d.covatom.com/#kantor-tiga-lantai",
+  "controller_class": "Building",
+  "module": "src/building.js"
+ },
+ {
+  "uid": "pandhu:colonial_long_block",
+  "id": "colonial_long_block",
+  "name": "Long Dutch-era block with a gallery",
+  "category": "bangunan/kantor-gedung",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 4244156,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/buildings/colonial_long_block/colonial_long_block.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/buildings/colonial_long_block/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#colonial_long_block",
+  "triangles": 17920,
+  "size_m": {
+   "length": 15.293,
+   "width": 37.759,
+   "height": 7.776
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/buildings/colonial_long_block/colonial_long_block_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/buildings/colonial_long_block/colonial_long_block_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/colonial_long_block_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:tower_ribbon",
+  "id": "tower_ribbon",
+  "name": "Office block with window bands",
+  "category": "bangunan/kantor-gedung",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 395624,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/buildings/tower_ribbon/tower_ribbon.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/buildings/tower_ribbon/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#tower_ribbon",
+  "triangles": 2144,
+  "size_m": {
+   "length": 25.9,
+   "width": 35.0,
+   "height": 77.4
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/buildings/tower_ribbon/tower_ribbon_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/buildings/tower_ribbon/tower_ribbon_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/tower_ribbon_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:tower_fins",
+  "id": "tower_fins",
+  "name": "Office tower with vertical fins",
+  "category": "bangunan/kantor-gedung",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 453380,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/buildings/tower_fins/tower_fins.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/buildings/tower_fins/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#tower_fins",
+  "triangles": 2992,
+  "size_m": {
+   "length": 32.9,
+   "width": 32.0,
+   "height": 116.4
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/buildings/tower_fins/tower_fins_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/buildings/tower_fins/tower_fins_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/tower_fins_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:colonial_corner_building",
+  "id": "colonial_corner_building",
+  "name": "White corner building with a dome",
+  "category": "bangunan/kantor-gedung",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 3884592,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/buildings/colonial_corner_building/colonial_corner_building.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/buildings/colonial_corner_building/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#colonial_corner_building",
+  "triangles": 24190,
+  "size_m": {
+   "length": 19.616,
+   "width": 28.086,
+   "height": 21.68
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/buildings/colonial_corner_building/colonial_corner_building_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/buildings/colonial_corner_building/colonial_corner_building_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/colonial_corner_building_hero_{size}.glb"
+ }
+]

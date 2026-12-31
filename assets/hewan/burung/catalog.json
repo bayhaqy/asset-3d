@@ -1,0 +1,50 @@
+[
+ {
+  "uid": "chalidade:burung-gereja",
+  "id": "burung-gereja",
+  "name": "Burung gereja",
+  "category": "hewan/burung",
+  "region": "indonesia",
+  "source": "chalidade",
+  "author": "chalidade",
+  "license": "Lisensi chalidade (kredit wajib, dilarang jual aset)",
+  "size": 5609276,
+  "download_url": "https://raw.githubusercontent.com/chalidade/character-3d/main/assets/burung-gereja.glb",
+  "preview": "https://3d.covatom.com/gambar/burung-gereja.webp",
+  "page": "https://3d.covatom.com/#burung-gereja",
+  "controller_class": "Character",
+  "module": "src/character.js"
+ },
+ {
+  "uid": "chalidade:burung-kutilang",
+  "id": "burung-kutilang",
+  "name": "Burung kutilang",
+  "category": "hewan/burung",
+  "region": "indonesia",
+  "source": "chalidade",
+  "author": "chalidade",
+  "license": "Lisensi chalidade (kredit wajib, dilarang jual aset)",
+  "size": 5553852,
+  "download_url": "https://raw.githubusercontent.com/chalidade/character-3d/main/assets/burung-kutilang.glb",
+  "preview": "https://3d.covatom.com/gambar/burung-kutilang.webp",
+  "page": "https://3d.covatom.com/#burung-kutilang",
+  "controller_class": "Character",
+  "module": "src/character.js"
+ },
+ {
+  "uid": "chalidade:burung-perkutut",
+  "id": "burung-perkutut",
+  "name": "Burung perkutut",
+  "category": "hewan/burung",
+  "region": "indonesia",
+  "source": "chalidade",
+  "author": "chalidade",
+  "license": "Lisensi chalidade (kredit wajib, dilarang jual aset)",
+  "size": 5653572,
+  "download_url": "https://raw.githubusercontent.com/chalidade/character-3d/main/assets/burung-perkutut.glb",
+  "preview": "https://3d.covatom.com/gambar/burung-perkutut.webp",
+  "page": "https://3d.covatom.com/#burung-perkutut",
+  "controller_class": "Character",
+  "module": "src/character.js"
+ }
+]

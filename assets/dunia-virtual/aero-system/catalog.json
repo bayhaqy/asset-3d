@@ -1,0 +1,317 @@
+[
+ {
+  "uid": "toxsam:aero-system-001",
+  "id": "aero-system-001",
+  "name": "Aero Airship 01",
+  "category": "dunia-virtual/aero-system",
+  "region": "global",
+  "source": "toxsam",
+  "author": "Polygonal Mind (registry ToxSam)",
+  "license": "CC0 1.0",
+  "size": 450768,
+  "download_url": "https://raw.githubusercontent.com/ToxSam/cc0-models-Polygonal-Mind/main/projects/aero-system/Aero_Airship_01.glb",
+  "preview": "https://raw.githubusercontent.com/ToxSam/cc0-models-Polygonal-Mind/main/projects/aero-system/Aero_Airship_01_thumbnail.png",
+  "page": "https://github.com/ToxSam/cc0-models-Polygonal-Mind/tree/main/projects/aero-system",
+  "tags": [
+   "Aerial",
+   "Airship",
+   "Sci-Fi",
+   "Transportation",
+   "Vehicle"
+  ]
+ },
+ {
+  "uid": "toxsam:aero-system-002",
+  "id": "aero-system-002",
+  "name": "Aero Door 01",
+  "category": "dunia-virtual/aero-system",
+  "region": "global",
+  "source": "toxsam",
+  "author": "Polygonal Mind (registry ToxSam)",
+  "license": "CC0 1.0",
+  "size": 96584,
+  "download_url": "https://raw.githubusercontent.com/ToxSam/cc0-models-Polygonal-Mind/main/projects/aero-system/Aero_Door_01.glb",
+  "preview": "https://raw.githubusercontent.com/ToxSam/cc0-models-Polygonal-Mind/main/projects/aero-system/Aero_Door_01_thumbnail.png",
+  "page": "https://github.com/ToxSam/cc0-models-Polygonal-Mind/tree/main/projects/aero-system",
+  "tags": [
+   "Access",
+   "Architecture",
+   "Door",
+   "Sci-Fi",
+   "Station"
+  ]
+ },
+ {
+  "uid": "toxsam:aero-system-003",
+  "id": "aero-system-003",
+  "name": "Aero Ground Hexagon Art",
+  "category": "dunia-virtual/aero-system",
+  "region": "global",
+  "source": "toxsam",
+  "author": "Polygonal Mind (registry ToxSam)",
+  "license": "CC0 1.0",
+  "size": 10176,
+  "download_url": "https://raw.githubusercontent.com/ToxSam/cc0-models-Polygonal-Mind/main/projects/aero-system/Aero_Ground_Hexagon_Art.glb",
+  "preview": "https://raw.githubusercontent.com/ToxSam/cc0-models-Polygonal-Mind/main/projects/aero-system/Aero_Ground_Hexagon_Art_thumbnail.png",
+  "page": "https://github.com/ToxSam/cc0-models-Polygonal-Mind/tree/main/projects/aero-system",
+  "tags": [
+   "Hexagon",
+   "Infrastructure",
+   "Landing Pad",
+   "Platform",
+   "Sci-Fi"
+  ]
+ },
+ {
+  "uid": "toxsam:aero-system-004",
+  "id": "aero-system-004",
+  "name": "Aero Ground Hexagons 01 Art",
+  "category": "dunia-virtual/aero-system",
+  "region": "global",
+  "source": "toxsam",
+  "author": "Polygonal Mind (registry ToxSam)",
+  "license": "CC0 1.0",
+  "size": 113324,
+  "download_url": "https://raw.githubusercontent.com/ToxSam/cc0-models-Polygonal-Mind/main/projects/aero-system/Aero_Ground_Hexagons_01_Art.glb",
+  "preview": "https://raw.githubusercontent.com/ToxSam/cc0-models-Polygonal-Mind/main/projects/aero-system/Aero_Ground_Hexagons_01_Art_thumbnail.png",
+  "page": "https://github.com/ToxSam/cc0-models-Polygonal-Mind/tree/main/projects/aero-system",
+  "tags": [
+   "Hexagon",
+   "Infrastructure",
+   "Landing Pad",
+   "Platform",
+   "Sci-Fi"
+  ]
+ },
+ {
+  "uid": "toxsam:aero-system-005",
+  "id": "aero-system-005",
+  "name": "Aero Ground Hexagons 02 Art",
+  "category": "dunia-virtual/aero-system",
+  "region": "global",
+  "source": "toxsam",
+  "author": "Polygonal Mind (registry ToxSam)",
+  "license": "CC0 1.0",
+  "size": 129496,
+  "download_url": "https://raw.githubusercontent.com/ToxSam/cc0-models-Polygonal-Mind/main/projects/aero-system/Aero_Ground_Hexagons_02_Art.glb",
+  "preview": "https://raw.githubusercontent.com/ToxSam/cc0-models-Polygonal-Mind/main/projects/aero-system/Aero_Ground_Hexagons_02_Art_thumbnail.png",
+  "page": "https://github.com/ToxSam/cc0-models-Polygonal-Mind/tree/main/projects/aero-system",
+  "tags": [
+   "Hexagon",
+   "Infrastructure",
+   "Landing Pad",
+   "Platform",
+   "Sci-Fi"
+  ]
+ },
+ {
+  "uid": "toxsam:aero-system-006",
+  "id": "aero-system-006",
+  "name": "Aero Lampost 01",
+  "category": "dunia-virtual/aero-system",
+  "region": "global",
+  "source": "toxsam",
+  "author": "Polygonal Mind (registry ToxSam)",
+  "license": "CC0 1.0",
+  "size": 105260,
+  "download_url": "https://raw.githubusercontent.com/ToxSam/cc0-models-Polygonal-Mind/main/projects/aero-system/Aero_Lampost_01.glb",
+  "preview": "https://raw.githubusercontent.com/ToxSam/cc0-models-Polygonal-Mind/main/projects/aero-system/Aero_Lampost_01_thumbnail.png",
+  "page": "https://github.com/ToxSam/cc0-models-Polygonal-Mind/tree/main/projects/aero-system",
+  "tags": [
+   "Infrastructure",
+   "Lamppost",
+   "Lighting",
+   "Outdoor",
+   "Sci-Fi"
+  ]
+ },
+ {
+  "uid": "toxsam:aero-system-007",
+  "id": "aero-system-007",
+  "name": "Aero Station 01 Art",
+  "category": "dunia-virtual/aero-system",
+  "region": "global",
+  "source": "toxsam",
+  "author": "Polygonal Mind (registry ToxSam)",
+  "license": "CC0 1.0",
+  "size": 860784,
+  "download_url": "https://raw.githubusercontent.com/ToxSam/cc0-models-Polygonal-Mind/main/projects/aero-system/Aero_Station_01_Art.glb",
+  "preview": "https://raw.githubusercontent.com/ToxSam/cc0-models-Polygonal-Mind/main/projects/aero-system/Aero_Station_01_Art_thumbnail.png",
+  "page": "https://github.com/ToxSam/cc0-models-Polygonal-Mind/tree/main/projects/aero-system",
+  "tags": [
+   "Aerial",
+   "Architecture",
+   "Hub",
+   "Sci-Fi",
+   "Station"
+  ]
+ },
+ {
+  "uid": "toxsam:aero-system-008",
+  "id": "aero-system-008",
+  "name": "Aero Station Mini Platform Art",
+  "category": "dunia-virtual/aero-system",
+  "region": "global",
+  "source": "toxsam",
+  "author": "Polygonal Mind (registry ToxSam)",
+  "license": "CC0 1.0",
+  "size": 86612,
+  "download_url": "https://raw.githubusercontent.com/ToxSam/cc0-models-Polygonal-Mind/main/projects/aero-system/Aero_Station_Mini_Platform_Art.glb",
+  "preview": "https://raw.githubusercontent.com/ToxSam/cc0-models-Polygonal-Mind/main/projects/aero-system/Aero_Station_Mini_Platform_Art_thumbnail.png",
+  "page": "https://github.com/ToxSam/cc0-models-Polygonal-Mind/tree/main/projects/aero-system",
+  "tags": [
+   "Architecture",
+   "Mini",
+   "Platform",
+   "Sci-Fi",
+   "Station"
+  ]
+ },
+ {
+  "uid": "toxsam:aero-system-009",
+  "id": "aero-system-009",
+  "name": "Aero Station PinkRing Art",
+  "category": "dunia-virtual/aero-system",
+  "region": "global",
+  "source": "toxsam",
+  "author": "Polygonal Mind (registry ToxSam)",
+  "license": "CC0 1.0",
+  "size": 520168,
+  "download_url": "https://raw.githubusercontent.com/ToxSam/cc0-models-Polygonal-Mind/main/projects/aero-system/Aero_Station_PinkRing_Art.glb",
+  "preview": "https://raw.githubusercontent.com/ToxSam/cc0-models-Polygonal-Mind/main/projects/aero-system/Aero_Station_PinkRing_Art_thumbnail.png",
+  "page": "https://github.com/ToxSam/cc0-models-Polygonal-Mind/tree/main/projects/aero-system",
+  "tags": [
+   "Architecture",
+   "Pink",
+   "Ring",
+   "Sci-Fi",
+   "Station"
+  ]
+ },
+ {
+  "uid": "toxsam:aero-system-010",
+  "id": "aero-system-010",
+  "name": "Aero Station Ring Art",
+  "category": "dunia-virtual/aero-system",
+  "region": "global",
+  "source": "toxsam",
+  "author": "Polygonal Mind (registry ToxSam)",
+  "license": "CC0 1.0",
+  "size": 533488,
+  "download_url": "https://raw.githubusercontent.com/ToxSam/cc0-models-Polygonal-Mind/main/projects/aero-system/Aero_Station_Ring_Art.glb",
+  "preview": "https://raw.githubusercontent.com/ToxSam/cc0-models-Polygonal-Mind/main/projects/aero-system/Aero_Station_Ring_Art_thumbnail.png",
+  "page": "https://github.com/ToxSam/cc0-models-Polygonal-Mind/tree/main/projects/aero-system",
+  "tags": [
+   "Aerial",
+   "Architecture",
+   "Ring",
+   "Sci-Fi",
+   "Station"
+  ]
+ },
+ {
+  "uid": "toxsam:aero-system-011",
+  "id": "aero-system-011",
+  "name": "Aero Station YellowRing Art",
+  "category": "dunia-virtual/aero-system",
+  "region": "global",
+  "source": "toxsam",
+  "author": "Polygonal Mind (registry ToxSam)",
+  "license": "CC0 1.0",
+  "size": 518028,
+  "download_url": "https://raw.githubusercontent.com/ToxSam/cc0-models-Polygonal-Mind/main/projects/aero-system/Aero_Station_YellowRing_Art.glb",
+  "preview": "https://raw.githubusercontent.com/ToxSam/cc0-models-Polygonal-Mind/main/projects/aero-system/Aero_Station_YellowRing_Art_thumbnail.png",
+  "page": "https://github.com/ToxSam/cc0-models-Polygonal-Mind/tree/main/projects/aero-system",
+  "tags": [
+   "Architecture",
+   "Ring",
+   "Sci-Fi",
+   "Station",
+   "Yellow"
+  ]
+ },
+ {
+  "uid": "toxsam:aero-system-012",
+  "id": "aero-system-012",
+  "name": "Floating Island 01 Art",
+  "category": "dunia-virtual/aero-system",
+  "region": "global",
+  "source": "toxsam",
+  "author": "Polygonal Mind (registry ToxSam)",
+  "license": "CC0 1.0",
+  "size": 488024,
+  "download_url": "https://raw.githubusercontent.com/ToxSam/cc0-models-Polygonal-Mind/main/projects/aero-system/Floating_Island_01_Art.glb",
+  "preview": "https://raw.githubusercontent.com/ToxSam/cc0-models-Polygonal-Mind/main/projects/aero-system/Floating_Island_01_Art_thumbnail.png",
+  "page": "https://github.com/ToxSam/cc0-models-Polygonal-Mind/tree/main/projects/aero-system",
+  "tags": [
+   "Aerial",
+   "Floating",
+   "Island",
+   "Nature",
+   "Sci-Fi"
+  ]
+ },
+ {
+  "uid": "toxsam:aero-system-013",
+  "id": "aero-system-013",
+  "name": "Path 01 Art",
+  "category": "dunia-virtual/aero-system",
+  "region": "global",
+  "source": "toxsam",
+  "author": "Polygonal Mind (registry ToxSam)",
+  "license": "CC0 1.0",
+  "size": 1666560,
+  "download_url": "https://raw.githubusercontent.com/ToxSam/cc0-models-Polygonal-Mind/main/projects/aero-system/Path_01_Art.glb",
+  "preview": "https://raw.githubusercontent.com/ToxSam/cc0-models-Polygonal-Mind/main/projects/aero-system/Path_01_Art_thumbnail.png",
+  "page": "https://github.com/ToxSam/cc0-models-Polygonal-Mind/tree/main/projects/aero-system",
+  "tags": [
+   "Infrastructure",
+   "Navigation",
+   "Outdoor",
+   "Path",
+   "Sci-Fi"
+  ]
+ },
+ {
+  "uid": "toxsam:aero-system-014",
+  "id": "aero-system-014",
+  "name": "Terrain Art",
+  "category": "dunia-virtual/aero-system",
+  "region": "global",
+  "source": "toxsam",
+  "author": "Polygonal Mind (registry ToxSam)",
+  "license": "CC0 1.0",
+  "size": 461480,
+  "download_url": "https://raw.githubusercontent.com/ToxSam/cc0-models-Polygonal-Mind/main/projects/aero-system/Terrain_Art.glb",
+  "preview": "https://raw.githubusercontent.com/ToxSam/cc0-models-Polygonal-Mind/main/projects/aero-system/Terrain_Art_thumbnail.png",
+  "page": "https://github.com/ToxSam/cc0-models-Polygonal-Mind/tree/main/projects/aero-system",
+  "tags": [
+   "Environment",
+   "Ground",
+   "Landscape",
+   "Sci-Fi",
+   "Terrain"
+  ]
+ },
+ {
+  "uid": "toxsam:aero-system-015",
+  "id": "aero-system-015",
+  "name": "Tree 01 Art",
+  "category": "dunia-virtual/aero-system",
+  "region": "global",
+  "source": "toxsam",
+  "author": "Polygonal Mind (registry ToxSam)",
+  "license": "CC0 1.0",
+  "size": 1188440,
+  "download_url": "https://raw.githubusercontent.com/ToxSam/cc0-models-Polygonal-Mind/main/projects/aero-system/Tree_01_Art.glb",
+  "preview": "https://raw.githubusercontent.com/ToxSam/cc0-models-Polygonal-Mind/main/projects/aero-system/Tree_01_Art_thumbnail.png",
+  "page": "https://github.com/ToxSam/cc0-models-Polygonal-Mind/tree/main/projects/aero-system",
+  "tags": [
+   "Decoration",
+   "Nature",
+   "Outdoor",
+   "Sci-Fi",
+   "Tree"
+  ]
+ }
+]

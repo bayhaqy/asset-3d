@@ -1,0 +1,21 @@
+# barang/rumah-tangga
+
+15 aset.
+
+| id | Nama | Sumber | Lisensi | Ukuran | Gambar | File |
+|---|---|---|---|---|---|---|
+| `chalidade:celengan` | Celengan | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 0.5 MB | [lihat](https://3d.covatom.com/gambar/celengan.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/celengan.glb) |
+| `chalidade:galon-air` | Galon air | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 1.7 MB | [lihat](https://3d.covatom.com/gambar/galon-air.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/galon-air.glb) |
+| `chalidade:jemuran-bulat` | Jemuran bulat berjepit | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 0.9 MB | [lihat](https://3d.covatom.com/gambar/jemuran-bulat.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/jemuran-bulat.glb) |
+| `chalidade:jemuran-lipat` | Jemuran lipat aluminium | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 1.3 MB | [lihat](https://3d.covatom.com/gambar/jemuran-lipat.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/jemuran-lipat.glb) |
+| `chalidade:jemuran-tali` | Jemuran tali di gang | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 1.7 MB | [lihat](https://3d.covatom.com/gambar/jemuran-tali.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/jemuran-tali.glb) |
+| `chalidade:jemuran-tarik` | Jemuran tarik di dinding | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 0.4 MB | [lihat](https://3d.covatom.com/gambar/jemuran-tarik.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/jemuran-tarik.glb) |
+| `chalidade:koper` | Koper | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 0.8 MB | [lihat](https://3d.covatom.com/gambar/koper.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/koper.glb) |
+| `chalidade:koper-lawas` | Koper lawas | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 2.7 MB | [lihat](https://3d.covatom.com/gambar/koper-lawas.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/koper-lawas.glb) |
+| `chalidade:lentera-tua` | Lentera tua | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 1.8 MB | [lihat](https://3d.covatom.com/gambar/lentera-tua.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/lentera-tua.glb) |
+| `chalidade:meja-bensin` | Meja bensin eceran | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 2.1 MB | [lihat](https://3d.covatom.com/gambar/meja-bensin.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/meja-bensin.glb) |
+| `chalidade:payung-kotak` | Payung kotak biru | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 0.6 MB | [lihat](https://3d.covatom.com/gambar/payung-kotak.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/payung-kotak.glb) |
+| `chalidade:payung-lusuh` | Payung pasar lusuh | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 1.2 MB | [lihat](https://3d.covatom.com/gambar/payung-lusuh.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/payung-lusuh.glb) |
+| `chalidade:payung-pelangi` | Payung pasar pelangi | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 0.7 MB | [lihat](https://3d.covatom.com/gambar/payung-pelangi.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/payung-pelangi.glb) |
+| `chalidade:sangkar-burung` | Sangkar burung bambu | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 0.6 MB | [lihat](https://3d.covatom.com/gambar/sangkar-burung.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/sangkar-burung.glb) |
+| `chalidade:tas-antar` | Tas antar makanan | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 1.3 MB | [lihat](https://3d.covatom.com/gambar/tas-antar.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/tas-antar.glb) |

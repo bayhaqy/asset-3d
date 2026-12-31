@@ -1,0 +1,22 @@
+# hewan/reptil
+
+16 aset.
+
+| id | Nama | Sumber | Lisensi | Ukuran | Gambar | File |
+|---|---|---|---|---|---|---|
+| `chalidade:biawak` | Biawak | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 4.3 MB | [lihat](https://3d.covatom.com/gambar/biawak.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/biawak.glb) |
+| `chalidade:buaya` | Buaya muara | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 5.1 MB | [lihat](https://3d.covatom.com/gambar/buaya.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/buaya.glb) |
+| `chalidade:bunglon-hijau` | Bunglon hijau | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 4.7 MB | [lihat](https://3d.covatom.com/gambar/bunglon-hijau.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/bunglon-hijau.glb) |
+| `chalidade:cicak` | Cicak | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 3.6 MB | [lihat](https://3d.covatom.com/gambar/cicak.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/cicak.glb) |
+| `chalidade:cicak-terbang` | Cicak terbang | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 5.0 MB | [lihat](https://3d.covatom.com/gambar/cicak-terbang.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/cicak-terbang.glb) |
+| `chalidade:komodo` | Komodo | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 4.2 MB | [lihat](https://3d.covatom.com/gambar/komodo.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/komodo.glb) |
+| `chalidade:kura-kura-darat` | Kura-kura darat | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 5.5 MB | [lihat](https://3d.covatom.com/gambar/kura-kura-darat.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/kura-kura-darat.glb) |
+| `chalidade:kura-kura-kotak` | Kura-kura kotak | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 5.5 MB | [lihat](https://3d.covatom.com/gambar/kura-kura-kotak.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/kura-kura-kotak.glb) |
+| `chalidade:ular-naga` | Naga Jawa bermahkota | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 8.0 MB | [lihat](https://3d.covatom.com/gambar/ular-naga.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/ular-naga.glb) |
+| `chalidade:tokek` | Tokek | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 4.8 MB | [lihat](https://3d.covatom.com/gambar/tokek.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/tokek.glb) |
+| `chalidade:ular-hijau` | Ular hijau | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 5.8 MB | [lihat](https://3d.covatom.com/gambar/ular-hijau.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/ular-hijau.glb) |
+| `chalidade:ular-king-kobra` | Ular king kobra | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 5.1 MB | [lihat](https://3d.covatom.com/gambar/ular-king-kobra.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/ular-king-kobra.glb) |
+| `chalidade:ular-kobra` | Ular kobra | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 6.4 MB | [lihat](https://3d.covatom.com/gambar/ular-kobra.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/ular-kobra.glb) |
+| `chalidade:ular-kobra-jawa` | Ular kobra Jawa | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 5.0 MB | [lihat](https://3d.covatom.com/gambar/ular-kobra-jawa.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/ular-kobra-jawa.glb) |
+| `chalidade:ular-sanca` | Ular sanca raksasa | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 7.0 MB | [lihat](https://3d.covatom.com/gambar/ular-sanca.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/ular-sanca.glb) |
+| `chalidade:ular-welang` | Ular welang | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 5.9 MB | [lihat](https://3d.covatom.com/gambar/ular-welang.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/ular-welang.glb) |

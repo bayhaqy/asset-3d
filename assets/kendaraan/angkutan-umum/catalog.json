@@ -1,0 +1,157 @@
+[
+ {
+  "uid": "pandhu:angkot",
+  "id": "angkot",
+  "name": "Angkot",
+  "category": "kendaraan/angkutan-umum",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 1038772,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/vehicles/angkot/angkot.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/vehicles/angkot/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#angkot",
+  "triangles": 32672,
+  "size_m": {
+   "length": 3.929,
+   "width": 1.763,
+   "height": 1.86
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/vehicles/angkot/angkot_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/vehicles/angkot/angkot_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/angkot_hero_{size}.glb"
+ },
+ {
+  "uid": "chalidade:angkot-biru",
+  "id": "angkot-biru",
+  "name": "Angkot biru",
+  "category": "kendaraan/angkutan-umum",
+  "region": "indonesia",
+  "source": "chalidade",
+  "author": "chalidade",
+  "license": "Lisensi chalidade (kredit wajib, dilarang jual aset)",
+  "size": 5466668,
+  "download_url": "https://raw.githubusercontent.com/chalidade/character-3d/main/assets/angkot-biru.glb",
+  "preview": "https://3d.covatom.com/gambar/angkot-biru.webp",
+  "page": "https://3d.covatom.com/#angkot-biru",
+  "controller_class": "Vehicle",
+  "module": "src/vehicle.js"
+ },
+ {
+  "uid": "chalidade:angkot-hijau",
+  "id": "angkot-hijau",
+  "name": "Angkot hijau",
+  "category": "kendaraan/angkutan-umum",
+  "region": "indonesia",
+  "source": "chalidade",
+  "author": "chalidade",
+  "license": "Lisensi chalidade (kredit wajib, dilarang jual aset)",
+  "size": 5473296,
+  "download_url": "https://raw.githubusercontent.com/chalidade/character-3d/main/assets/angkot-hijau.glb",
+  "preview": "https://3d.covatom.com/gambar/angkot-hijau.webp",
+  "page": "https://3d.covatom.com/#angkot-hijau",
+  "controller_class": "Vehicle",
+  "module": "src/vehicle.js"
+ },
+ {
+  "uid": "chalidade:angkot-merah",
+  "id": "angkot-merah",
+  "name": "Angkot merah",
+  "category": "kendaraan/angkutan-umum",
+  "region": "indonesia",
+  "source": "chalidade",
+  "author": "chalidade",
+  "license": "Lisensi chalidade (kredit wajib, dilarang jual aset)",
+  "size": 5865968,
+  "download_url": "https://raw.githubusercontent.com/chalidade/character-3d/main/assets/angkot-merah.glb",
+  "preview": "https://3d.covatom.com/gambar/angkot-merah.webp",
+  "page": "https://3d.covatom.com/#angkot-merah",
+  "controller_class": "Vehicle",
+  "module": "src/vehicle.js"
+ },
+ {
+  "uid": "chalidade:bus-kuning",
+  "id": "bus-kuning",
+  "name": "Bus pariwisata",
+  "category": "kendaraan/angkutan-umum",
+  "region": "indonesia",
+  "source": "chalidade",
+  "author": "chalidade",
+  "license": "Lisensi chalidade (kredit wajib, dilarang jual aset)",
+  "size": 7362248,
+  "download_url": "https://raw.githubusercontent.com/chalidade/character-3d/main/assets/bus-kuning.glb",
+  "preview": "https://3d.covatom.com/gambar/bus-kuning.webp",
+  "page": "https://3d.covatom.com/#bus-kuning",
+  "controller_class": "Vehicle",
+  "module": "src/vehicle.js"
+ },
+ {
+  "uid": "chalidade:bus-putih",
+  "id": "bus-putih",
+  "name": "Bus sedang",
+  "category": "kendaraan/angkutan-umum",
+  "region": "indonesia",
+  "source": "chalidade",
+  "author": "chalidade",
+  "license": "Lisensi chalidade (kredit wajib, dilarang jual aset)",
+  "size": 5893168,
+  "download_url": "https://raw.githubusercontent.com/chalidade/character-3d/main/assets/bus-putih.glb",
+  "preview": "https://3d.covatom.com/gambar/bus-putih.webp",
+  "page": "https://3d.covatom.com/#bus-putih",
+  "controller_class": "Vehicle",
+  "module": "src/vehicle.js"
+ },
+ {
+  "uid": "pandhu:city_bus",
+  "id": "city_bus",
+  "name": "City bus",
+  "category": "kendaraan/angkutan-umum",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 1672092,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/vehicles/city_bus/city_bus.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/vehicles/city_bus/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#city_bus",
+  "triangles": 49528,
+  "size_m": {
+   "length": 12.252,
+   "width": 2.889,
+   "height": 3.293
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/vehicles/city_bus/city_bus_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/vehicles/city_bus/city_bus_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/city_bus_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:intercity_bus",
+  "id": "intercity_bus",
+  "name": "Intercity bus",
+  "category": "kendaraan/angkutan-umum",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 1736440,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/vehicles/intercity_bus/intercity_bus.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/vehicles/intercity_bus/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#intercity_bus",
+  "triangles": 50934,
+  "size_m": {
+   "length": 12.253,
+   "width": 2.906,
+   "height": 3.743
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/vehicles/intercity_bus/intercity_bus_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/vehicles/intercity_bus/intercity_bus_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/intercity_bus_hero_{size}.glb"
+ }
+]

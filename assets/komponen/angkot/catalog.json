@@ -1,0 +1,477 @@
+[
+ {
+  "uid": "pandhu:angkot_body",
+  "id": "angkot_body",
+  "name": "Angkot body",
+  "category": "komponen/angkot",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 7336576,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/angkot_body/angkot_body.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/angkot_body/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#angkot_body",
+  "triangles": 238720,
+  "size_m": {
+   "length": 3.907,
+   "width": 1.514,
+   "height": 1.843
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/angkot_body/angkot_body_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/angkot_body/angkot_body_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/angkot_body_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:angkot_chassis",
+  "id": "angkot_chassis",
+  "name": "Angkot chassis",
+  "category": "komponen/angkot",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 3387436,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/angkot_chassis/angkot_chassis.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/angkot_chassis/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#angkot_chassis",
+  "triangles": 93559,
+  "size_m": {
+   "length": 3.617,
+   "width": 1.352,
+   "height": 0.6
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/angkot_chassis/angkot_chassis_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/angkot_chassis/angkot_chassis_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/angkot_chassis_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:angkot_dashboard",
+  "id": "angkot_dashboard",
+  "name": "Angkot dashboard",
+  "category": "komponen/angkot",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 1580720,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/angkot_dashboard/angkot_dashboard.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/angkot_dashboard/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#angkot_dashboard",
+  "triangles": 49696,
+  "size_m": {
+   "length": 0.521,
+   "width": 1.378,
+   "height": 0.307
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/angkot_dashboard/angkot_dashboard_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/angkot_dashboard/angkot_dashboard_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/angkot_dashboard_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:angkot_door_front",
+  "id": "angkot_door_front",
+  "name": "Angkot front door",
+  "category": "komponen/angkot",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 2172084,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/angkot_door_front/angkot_door_front.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/angkot_door_front/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#angkot_door_front",
+  "triangles": 72892,
+  "size_m": {
+   "length": 0.12,
+   "width": 1.044,
+   "height": 1.356
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/angkot_door_front/angkot_door_front_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/angkot_door_front/angkot_door_front_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/angkot_door_front_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:angkot_seat_front",
+  "id": "angkot_seat_front",
+  "name": "Angkot front seat",
+  "category": "komponen/angkot",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 993888,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/angkot_seat_front/angkot_seat_front.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/angkot_seat_front/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#angkot_seat_front",
+  "triangles": 33499,
+  "size_m": {
+   "length": 0.567,
+   "width": 0.515,
+   "height": 0.909
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/angkot_seat_front/angkot_seat_front_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/angkot_seat_front/angkot_seat_front_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/angkot_seat_front_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:angkot_headlight",
+  "id": "angkot_headlight",
+  "name": "Angkot headlight",
+  "category": "komponen/angkot",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 906036,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/angkot_headlight/angkot_headlight.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/angkot_headlight/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#angkot_headlight",
+  "triangles": 30835,
+  "size_m": {
+   "length": 0.268,
+   "width": 0.314,
+   "height": 0.143
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/angkot_headlight/angkot_headlight_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/angkot_headlight/angkot_headlight_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/angkot_headlight_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:angkot_bench_long",
+  "id": "angkot_bench_long",
+  "name": "Angkot long bench",
+  "category": "komponen/angkot",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 997696,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/angkot_bench_long/angkot_bench_long.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/angkot_bench_long/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#angkot_bench_long",
+  "triangles": 33920,
+  "size_m": {
+   "length": 0.31,
+   "width": 2.108,
+   "height": 0.741
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/angkot_bench_long/angkot_bench_long_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/angkot_bench_long/angkot_bench_long_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/angkot_bench_long_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:angkot_window_long",
+  "id": "angkot_window_long",
+  "name": "Angkot long side window",
+  "category": "komponen/angkot",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 699724,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/angkot_window_long/angkot_window_long.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/angkot_window_long/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#angkot_window_long",
+  "triangles": 23828,
+  "size_m": {
+   "length": 0.049,
+   "width": 0.994,
+   "height": 0.6
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/angkot_window_long/angkot_window_long_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/angkot_window_long/angkot_window_long_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/angkot_window_long_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:angkot_mirror",
+  "id": "angkot_mirror",
+  "name": "Angkot mirror",
+  "category": "komponen/angkot",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 340004,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/angkot_mirror/angkot_mirror.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/angkot_mirror/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#angkot_mirror",
+  "triangles": 11336,
+  "size_m": {
+   "length": 0.173,
+   "width": 0.245,
+   "height": 0.608
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/angkot_mirror/angkot_mirror_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/angkot_mirror/angkot_mirror_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/angkot_mirror_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:angkot_window_rear",
+  "id": "angkot_window_rear",
+  "name": "Angkot rear side window",
+  "category": "komponen/angkot",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 538136,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/angkot_window_rear/angkot_window_rear.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/angkot_window_rear/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#angkot_window_rear",
+  "triangles": 17634,
+  "size_m": {
+   "length": 0.049,
+   "width": 0.557,
+   "height": 0.6
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/angkot_window_rear/angkot_window_rear_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/angkot_window_rear/angkot_window_rear_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/angkot_window_rear_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:angkot_bench_short",
+  "id": "angkot_bench_short",
+  "name": "Angkot short bench",
+  "category": "komponen/angkot",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 740016,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/angkot_bench_short/angkot_bench_short.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/angkot_bench_short/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#angkot_bench_short",
+  "triangles": 25662,
+  "size_m": {
+   "length": 0.31,
+   "width": 1.088,
+   "height": 0.741
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/angkot_bench_short/angkot_bench_short_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/angkot_bench_short/angkot_bench_short_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/angkot_bench_short_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:angkot_window_side",
+  "id": "angkot_window_side",
+  "name": "Angkot side window",
+  "category": "komponen/angkot",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 529360,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/angkot_window_side/angkot_window_side.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/angkot_window_side/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#angkot_window_side",
+  "triangles": 17664,
+  "size_m": {
+   "length": 0.049,
+   "width": 0.558,
+   "height": 0.6
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/angkot_window_side/angkot_window_side_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/angkot_window_side/angkot_window_side_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/angkot_window_side_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:angkot_door_sliding",
+  "id": "angkot_door_sliding",
+  "name": "Angkot sliding door",
+  "category": "komponen/angkot",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 1956952,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/angkot_door_sliding/angkot_door_sliding.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/angkot_door_sliding/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#angkot_door_sliding",
+  "triangles": 66938,
+  "size_m": {
+   "length": 0.112,
+   "width": 0.873,
+   "height": 1.361
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/angkot_door_sliding/angkot_door_sliding_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/angkot_door_sliding/angkot_door_sliding_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/angkot_door_sliding_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:angkot_steering_wheel",
+  "id": "angkot_steering_wheel",
+  "name": "Angkot steering wheel",
+  "category": "komponen/angkot",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 357736,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/angkot_steering_wheel/angkot_steering_wheel.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/angkot_steering_wheel/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#angkot_steering_wheel",
+  "triangles": 12208,
+  "size_m": {
+   "length": 0.533,
+   "width": 0.396,
+   "height": 0.68
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/angkot_steering_wheel/angkot_steering_wheel_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/angkot_steering_wheel/angkot_steering_wheel_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/angkot_steering_wheel_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:angkot_tail_light",
+  "id": "angkot_tail_light",
+  "name": "Angkot tail light",
+  "category": "komponen/angkot",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 1163836,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/angkot_tail_light/angkot_tail_light.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/angkot_tail_light/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#angkot_tail_light",
+  "triangles": 40385,
+  "size_m": {
+   "length": 0.088,
+   "width": 0.187,
+   "height": 0.483
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/angkot_tail_light/angkot_tail_light_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/angkot_tail_light/angkot_tail_light_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/angkot_tail_light_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:angkot_tailgate",
+  "id": "angkot_tailgate",
+  "name": "Angkot tailgate",
+  "category": "komponen/angkot",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 2659700,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/angkot_tailgate/angkot_tailgate.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/angkot_tailgate/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#angkot_tailgate",
+  "triangles": 92487,
+  "size_m": {
+   "length": 0.126,
+   "width": 1.118,
+   "height": 1.225
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/angkot_tailgate/angkot_tailgate_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/angkot_tailgate/angkot_tailgate_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/angkot_tailgate_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:angkot_tyre",
+  "id": "angkot_tyre",
+  "name": "Angkot tyre",
+  "category": "komponen/angkot",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 1556384,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/angkot_tyre/angkot_tyre.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/angkot_tyre/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#angkot_tyre",
+  "triangles": 39504,
+  "size_m": {
+   "length": 0.166,
+   "width": 0.564,
+   "height": 0.564
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/angkot_tyre/angkot_tyre_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/angkot_tyre/angkot_tyre_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/angkot_tyre_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:angkot_wheel",
+  "id": "angkot_wheel",
+  "name": "Angkot wheel",
+  "category": "komponen/angkot",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 2213496,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/angkot_wheel/angkot_wheel.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/angkot_wheel/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#angkot_wheel",
+  "triangles": 62942,
+  "size_m": {
+   "length": 0.166,
+   "width": 0.564,
+   "height": 0.564
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/angkot_wheel/angkot_wheel_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/angkot_wheel/angkot_wheel_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/angkot_wheel_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:angkot_windscreen",
+  "id": "angkot_windscreen",
+  "name": "Angkot windscreen",
+  "category": "komponen/angkot",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 551736,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/angkot_windscreen/angkot_windscreen.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/angkot_windscreen/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#angkot_windscreen",
+  "triangles": 18598,
+  "size_m": {
+   "length": 0.52,
+   "width": 1.483,
+   "height": 0.739
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/angkot_windscreen/angkot_windscreen_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/angkot_windscreen/angkot_windscreen_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/angkot_windscreen_hero_{size}.glb"
+ }
+]

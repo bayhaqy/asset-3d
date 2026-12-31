@@ -1,0 +1,68 @@
+[
+ {
+  "uid": "chalidade:becak",
+  "id": "becak",
+  "name": "Becak",
+  "category": "kendaraan/tradisional",
+  "region": "indonesia",
+  "source": "chalidade",
+  "author": "chalidade",
+  "license": "Lisensi chalidade (kredit wajib, dilarang jual aset)",
+  "size": 2675828,
+  "download_url": "https://raw.githubusercontent.com/chalidade/character-3d/main/assets/becak.glb",
+  "preview": "https://3d.covatom.com/gambar/becak.webp",
+  "page": "https://3d.covatom.com/#becak",
+  "controller_class": "Vehicle",
+  "module": "src/vehicle.js"
+ },
+ {
+  "uid": "pandhu:becak",
+  "id": "becak",
+  "name": "Becak",
+  "category": "kendaraan/tradisional",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 431924,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/vehicles/becak/becak.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/vehicles/becak/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#becak",
+  "triangles": 14244,
+  "size_m": {
+   "length": 2.526,
+   "width": 1.31,
+   "height": 1.637
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/vehicles/becak/becak_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/vehicles/becak/becak_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/becak_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:delman",
+  "id": "delman",
+  "name": "Delman with a pony",
+  "category": "kendaraan/tradisional",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 4481728,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/vehicles/delman/delman.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/vehicles/delman/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#delman",
+  "triangles": 77790,
+  "size_m": {
+   "length": 3.959,
+   "width": 1.668,
+   "height": 2.23
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/vehicles/delman/delman_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/vehicles/delman/delman_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/delman_hero_{size}.glb"
+ }
+]

@@ -1,0 +1,21 @@
+# interior/elektronik
+
+15 aset.
+
+| id | Nama | Sumber | Lisensi | Ukuran | Gambar | File |
+|---|---|---|---|---|---|---|
+| `chalidade:ac-dinding` | AC dinding | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 0.1 MB | [lihat](https://3d.covatom.com/gambar/ac-dinding.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/ac-dinding.glb) |
+| `chalidade:ac-plafon` | AC plafon | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 0.1 MB | [lihat](https://3d.covatom.com/gambar/ac-plafon.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/ac-plafon.glb) |
+| `chalidade:ac-portable` | AC portable | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 0.8 MB | [lihat](https://3d.covatom.com/gambar/ac-portable.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/ac-portable.glb) |
+| `chalidade:blower-ac` | Blower AC | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 0.7 MB | [lihat](https://3d.covatom.com/gambar/blower-ac.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/blower-ac.glb) |
+| `chalidade:elektronik-dapur` | Elektronik dapur | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 0.6 MB | [lihat](https://3d.covatom.com/gambar/elektronik-dapur.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/elektronik-dapur.glb) |
+| `chalidade:elektronik-ruang-tamu` | Elektronik ruang tamu | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 0.6 MB | [lihat](https://3d.covatom.com/gambar/elektronik-ruang-tamu.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/elektronik-ruang-tamu.glb) |
+| `chalidade:kipas-angin` | Kipas angin | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 0.4 MB | [lihat](https://3d.covatom.com/gambar/kipas-angin.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/kipas-angin.glb) |
+| `chalidade:kipas-berdiri` | Kipas berdiri biru | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 0.8 MB | [lihat](https://3d.covatom.com/gambar/kipas-berdiri.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/kipas-berdiri.glb) |
+| `chalidade:kipas-dinding` | Kipas dinding | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 0.7 MB | [lihat](https://3d.covatom.com/gambar/kipas-dinding.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/kipas-dinding.glb) |
+| `chalidade:kipas-meja` | Kipas meja | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 0.7 MB | [lihat](https://3d.covatom.com/gambar/kipas-meja.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/kipas-meja.glb) |
+| `chalidade:meja-televisi` | Meja dan bufet televisi | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 0.6 MB | [lihat](https://3d.covatom.com/gambar/meja-televisi.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/meja-televisi.glb) |
+| `chalidade:elektronik-cuci` | Mesin cuci dan setrika | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 0.4 MB | [lihat](https://3d.covatom.com/gambar/elektronik-cuci.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/elektronik-cuci.glb) |
+| `chalidade:remote-ac` | Remote AC | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 0.1 MB | [lihat](https://3d.covatom.com/gambar/remote-ac.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/remote-ac.glb) |
+| `chalidade:rice-cooker` | Rice cooker | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 0.5 MB | [lihat](https://3d.covatom.com/gambar/rice-cooker.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/rice-cooker.glb) |
+| `chalidade:televisi` | Televisi lama dan baru | chalidade | Lisensi chalidade (kredit wajib, dilarang jual aset) | 0.3 MB | [lihat](https://3d.covatom.com/gambar/televisi.webp) | [unduh](https://raw.githubusercontent.com/chalidade/character-3d/main/assets/televisi.glb) |

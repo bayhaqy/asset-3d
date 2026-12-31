@@ -1,0 +1,377 @@
+[
+ {
+  "uid": "pandhu:suitcase_horizon",
+  "id": "suitcase_horizon",
+  "name": "Cabin suitcase",
+  "category": "barang/tas-perlengkapan",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 3040884,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/gear/suitcase_horizon/suitcase_horizon.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/gear/suitcase_horizon/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#suitcase_horizon",
+  "triangles": 91444,
+  "size_m": {
+   "length": 0.2294,
+   "width": 0.3839,
+   "height": 0.5715
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/gear/suitcase_horizon/suitcase_horizon_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/gear/suitcase_horizon/suitcase_horizon_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/suitcase_horizon_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:delivery_bag",
+  "id": "delivery_bag",
+  "name": "Food delivery bag",
+  "category": "barang/tas-perlengkapan",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 272480,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/gear/delivery_bag/delivery_bag.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/gear/delivery_bag/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#delivery_bag",
+  "triangles": 9500,
+  "size_m": {
+   "length": 0.495,
+   "width": 0.452,
+   "height": 0.478
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/gear/delivery_bag/delivery_bag_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/gear/delivery_bag/delivery_bag_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/delivery_bag_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:golf_bag",
+  "id": "golf_bag",
+  "name": "Golf bag",
+  "category": "barang/tas-perlengkapan",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 2878976,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/gear/golf_bag/golf_bag.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/gear/golf_bag/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#golf_bag",
+  "triangles": 62585,
+  "size_m": {
+   "length": 0.4086,
+   "width": 0.3511,
+   "height": 0.8847
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/gear/golf_bag/golf_bag_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/gear/golf_bag/golf_bag_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/golf_bag_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:suitcase_river",
+  "id": "suitcase_river",
+  "name": "Large suitcase",
+  "category": "barang/tas-perlengkapan",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 4580900,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/gear/suitcase_river/suitcase_river.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/gear/suitcase_river/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#suitcase_river",
+  "triangles": 146030,
+  "size_m": {
+   "length": 0.2976,
+   "width": 0.5039,
+   "height": 0.7635
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/gear/suitcase_river/suitcase_river_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/gear/suitcase_river/suitcase_river_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/suitcase_river_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:suitcase_doors",
+  "id": "suitcase_doors",
+  "name": "Large suitcase with a frame",
+  "category": "barang/tas-perlengkapan",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 3475336,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/gear/suitcase_doors/suitcase_doors.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/gear/suitcase_doors/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#suitcase_doors",
+  "triangles": 120183,
+  "size_m": {
+   "length": 0.2904,
+   "width": 0.4885,
+   "height": 0.7671
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/gear/suitcase_doors/suitcase_doors_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/gear/suitcase_doors/suitcase_doors_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/suitcase_doors_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:suitcase_anyaman",
+  "id": "suitcase_anyaman",
+  "name": "Large suitcase, woven relief",
+  "category": "barang/tas-perlengkapan",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 4697816,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/gear/suitcase_anyaman/suitcase_anyaman.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/gear/suitcase_anyaman/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#suitcase_anyaman",
+  "triangles": 150379,
+  "size_m": {
+   "length": 0.276,
+   "width": 0.4639,
+   "height": 0.6895
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/gear/suitcase_anyaman/suitcase_anyaman_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/gear/suitcase_anyaman/suitcase_anyaman_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/suitcase_anyaman_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:leather_weekender",
+  "id": "leather_weekender",
+  "name": "Leather travel bag",
+  "category": "barang/tas-perlengkapan",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 1616636,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/gear/leather_weekender/leather_weekender.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/gear/leather_weekender/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#leather_weekender",
+  "triangles": 36758,
+  "size_m": {
+   "length": 0.3948,
+   "width": 0.6055,
+   "height": 0.4093
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/gear/leather_weekender/leather_weekender_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/gear/leather_weekender/leather_weekender_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/leather_weekender_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:suitcase_terrace",
+  "id": "suitcase_terrace",
+  "name": "Medium suitcase",
+  "category": "barang/tas-perlengkapan",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 3548008,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/gear/suitcase_terrace/suitcase_terrace.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/gear/suitcase_terrace/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#suitcase_terrace",
+  "triangles": 103972,
+  "size_m": {
+   "length": 0.2586,
+   "width": 0.4479,
+   "height": 0.6635
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/gear/suitcase_terrace/suitcase_terrace_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/gear/suitcase_terrace/suitcase_terrace_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/suitcase_terrace_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:ojol_helmet",
+  "id": "ojol_helmet",
+  "name": "Ojol helmet",
+  "category": "barang/tas-perlengkapan",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 1034548,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/gear/ojol_helmet/ojol_helmet.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/gear/ojol_helmet/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#ojol_helmet",
+  "triangles": 23300,
+  "size_m": {
+   "length": 0.299,
+   "width": 0.29,
+   "height": 0.355
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/gear/ojol_helmet/ojol_helmet_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/gear/ojol_helmet/ojol_helmet_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/ojol_helmet_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:paper_sheet",
+  "id": "paper_sheet",
+  "name": "Old sheet of paper",
+  "category": "barang/tas-perlengkapan",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 2076532,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/gear/paper_sheet/paper_sheet.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/gear/paper_sheet/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#paper_sheet",
+  "triangles": 9112,
+  "size_m": {
+   "length": 0.419,
+   "width": 0.299,
+   "height": 0.044
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/gear/paper_sheet/paper_sheet_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/gear/paper_sheet/paper_sheet_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/paper_sheet_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:paper_scroll_open",
+  "id": "paper_scroll_open",
+  "name": "Open scroll between two rods",
+  "category": "barang/tas-perlengkapan",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 3309948,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/gear/paper_scroll_open/paper_scroll_open.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/gear/paper_scroll_open/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#paper_scroll_open",
+  "triangles": 17712,
+  "size_m": {
+   "length": 0.319,
+   "width": 0.299,
+   "height": 0.029
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/gear/paper_scroll_open/paper_scroll_open_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/gear/paper_scroll_open/paper_scroll_open_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/paper_scroll_open_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:paper_scroll_tied",
+  "id": "paper_scroll_tied",
+  "name": "Paper scroll tied with a cord",
+  "category": "barang/tas-perlengkapan",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 2405668,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/gear/paper_scroll_tied/paper_scroll_tied.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/gear/paper_scroll_tied/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#paper_scroll_tied",
+  "triangles": 19204,
+  "size_m": {
+   "length": 0.14,
+   "width": 0.291,
+   "height": 0.056
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/gear/paper_scroll_tied/paper_scroll_tied_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/gear/paper_scroll_tied/paper_scroll_tied_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/paper_scroll_tied_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:paper_scroll_pile",
+  "id": "paper_scroll_pile",
+  "name": "Pile of old scrolls",
+  "category": "barang/tas-perlengkapan",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 5789344,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/gear/paper_scroll_pile/paper_scroll_pile.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/gear/paper_scroll_pile/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#paper_scroll_pile",
+  "triangles": 115752,
+  "size_m": {
+   "length": 0.311,
+   "width": 0.204,
+   "height": 0.109
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/gear/paper_scroll_pile/paper_scroll_pile_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/gear/paper_scroll_pile/paper_scroll_pile_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/paper_scroll_pile_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:paper_scroll_rod",
+  "id": "paper_scroll_rod",
+  "name": "Scroll on a wooden rod",
+  "category": "barang/tas-perlengkapan",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 2198664,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/gear/paper_scroll_rod/paper_scroll_rod.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/gear/paper_scroll_rod/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#paper_scroll_rod",
+  "triangles": 15170,
+  "size_m": {
+   "length": 0.27,
+   "width": 0.443,
+   "height": 0.032
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/gear/paper_scroll_rod/paper_scroll_rod_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/gear/paper_scroll_rod/paper_scroll_rod_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/paper_scroll_rod_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:suitcase_lurik",
+  "id": "suitcase_lurik",
+  "name": "Soft suitcase, striped cloth",
+  "category": "barang/tas-perlengkapan",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 4330260,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/gear/suitcase_lurik/suitcase_lurik.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/gear/suitcase_lurik/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#suitcase_lurik",
+  "triangles": 112675,
+  "size_m": {
+   "length": 0.2912,
+   "width": 0.4339,
+   "height": 0.6414
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/gear/suitcase_lurik/suitcase_lurik_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/gear/suitcase_lurik/suitcase_lurik_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/suitcase_lurik_hero_{size}.glb"
+ }
+]

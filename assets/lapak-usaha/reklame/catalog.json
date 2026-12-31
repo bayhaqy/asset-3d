@@ -1,0 +1,18 @@
+[
+ {
+  "uid": "chalidade:reklame-jam",
+  "id": "reklame-jam",
+  "name": "Papan reklame dan jam",
+  "category": "lapak-usaha/reklame",
+  "region": "indonesia",
+  "source": "chalidade",
+  "author": "chalidade",
+  "license": "Lisensi chalidade (kredit wajib, dilarang jual aset)",
+  "size": 365012,
+  "download_url": "https://raw.githubusercontent.com/chalidade/character-3d/main/assets/reklame-jam.glb",
+  "preview": "https://3d.covatom.com/gambar/reklame-jam.webp",
+  "page": "https://3d.covatom.com/#reklame-jam",
+  "controller_class": "Furniture",
+  "module": "src/furniture.js"
+ }
+]

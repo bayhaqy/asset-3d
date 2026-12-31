@@ -1,0 +1,50 @@
+[
+ {
+  "uid": "chalidade:mobil-ambulans",
+  "id": "mobil-ambulans",
+  "name": "Mobil ambulans",
+  "category": "kendaraan/layanan-darurat",
+  "region": "indonesia",
+  "source": "chalidade",
+  "author": "chalidade",
+  "license": "Lisensi chalidade (kredit wajib, dilarang jual aset)",
+  "size": 6538780,
+  "download_url": "https://raw.githubusercontent.com/chalidade/character-3d/main/assets/mobil-ambulans.glb",
+  "preview": "https://3d.covatom.com/gambar/mobil-ambulans.webp",
+  "page": "https://3d.covatom.com/#mobil-ambulans",
+  "controller_class": "Vehicle",
+  "module": "src/vehicle.js"
+ },
+ {
+  "uid": "chalidade:mobil-damkar",
+  "id": "mobil-damkar",
+  "name": "Mobil pemadam kebakaran",
+  "category": "kendaraan/layanan-darurat",
+  "region": "indonesia",
+  "source": "chalidade",
+  "author": "chalidade",
+  "license": "Lisensi chalidade (kredit wajib, dilarang jual aset)",
+  "size": 7037868,
+  "download_url": "https://raw.githubusercontent.com/chalidade/character-3d/main/assets/mobil-damkar.glb",
+  "preview": "https://3d.covatom.com/gambar/mobil-damkar.webp",
+  "page": "https://3d.covatom.com/#mobil-damkar",
+  "controller_class": "Vehicle",
+  "module": "src/vehicle.js"
+ },
+ {
+  "uid": "chalidade:mobil-polisi",
+  "id": "mobil-polisi",
+  "name": "Mobil polisi",
+  "category": "kendaraan/layanan-darurat",
+  "region": "indonesia",
+  "source": "chalidade",
+  "author": "chalidade",
+  "license": "Lisensi chalidade (kredit wajib, dilarang jual aset)",
+  "size": 5562808,
+  "download_url": "https://raw.githubusercontent.com/chalidade/character-3d/main/assets/mobil-polisi.glb",
+  "preview": "https://3d.covatom.com/gambar/mobil-polisi.webp",
+  "page": "https://3d.covatom.com/#mobil-polisi",
+  "controller_class": "Vehicle",
+  "module": "src/vehicle.js"
+ }
+]

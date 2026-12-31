@@ -1,0 +1,552 @@
+[
+ {
+  "uid": "pandhu:motorcycle_carburettor",
+  "id": "motorcycle_carburettor",
+  "name": "Carburettor",
+  "category": "komponen/motor",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 186228,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_carburettor/motorcycle_carburettor.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_carburettor/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#motorcycle_carburettor",
+  "triangles": 5112,
+  "size_m": {
+   "length": 0.06,
+   "width": 0.185,
+   "height": 0.186
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_carburettor/motorcycle_carburettor_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_carburettor/motorcycle_carburettor_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/motorcycle_carburettor_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:motorcycle_brake_caliper",
+  "id": "motorcycle_brake_caliper",
+  "name": "Motorcycle brake caliper",
+  "category": "komponen/motor",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 180456,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_brake_caliper/motorcycle_brake_caliper.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_brake_caliper/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#motorcycle_brake_caliper",
+  "triangles": 4948,
+  "size_m": {
+   "length": 0.082,
+   "width": 0.102,
+   "height": 0.08
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_brake_caliper/motorcycle_brake_caliper_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_brake_caliper/motorcycle_brake_caliper_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/motorcycle_brake_caliper_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:motorcycle_brake_disc",
+  "id": "motorcycle_brake_disc",
+  "name": "Motorcycle brake disc",
+  "category": "komponen/motor",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 238012,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_brake_disc/motorcycle_brake_disc.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_brake_disc/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#motorcycle_brake_disc",
+  "triangles": 5720,
+  "size_m": {
+   "length": 0.22,
+   "width": 0.22,
+   "height": 0.004
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_brake_disc/motorcycle_brake_disc_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_brake_disc/motorcycle_brake_disc_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/motorcycle_brake_disc_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:motorcycle_engine",
+  "id": "motorcycle_engine",
+  "name": "Motorcycle engine",
+  "category": "komponen/motor",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 1504068,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_engine/motorcycle_engine.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_engine/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#motorcycle_engine",
+  "triangles": 37610,
+  "size_m": {
+   "length": 0.459,
+   "width": 0.346,
+   "height": 0.403
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_engine/motorcycle_engine_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_engine/motorcycle_engine_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/motorcycle_engine_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:motorcycle_exhaust",
+  "id": "motorcycle_exhaust",
+  "name": "Motorcycle exhaust",
+  "category": "komponen/motor",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 581984,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_exhaust/motorcycle_exhaust.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_exhaust/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#motorcycle_exhaust",
+  "triangles": 19361,
+  "size_m": {
+   "length": 1.172,
+   "width": 0.274,
+   "height": 0.165
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_exhaust/motorcycle_exhaust_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_exhaust/motorcycle_exhaust_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/motorcycle_exhaust_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:motorcycle_fairing",
+  "id": "motorcycle_fairing",
+  "name": "Motorcycle fairing",
+  "category": "komponen/motor",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 1557568,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_fairing/motorcycle_fairing.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_fairing/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#motorcycle_fairing",
+  "triangles": 47178,
+  "size_m": {
+   "length": 0.618,
+   "width": 0.401,
+   "height": 0.676
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_fairing/motorcycle_fairing_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_fairing/motorcycle_fairing_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/motorcycle_fairing_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:motorcycle_footrests",
+  "id": "motorcycle_footrests",
+  "name": "Motorcycle footrests",
+  "category": "komponen/motor",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 646364,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_footrests/motorcycle_footrests.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_footrests/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#motorcycle_footrests",
+  "triangles": 15568,
+  "size_m": {
+   "length": 0.743,
+   "width": 0.493,
+   "height": 0.103
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_footrests/motorcycle_footrests_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_footrests/motorcycle_footrests_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/motorcycle_footrests_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:motorcycle_fork",
+  "id": "motorcycle_fork",
+  "name": "Motorcycle fork",
+  "category": "komponen/motor",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 681064,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_fork/motorcycle_fork.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_fork/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#motorcycle_fork",
+  "triangles": 17240,
+  "size_m": {
+   "length": 0.672,
+   "width": 0.583,
+   "height": 0.141
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_fork/motorcycle_fork_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_fork/motorcycle_fork_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/motorcycle_fork_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:motorcycle_frame",
+  "id": "motorcycle_frame",
+  "name": "Motorcycle frame",
+  "category": "komponen/motor",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 773308,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_frame/motorcycle_frame.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_frame/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#motorcycle_frame",
+  "triangles": 20094,
+  "size_m": {
+   "length": 1.31,
+   "width": 0.428,
+   "height": 0.7
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_frame/motorcycle_frame_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_frame/motorcycle_frame_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/motorcycle_frame_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:motorcycle_mudguard_front",
+  "id": "motorcycle_mudguard_front",
+  "name": "Motorcycle front mudguard",
+  "category": "komponen/motor",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 282340,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_mudguard_front/motorcycle_mudguard_front.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_mudguard_front/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#motorcycle_mudguard_front",
+  "triangles": 9430,
+  "size_m": {
+   "length": 0.589,
+   "width": 0.121,
+   "height": 0.204
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_mudguard_front/motorcycle_mudguard_front_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_mudguard_front/motorcycle_mudguard_front_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/motorcycle_mudguard_front_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:motorcycle_wheel_front",
+  "id": "motorcycle_wheel_front",
+  "name": "Motorcycle front wheel",
+  "category": "komponen/motor",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 1875112,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_wheel_front/motorcycle_wheel_front.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_wheel_front/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#motorcycle_wheel_front",
+  "triangles": 47770,
+  "size_m": {
+   "length": 0.119,
+   "width": 0.566,
+   "height": 0.566
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_wheel_front/motorcycle_wheel_front_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_wheel_front/motorcycle_wheel_front_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/motorcycle_wheel_front_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:motorcycle_handlebar",
+  "id": "motorcycle_handlebar",
+  "name": "Motorcycle handlebar",
+  "category": "komponen/motor",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 639840,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_handlebar/motorcycle_handlebar.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_handlebar/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#motorcycle_handlebar",
+  "triangles": 16590,
+  "size_m": {
+   "length": 0.138,
+   "width": 0.771,
+   "height": 0.065
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_handlebar/motorcycle_handlebar_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_handlebar/motorcycle_handlebar_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/motorcycle_handlebar_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:motorcycle_headlight",
+  "id": "motorcycle_headlight",
+  "name": "Motorcycle headlight and dial",
+  "category": "komponen/motor",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 1644856,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_headlight/motorcycle_headlight.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_headlight/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#motorcycle_headlight",
+  "triangles": 52943,
+  "size_m": {
+   "length": 0.243,
+   "width": 0.331,
+   "height": 0.171
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_headlight/motorcycle_headlight_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_headlight/motorcycle_headlight_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/motorcycle_headlight_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:motorcycle_mirrors",
+  "id": "motorcycle_mirrors",
+  "name": "Motorcycle mirrors",
+  "category": "komponen/motor",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 193428,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_mirrors/motorcycle_mirrors.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_mirrors/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#motorcycle_mirrors",
+  "triangles": 6320,
+  "size_m": {
+   "length": 0.084,
+   "width": 0.661,
+   "height": 0.226
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_mirrors/motorcycle_mirrors_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_mirrors/motorcycle_mirrors_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/motorcycle_mirrors_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:motorcycle_mudguard_rear",
+  "id": "motorcycle_mudguard_rear",
+  "name": "Motorcycle rear mudguard",
+  "category": "komponen/motor",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 313324,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_mudguard_rear/motorcycle_mudguard_rear.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_mudguard_rear/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#motorcycle_mudguard_rear",
+  "triangles": 7576,
+  "size_m": {
+   "length": 0.653,
+   "width": 0.275,
+   "height": 0.311
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_mudguard_rear/motorcycle_mudguard_rear_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_mudguard_rear/motorcycle_mudguard_rear_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/motorcycle_mudguard_rear_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:motorcycle_wheel_rear",
+  "id": "motorcycle_wheel_rear",
+  "name": "Motorcycle rear wheel",
+  "category": "komponen/motor",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 1788384,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_wheel_rear/motorcycle_wheel_rear.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_wheel_rear/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#motorcycle_wheel_rear",
+  "triangles": 46642,
+  "size_m": {
+   "length": 0.123,
+   "width": 0.576,
+   "height": 0.576
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_wheel_rear/motorcycle_wheel_rear_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_wheel_rear/motorcycle_wheel_rear_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/motorcycle_wheel_rear_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:motorcycle_seat",
+  "id": "motorcycle_seat",
+  "name": "Motorcycle seat",
+  "category": "komponen/motor",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 396252,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_seat/motorcycle_seat.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_seat/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#motorcycle_seat",
+  "triangles": 12422,
+  "size_m": {
+   "length": 0.813,
+   "width": 0.27,
+   "height": 0.062
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_seat/motorcycle_seat_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_seat/motorcycle_seat_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/motorcycle_seat_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:motorcycle_shock",
+  "id": "motorcycle_shock",
+  "name": "Motorcycle shock absorber",
+  "category": "komponen/motor",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 340672,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_shock/motorcycle_shock.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_shock/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#motorcycle_shock",
+  "triangles": 10640,
+  "size_m": {
+   "length": 0.178,
+   "width": 0.325,
+   "height": 0.051
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_shock/motorcycle_shock_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_shock/motorcycle_shock_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/motorcycle_shock_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:motorcycle_side_covers",
+  "id": "motorcycle_side_covers",
+  "name": "Motorcycle side covers",
+  "category": "komponen/motor",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 1221872,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_side_covers/motorcycle_side_covers.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_side_covers/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#motorcycle_side_covers",
+  "triangles": 45519,
+  "size_m": {
+   "length": 0.277,
+   "width": 0.827,
+   "height": 0.381
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_side_covers/motorcycle_side_covers_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_side_covers/motorcycle_side_covers_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/motorcycle_side_covers_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:motorcycle_swingarm",
+  "id": "motorcycle_swingarm",
+  "name": "Motorcycle swingarm",
+  "category": "komponen/motor",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 466180,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_swingarm/motorcycle_swingarm.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_swingarm/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#motorcycle_swingarm",
+  "triangles": 12786,
+  "size_m": {
+   "length": 0.214,
+   "width": 0.557,
+   "height": 0.165
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_swingarm/motorcycle_swingarm_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_swingarm/motorcycle_swingarm_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/motorcycle_swingarm_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:motorcycle_tail_light",
+  "id": "motorcycle_tail_light",
+  "name": "Motorcycle tail light",
+  "category": "komponen/motor",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 117136,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_tail_light/motorcycle_tail_light.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_tail_light/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#motorcycle_tail_light",
+  "triangles": 3344,
+  "size_m": {
+   "length": 0.154,
+   "width": 0.146,
+   "height": 0.096
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_tail_light/motorcycle_tail_light_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_tail_light/motorcycle_tail_light_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/motorcycle_tail_light_hero_{size}.glb"
+ },
+ {
+  "uid": "pandhu:motorcycle_tyre",
+  "id": "motorcycle_tyre",
+  "name": "Motorcycle tyre",
+  "category": "komponen/motor",
+  "region": "indonesia",
+  "source": "pandhu",
+  "author": "PandhuWibowo / asia-3d-assets",
+  "license": "CC BY 4.0",
+  "size": 677680,
+  "download_url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_tyre/motorcycle_tyre.glb",
+  "preview": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_tyre/preview.png",
+  "page": "https://pandhuwibowo.github.io/asia-3d-assets/#motorcycle_tyre",
+  "triangles": 17550,
+  "size_m": {
+   "length": 0.082,
+   "width": 0.576,
+   "height": 0.576
+  },
+  "lod_files": [
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_tyre/motorcycle_tyre_lod1.glb",
+   "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/parts/motorcycle_tyre/motorcycle_tyre_lod2.glb"
+  ],
+  "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/motorcycle_tyre_hero_{size}.glb"
+ }
+]
