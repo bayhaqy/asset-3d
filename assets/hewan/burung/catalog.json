@@ -1,5 +1,24 @@
 [
  {
+  "uid": "simready:allsides-bird-feeder-hz4q5jbmtv",
+  "id": "allsides-bird-feeder-hz4q5jbmtv",
+  "name": "Bird feeder HZ4 Q5 JBMTV",
+  "category": "hewan/burung",
+  "region": "umum",
+  "source": "simready",
+  "author": "ALLSIDES/simready-scanned-objects (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/ALLSIDES/simready-scanned-objects/resolve/791a71212d095a7f412a3cf9bfeeaacdc9938cc2/bird_feeder_HZ4Q5JBMTV/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/ALLSIDES/simready-scanned-objects/tree/791a71212d095a7f412a3cf9bfeeaacdc9938cc2/bird_feeder_HZ4Q5JBMTV",
+  "tags": [
+   "openusd",
+   "simready",
+   "ALLSIDES/simready-scanned-objects"
+  ]
+ },
+ {
   "uid": "chalidade:burung-gereja",
   "id": "burung-gereja",
   "name": "Burung gereja",

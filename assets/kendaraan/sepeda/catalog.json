@@ -1,5 +1,24 @@
 [
  {
+  "uid": "simready:allsides-bicycle-basket-ze0vufecf3",
+  "id": "allsides-bicycle-basket-ze0vufecf3",
+  "name": "Bicycle basket ZE0 VUFECF3",
+  "category": "kendaraan/sepeda",
+  "region": "umum",
+  "source": "simready",
+  "author": "ALLSIDES/simready-scanned-objects (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/ALLSIDES/simready-scanned-objects/resolve/e058b6f61779f76dba062a5f57c7a7745876d573/bicycle_basket_ZE0VUFECF3/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/ALLSIDES/simready-scanned-objects/tree/e058b6f61779f76dba062a5f57c7a7745876d573/bicycle_basket_ZE0VUFECF3",
+  "tags": [
+   "openusd",
+   "simready",
+   "ALLSIDES/simready-scanned-objects"
+  ]
+ },
+ {
   "uid": "pandhu:downhill_bike",
   "id": "downhill_bike",
   "name": "Downhill bike",
@@ -23,6 +42,25 @@
    "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/vehicles/downhill_bike/downhill_bike_lod2.glb"
   ],
   "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/downhill_bike_hero_{size}.glb"
+ },
+ {
+  "uid": "simready:sepeda-1",
+  "id": "sepeda-1",
+  "name": "Sepeda 1",
+  "category": "kendaraan/sepeda",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": 3181445,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/1e8e2642d339ee7f15c7f1f2c292051bebab9b72/urbanverse_bicycle_3bde1ab6/usd/urbanverse_bicycle_3bde1ab6.usd",
+  "preview": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/1e8e2642d339ee7f15c7f1f2c292051bebab9b72/urbanverse_bicycle_3bde1ab6/usd/.thumbs/256x256/urbanverse_bicycle_3bde1ab6.usd.png",
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/blob/1e8e2642d339ee7f15c7f1f2c292051bebab9b72/urbanverse_bicycle_3bde1ab6/usd/urbanverse_bicycle_3bde1ab6.usd",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
  },
  {
   "uid": "chalidade:sepeda-angkut",
@@ -151,5 +189,81 @@
   "page": "https://3d.covatom.com/#sepeda-onthel",
   "controller_class": "Vehicle",
   "module": "src/vehicle.js"
+ },
+ {
+  "uid": "simready:skuter-lipat",
+  "id": "skuter-lipat",
+  "name": "Skuter lipat",
+  "category": "kendaraan/sepeda",
+  "region": "umum",
+  "source": "simready",
+  "author": "projectsim/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": 10146271,
+  "download_url": "https://huggingface.co/datasets/projectsim/simready-assets/resolve/00df61f5cd6c5b7430307506983c694006dd3400/folding_scooter/simready_usd/folding_scooter.usd",
+  "preview": "https://huggingface.co/datasets/projectsim/simready-assets/resolve/00df61f5cd6c5b7430307506983c694006dd3400/folding_scooter/simready_usd/.thumbs/256x256/folding_scooter.usd.png",
+  "page": "https://huggingface.co/datasets/projectsim/simready-assets/blob/00df61f5cd6c5b7430307506983c694006dd3400/folding_scooter/simready_usd/folding_scooter.usd",
+  "tags": [
+   "openusd",
+   "simready",
+   "projectsim/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-bicycle-06edc4c8",
+  "id": "ucla-vail-urbanverse-bicycle-06edc4c8",
+  "name": "Urbanverse bicycle 06edc4c8",
+  "category": "kendaraan/sepeda",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/12a95b22f3348a33bf63e6bc8a5bee79c153ebee/urbanverse_bicycle_06edc4c8/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/12a95b22f3348a33bf63e6bc8a5bee79c153ebee/urbanverse_bicycle_06edc4c8",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-bicycle-89fe9b1c",
+  "id": "ucla-vail-urbanverse-bicycle-89fe9b1c",
+  "name": "Urbanverse bicycle 89fe9b1c",
+  "category": "kendaraan/sepeda",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/1e8e2642d339ee7f15c7f1f2c292051bebab9b72/urbanverse_bicycle_89fe9b1c/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/1e8e2642d339ee7f15c7f1f2c292051bebab9b72/urbanverse_bicycle_89fe9b1c",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-bicycle-c10d7de6",
+  "id": "ucla-vail-urbanverse-bicycle-c10d7de6",
+  "name": "Urbanverse bicycle c10d7de6",
+  "category": "kendaraan/sepeda",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/d36338e9a0d3f07d217fefcfaaa9f462c306d8b2/urbanverse_bicycle_c10d7de6/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/d36338e9a0d3f07d217fefcfaaa9f462c306d8b2/urbanverse_bicycle_c10d7de6",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
  }
 ]

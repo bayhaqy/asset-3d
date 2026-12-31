@@ -73,6 +73,25 @@
   "module": "src/vehicle.js"
  },
  {
+  "uid": "simready:bus-kota",
+  "id": "bus-kota",
+  "name": "Bus kota",
+  "category": "kendaraan/angkutan-umum",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": 670091,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/26a8a585e3b2a48e690d736a7ae3b11eafdab695/urbanverse_bus_1533810c/usd/urbanverse_bus_1533810c.usd",
+  "preview": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/26a8a585e3b2a48e690d736a7ae3b11eafdab695/urbanverse_bus_1533810c/usd/.thumbs/256x256/urbanverse_bus_1533810c.usd.png",
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/blob/26a8a585e3b2a48e690d736a7ae3b11eafdab695/urbanverse_bus_1533810c/usd/urbanverse_bus_1533810c.usd",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
   "uid": "chalidade:bus-kuning",
   "id": "bus-kuning",
   "name": "Bus pariwisata",
@@ -153,5 +172,24 @@
    "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/vehicles/intercity_bus/intercity_bus_lod2.glb"
   ],
   "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/intercity_bus_hero_{size}.glb"
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-bus-shelter-8461cbe5",
+  "id": "ucla-vail-urbanverse-bus-shelter-8461cbe5",
+  "name": "Urbanverse bus shelter 8461cbe5",
+  "category": "kendaraan/angkutan-umum",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/fbd51b1bedd54c30b6b1a2a25ba17075227279c9/urbanverse_bus_shelter_8461cbe5/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/fbd51b1bedd54c30b6b1a2a25ba17075227279c9/urbanverse_bus_shelter_8461cbe5",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
  }
 ]

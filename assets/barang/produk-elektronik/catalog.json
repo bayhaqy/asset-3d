@@ -200,6 +200,63 @@
   "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/camera_cover_hero_{size}.glb"
  },
  {
+  "uid": "simready:econsystems-depthvista-helix-1d853df4",
+  "id": "econsystems-depthvista-helix-1d853df4",
+  "name": "Depth Vista Helix",
+  "category": "barang/produk-elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "econsystems/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/econsystems/simready-assets/resolve/1d853df4f9343e5798a0a9f849d34fe9b2cd2c3d/DepthVista_Helix/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/econsystems/simready-assets/tree/1d853df4f9343e5798a0a9f849d34fe9b2cd2c3d/DepthVista_Helix",
+  "tags": [
+   "openusd",
+   "simready",
+   "econsystems/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:econsystems-depthvista-helix-da4bb19a",
+  "id": "econsystems-depthvista-helix-da4bb19a",
+  "name": "Depth Vista Helix",
+  "category": "barang/produk-elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "econsystems/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/econsystems/simready-assets/resolve/da4bb19aeb8523d0f40f4209b2d92ce1683201b5/DepthVista_Helix/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/econsystems/simready-assets/tree/da4bb19aeb8523d0f40f4209b2d92ce1683201b5/DepthVista_Helix",
+  "tags": [
+   "openusd",
+   "simready",
+   "econsystems/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:econsystems-depthvista-helix-8353aa05",
+  "id": "econsystems-depthvista-helix-8353aa05",
+  "name": "Depth Vista Helix",
+  "category": "barang/produk-elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "econsystems/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/econsystems/simready-assets/resolve/8353aa05b47f4605acb9184e12e11f4af89c5257/DepthVista_Helix/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/econsystems/simready-assets/tree/8353aa05b47f4605acb9184e12e11f4af89c5257/DepthVista_Helix",
+  "tags": [
+   "openusd",
+   "simready",
+   "econsystems/simready-assets"
+  ]
+ },
+ {
   "uid": "pandhu:energy_drink",
   "id": "energy_drink",
   "name": "Energy drink bottle",
@@ -398,6 +455,63 @@
    "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/products/camera_mini_tripod/camera_mini_tripod_lod2.glb"
   ],
   "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/camera_mini_tripod_hero_{size}.glb"
+ },
+ {
+  "uid": "simready:econsystems-netravis-1d853df4",
+  "id": "econsystems-netravis-1d853df4",
+  "name": "Netra Vis",
+  "category": "barang/produk-elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "econsystems/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/econsystems/simready-assets/resolve/1d853df4f9343e5798a0a9f849d34fe9b2cd2c3d/NetraVis/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/econsystems/simready-assets/tree/1d853df4f9343e5798a0a9f849d34fe9b2cd2c3d/NetraVis",
+  "tags": [
+   "openusd",
+   "simready",
+   "econsystems/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:econsystems-netravis-4ac7721a",
+  "id": "econsystems-netravis-4ac7721a",
+  "name": "Netra Vis",
+  "category": "barang/produk-elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "econsystems/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/econsystems/simready-assets/resolve/4ac7721a2c1ecfbb61e33036b9c392f2d0ed035e/NetraVis/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/econsystems/simready-assets/tree/4ac7721a2c1ecfbb61e33036b9c392f2d0ed035e/NetraVis",
+  "tags": [
+   "openusd",
+   "simready",
+   "econsystems/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:econsystems-netravis-8353aa05",
+  "id": "econsystems-netravis-8353aa05",
+  "name": "Netra Vis",
+  "category": "barang/produk-elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "econsystems/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/econsystems/simready-assets/resolve/8353aa05b47f4605acb9184e12e11f4af89c5257/NetraVis/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/econsystems/simready-assets/tree/8353aa05b47f4605acb9184e12e11f4af89c5257/NetraVis",
+  "tags": [
+   "openusd",
+   "simready",
+   "econsystems/simready-assets"
+  ]
  },
  {
   "uid": "pandhu:pocket_gimbal_camera",

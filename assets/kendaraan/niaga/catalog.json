@@ -1,5 +1,138 @@
 [
  {
+  "uid": "simready:projectsim-folding-hand-truck",
+  "id": "projectsim-folding-hand-truck",
+  "name": "Folding hand truck",
+  "category": "kendaraan/niaga",
+  "region": "umum",
+  "source": "simready",
+  "author": "projectsim/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/projectsim/simready-assets/resolve/00df61f5cd6c5b7430307506983c694006dd3400/folding_hand_truck/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/projectsim/simready-assets/tree/00df61f5cd6c5b7430307506983c694006dd3400/folding_hand_truck",
+  "tags": [
+   "openusd",
+   "simready",
+   "projectsim/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:forklift-biru",
+  "id": "forklift-biru",
+  "name": "Forklift biru",
+  "category": "kendaraan/niaga",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": 25116,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/vehicle_forklift_blue_c01/simready_usd/sm_vehicle_forklift_blue_c01_01.usd",
+  "preview": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/vehicle_forklift_blue_c01/simready_usd/.thumbs/256x256/sm_vehicle_forklift_blue_c01_01.usd.png",
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/blob/653d91e182011f357cf1644013cc94ddf194d349/vehicle_forklift_blue_c01/simready_usd/sm_vehicle_forklift_blue_c01_01.usd",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:forklift-oranye",
+  "id": "forklift-oranye",
+  "name": "Forklift oranye",
+  "category": "kendaraan/niaga",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": 21143,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/vehicle_forklift_orange_a01/simready_usd/sm_vehicle_forklift_orange_a01_01.usd",
+  "preview": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/vehicle_forklift_orange_a01/simready_usd/.thumbs/256x256/sm_vehicle_forklift_orange_a01_01.usd.png",
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/blob/653d91e182011f357cf1644013cc94ddf194d349/vehicle_forklift_orange_a01/simready_usd/sm_vehicle_forklift_orange_a01_01.usd",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-handtruck-convertible-aluminum-a02",
+  "id": "nvidia-handtruck-convertible-aluminum-a02",
+  "name": "Hand Truck convertible aluminum a02",
+  "category": "kendaraan/niaga",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/handTruck_convertible_aluminum_a02/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/handTruck_convertible_aluminum_a02",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-handtruck-convertible-aluminum-a04",
+  "id": "nvidia-handtruck-convertible-aluminum-a04",
+  "name": "Hand Truck convertible aluminum a04",
+  "category": "kendaraan/niaga",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/handTruck_convertible_aluminum_a04/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/handTruck_convertible_aluminum_a04",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-handtruck-convertible-steel-orange-a01",
+  "id": "nvidia-handtruck-convertible-steel-orange-a01",
+  "name": "Hand Truck convertible steel orange a01",
+  "category": "kendaraan/niaga",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/handTruck_convertible_steel_orange_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/handTruck_convertible_steel_orange_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-handtruck-convertible-steel-red-a01",
+  "id": "nvidia-handtruck-convertible-steel-red-a01",
+  "name": "Hand Truck convertible steel red a01",
+  "category": "kendaraan/niaga",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/handTruck_convertible_steel_red_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/handTruck_convertible_steel_red_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
   "uid": "chalidade:mobil-boks",
   "id": "mobil-boks",
   "name": "Mobil boks",
@@ -105,6 +238,82 @@
   "module": "src/vehicle.js"
  },
  {
+  "uid": "simready:nvidia-tilttruck-gray-a05",
+  "id": "nvidia-tilttruck-gray-a05",
+  "name": "Tilt Truck gray a05",
+  "category": "kendaraan/niaga",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/tiltTruck_gray_a05/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/tiltTruck_gray_a05",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:projectsim-toy-dump-truck",
+  "id": "projectsim-toy-dump-truck",
+  "name": "Toy dump truck",
+  "category": "kendaraan/niaga",
+  "region": "umum",
+  "source": "simready",
+  "author": "projectsim/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/projectsim/simready-assets/resolve/00df61f5cd6c5b7430307506983c694006dd3400/toy_dump_truck/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/projectsim/simready-assets/tree/00df61f5cd6c5b7430307506983c694006dd3400/toy_dump_truck",
+  "tags": [
+   "openusd",
+   "simready",
+   "projectsim/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:truk-jungkit-abu",
+  "id": "truk-jungkit-abu",
+  "name": "Truk jungkit abu-abu (tilt truck)",
+  "category": "kendaraan/niaga",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": 20903,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/tiltTruck_gray_a01/simready_usd/sm_tiltTruck_gray_a01_01.usd",
+  "preview": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/tiltTruck_gray_a01/simready_usd/.thumbs/256x256/sm_tiltTruck_gray_a01_01.usd.png",
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/blob/653d91e182011f357cf1644013cc94ddf194d349/tiltTruck_gray_a01/simready_usd/sm_tiltTruck_gray_a01_01.usd",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:truk-jungkit-merah",
+  "id": "truk-jungkit-merah",
+  "name": "Truk jungkit merah (tilt truck)",
+  "category": "kendaraan/niaga",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": 22733,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/tiltTruck_red_a04/simready_usd/sm_tiltTruck_red_a04_01.usd",
+  "preview": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/tiltTruck_red_a04/simready_usd/.thumbs/256x256/sm_tiltTruck_red_a04_01.usd.png",
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/blob/653d91e182011f357cf1644013cc94ddf194d349/tiltTruck_red_a04/simready_usd/sm_tiltTruck_red_a04_01.usd",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
   "uid": "chalidade:sound-horeg",
   "id": "sound-horeg",
   "name": "Truk sound horeg",
@@ -119,5 +328,81 @@
   "page": "https://3d.covatom.com/#sound-horeg",
   "controller_class": "Vehicle",
   "module": "src/vehicle.js"
+ },
+ {
+  "uid": "simready:van",
+  "id": "van",
+  "name": "Van",
+  "category": "kendaraan/niaga",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": 6350675,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/268bfef74d551bbeb196f3febd9d1274e2295150/urbanverse_van_68f87aff/usd/urbanverse_van_68f87aff.usd",
+  "preview": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/268bfef74d551bbeb196f3febd9d1274e2295150/urbanverse_van_68f87aff/usd/.thumbs/256x256/urbanverse_van_68f87aff.usd.png",
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/blob/268bfef74d551bbeb196f3febd9d1274e2295150/urbanverse_van_68f87aff/usd/urbanverse_van_68f87aff.usd",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-vehicle-forklift-blue-a01",
+  "id": "nvidia-vehicle-forklift-blue-a01",
+  "name": "Vehicle forklift blue a01",
+  "category": "kendaraan/niaga",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/99bb6c7c1247ff3a1f63e484996336e9e35b9cf8/vehicle_forklift_blue_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/99bb6c7c1247ff3a1f63e484996336e9e35b9cf8/vehicle_forklift_blue_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-vehicle-forklift-red-b01",
+  "id": "nvidia-vehicle-forklift-red-b01",
+  "name": "Vehicle forklift red b01",
+  "category": "kendaraan/niaga",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/vehicle_forklift_red_b01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/vehicle_forklift_red_b01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-vehicle-forklift-red-c01",
+  "id": "nvidia-vehicle-forklift-red-c01",
+  "name": "Vehicle forklift red c01",
+  "category": "kendaraan/niaga",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/vehicle_forklift_red_c01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/vehicle_forklift_red_c01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
  }
 ]

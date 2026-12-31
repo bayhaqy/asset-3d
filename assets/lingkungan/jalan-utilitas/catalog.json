@@ -1,5 +1,119 @@
 [
  {
+  "uid": "simready:ndotlight-barrier-3r",
+  "id": "ndotlight-barrier-3r",
+  "name": "Barrier 3r",
+  "category": "lingkungan/jalan-utilitas",
+  "region": "umum",
+  "source": "simready",
+  "author": "NdotLight/SimReady_Assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/NdotLight/SimReady_Assets/resolve/c0488cfa2704f5cc0f22044de9196fa8223cc356/barrier_3r/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/NdotLight/SimReady_Assets/tree/c0488cfa2704f5cc0f22044de9196fa8223cc356/barrier_3r",
+  "tags": [
+   "openusd",
+   "simready",
+   "NdotLight/SimReady_Assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-barrier-fence-metal-a03",
+  "id": "nvidia-barrier-fence-metal-a03",
+  "name": "Barrier fence metal a03",
+  "category": "lingkungan/jalan-utilitas",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/barrier_fence_metal_a03/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/barrier_fence_metal_a03",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-barrier-gate-safety-a02",
+  "id": "nvidia-barrier-gate-safety-a02",
+  "name": "Barrier gate safety a02",
+  "category": "lingkungan/jalan-utilitas",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/barrier_gate_safety_a02/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/barrier_gate_safety_a02",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-barrier-gate-safetydock-a02",
+  "id": "nvidia-barrier-gate-safetydock-a02",
+  "name": "Barrier gate safety Dock a02",
+  "category": "lingkungan/jalan-utilitas",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/barrier_gate_safetyDock_a02/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/barrier_gate_safetyDock_a02",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-barrier-wall-plastic-orange-a03",
+  "id": "nvidia-barrier-wall-plastic-orange-a03",
+  "name": "Barrier wall plastic orange a03",
+  "category": "lingkungan/jalan-utilitas",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/barrier_wall_plastic_orange_a03/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/barrier_wall_plastic_orange_a03",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:bolard",
+  "id": "bolard",
+  "name": "Bolard",
+  "category": "lingkungan/jalan-utilitas",
+  "region": "umum",
+  "source": "simready",
+  "author": "NdotLight/SimReady_Assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": 397294,
+  "download_url": "https://huggingface.co/datasets/NdotLight/SimReady_Assets/resolve/35e73f0d879624e8657cb449046add9e67709195/bollard/simready_usd/bollard.usd",
+  "preview": "https://huggingface.co/datasets/NdotLight/SimReady_Assets/resolve/35e73f0d879624e8657cb449046add9e67709195/bollard/simready_usd/.thumbs/256x256/bollard.usd.png",
+  "page": "https://huggingface.co/datasets/NdotLight/SimReady_Assets/blob/35e73f0d879624e8657cb449046add9e67709195/bollard/simready_usd/bollard.usd",
+  "tags": [
+   "openusd",
+   "simready",
+   "NdotLight/SimReady_Assets"
+  ]
+ },
+ {
   "uid": "pandhu:broken_concrete_road",
   "id": "broken_concrete_road",
   "name": "Broken concrete road (jalan beton pecah)",
@@ -73,6 +187,44 @@
    "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/collapsed_road/collapsed_road_lod2.glb"
   ],
   "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/collapsed_road_hero_{size}.glb"
+ },
+ {
+  "uid": "simready:physicl-concrete-manhole-ring-36db6403",
+  "id": "physicl-concrete-manhole-ring-36db6403",
+  "name": "Concrete manhole ring 36db6403",
+  "category": "lingkungan/jalan-utilitas",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/concrete_manhole_ring_36db6403/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/concrete_manhole_ring_36db6403",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-concrete-manhole-ring-ac4db89f",
+  "id": "physicl-concrete-manhole-ring-ac4db89f",
+  "name": "Concrete manhole ring ac4db89f",
+  "category": "lingkungan/jalan-utilitas",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/concrete_manhole_ring_ac4db89f/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/concrete_manhole_ring_ac4db89f",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
  },
  {
   "uid": "pandhu:country_road",
@@ -175,6 +327,82 @@
   "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/grooved_highway_hero_{size}.glb"
  },
  {
+  "uid": "simready:kerucut-dan-pembatas",
+  "id": "kerucut-dan-pembatas",
+  "name": "Kerucut dan pembatas lalu lintas",
+  "category": "lingkungan/jalan-utilitas",
+  "region": "umum",
+  "source": "simready",
+  "author": "ForgeCAD/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": 8225,
+  "download_url": "https://huggingface.co/datasets/ForgeCAD/simready-assets/resolve/11da4ca51b2bd4b44d2ba7a5f46bb37342615e42/traffic_cones_barriers/simready_usd/traffic_cones_barriers.usda",
+  "preview": "https://huggingface.co/datasets/ForgeCAD/simready-assets/resolve/11da4ca51b2bd4b44d2ba7a5f46bb37342615e42/traffic_cones_barriers/simready_usd/.thumbs/256x256/traffic_cones_barriers.usda.png",
+  "page": "https://huggingface.co/datasets/ForgeCAD/simready-assets/blob/11da4ca51b2bd4b44d2ba7a5f46bb37342615e42/traffic_cones_barriers/simready_usd/traffic_cones_barriers.usda",
+  "tags": [
+   "openusd",
+   "simready",
+   "ForgeCAD/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:kerucut-lalu-lintas-2",
+  "id": "kerucut-lalu-lintas-2",
+  "name": "Kerucut lalu lintas 2",
+  "category": "lingkungan/jalan-utilitas",
+  "region": "umum",
+  "source": "simready",
+  "author": "NdotLight/SimReady_Assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": 575960,
+  "download_url": "https://huggingface.co/datasets/NdotLight/SimReady_Assets/resolve/f9cf9a977160a92f3f2d10a495f0297113724bba/traffic_cone/simready_usd/traffic_cone.usd",
+  "preview": "https://huggingface.co/datasets/NdotLight/SimReady_Assets/resolve/f9cf9a977160a92f3f2d10a495f0297113724bba/traffic_cone/simready_usd/.thumbs/256x256/traffic_cone.usd.png",
+  "page": "https://huggingface.co/datasets/NdotLight/SimReady_Assets/blob/f9cf9a977160a92f3f2d10a495f0297113724bba/traffic_cone/simready_usd/traffic_cone.usd",
+  "tags": [
+   "openusd",
+   "simready",
+   "NdotLight/SimReady_Assets"
+  ]
+ },
+ {
+  "uid": "simready:kerucut-lalu-lintas-1",
+  "id": "kerucut-lalu-lintas-1",
+  "name": "Kerucut lalu lintas garis ganda",
+  "category": "lingkungan/jalan-utilitas",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": 10492,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/6096cec49ea707984376f554f4fb15b76fc1a7b0/construction_trafficCone_doubleBand_b01/simready_usd/sm_construction_trafficCone_doubleBand_b01_01.usda",
+  "preview": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/6096cec49ea707984376f554f4fb15b76fc1a7b0/construction_trafficCone_doubleBand_b01/simready_usd/.thumbs/256x256/sm_construction_trafficCone_doubleBand_b01_01.usda.png",
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/blob/6096cec49ea707984376f554f4fb15b76fc1a7b0/construction_trafficCone_doubleBand_b01/simready_usd/sm_construction_trafficCone_doubleBand_b01_01.usda",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:lampu-jalan",
+  "id": "lampu-jalan",
+  "name": "Lampu jalan",
+  "category": "lingkungan/jalan-utilitas",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": 79976,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/a6392e8a57f6aa193587ec0ded2c7926a1cd8dbf/urbanverse_street_light_28014931/usd/urbanverse_street_light_28014931.usd",
+  "preview": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/a6392e8a57f6aa193587ec0ded2c7926a1cd8dbf/urbanverse_street_light_28014931/usd/.thumbs/256x256/urbanverse_street_light_28014931.usd.png",
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/blob/a6392e8a57f6aa193587ec0ded2c7926a1cd8dbf/urbanverse_street_light_28014931/usd/urbanverse_street_light_28014931.usd",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
   "uid": "chalidade:lampu-merah",
   "id": "lampu-merah",
   "name": "Lampu merah",
@@ -189,6 +417,25 @@
   "page": "https://3d.covatom.com/#lampu-merah",
   "controller_class": "Furniture",
   "module": "src/furniture.js"
+ },
+ {
+  "uid": "simready:meteran-parkir",
+  "id": "meteran-parkir",
+  "name": "Meteran parkir",
+  "category": "lingkungan/jalan-utilitas",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": 2522198,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/b6788f7162ff888336f29adc23f2b230efe36ed5/urbanverse_parking_meter_a1932b57/usd/urbanverse_parking_meter_a1932b57.usd",
+  "preview": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/b6788f7162ff888336f29adc23f2b230efe36ed5/urbanverse_parking_meter_a1932b57/usd/.thumbs/256x256/urbanverse_parking_meter_a1932b57.usd.png",
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/blob/b6788f7162ff888336f29adc23f2b230efe36ed5/urbanverse_parking_meter_a1932b57/usd/urbanverse_parking_meter_a1932b57.usd",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
  },
  {
   "uid": "pandhu:muddy_road",
@@ -241,6 +488,63 @@
   "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/open_highway_hero_{size}.glb"
  },
  {
+  "uid": "simready:pagar-pembatas-logam",
+  "id": "pagar-pembatas-logam",
+  "name": "Pagar pembatas logam",
+  "category": "lingkungan/jalan-utilitas",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": 25011,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/barrier_fence_metal_a02/simready_usd/sm_barrier_fence_metal_a02_01.usd",
+  "preview": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/barrier_fence_metal_a02/simready_usd/.thumbs/256x256/sm_barrier_fence_metal_a02_01.usd.png",
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/blob/653d91e182011f357cf1644013cc94ddf194d349/barrier_fence_metal_a02/simready_usd/sm_barrier_fence_metal_a02_01.usd",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:pagar-pengaman-jalan",
+  "id": "pagar-pengaman-jalan",
+  "name": "Pagar pengaman jalan (guard rail)",
+  "category": "lingkungan/jalan-utilitas",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": 24878,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/rail_guard_a09/simready_usd/sm_rail_guard_a09_01.usd",
+  "preview": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/rail_guard_a09/simready_usd/.thumbs/256x256/sm_rail_guard_a09_01.usd.png",
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/blob/653d91e182011f357cf1644013cc94ddf194d349/rail_guard_a09/simready_usd/sm_rail_guard_a09_01.usd",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:papan-nama-jalan",
+  "id": "papan-nama-jalan",
+  "name": "Papan nama jalan",
+  "category": "lingkungan/jalan-utilitas",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": 1962,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/street_sign_6c4089d5/usd/street_sign_6c4089d5.usda",
+  "preview": "https://huggingface.co/datasets/physicl/simready-assets/resolve/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/street_sign_6c4089d5/usd/.thumbs/256x256/street_sign_6c4089d5.usda.png",
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/blob/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/street_sign_6c4089d5/usd/street_sign_6c4089d5.usda",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
   "uid": "pandhu:pecel_lele_banner",
   "id": "pecel_lele_banner",
   "name": "Pecel lele banner",
@@ -291,6 +595,139 @@
   "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/pedestrian_bridge_hero_{size}.glb"
  },
  {
+  "uid": "simready:pembatas-beton",
+  "id": "pembatas-beton",
+  "name": "Pembatas beton",
+  "category": "lingkungan/jalan-utilitas",
+  "region": "umum",
+  "source": "simready",
+  "author": "NdotLight/SimReady_Assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": 39578,
+  "download_url": "https://huggingface.co/datasets/NdotLight/SimReady_Assets/resolve/7f0d3a260eda1fa929b8fd18137d52a192cd6b06/concrete_barrier/simready_usd/concrete_barrier.usd",
+  "preview": "https://huggingface.co/datasets/NdotLight/SimReady_Assets/resolve/7f0d3a260eda1fa929b8fd18137d52a192cd6b06/concrete_barrier/simready_usd/.thumbs/256x256/concrete_barrier.usd.png",
+  "page": "https://huggingface.co/datasets/NdotLight/SimReady_Assets/blob/7f0d3a260eda1fa929b8fd18137d52a192cd6b06/concrete_barrier/simready_usd/concrete_barrier.usd",
+  "tags": [
+   "openusd",
+   "simready",
+   "NdotLight/SimReady_Assets"
+  ]
+ },
+ {
+  "uid": "simready:pembatas-jersey",
+  "id": "pembatas-jersey",
+  "name": "Pembatas beton jersey",
+  "category": "lingkungan/jalan-utilitas",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": 62557,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/aabec84139b62b7e68717589c56211ceb79e9615/urbanverse_jersey_barrier_3064d9fb/usd/urbanverse_jersey_barrier_3064d9fb.usd",
+  "preview": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/aabec84139b62b7e68717589c56211ceb79e9615/urbanverse_jersey_barrier_3064d9fb/usd/.thumbs/256x256/urbanverse_jersey_barrier_3064d9fb.usd.png",
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/blob/aabec84139b62b7e68717589c56211ceb79e9615/urbanverse_jersey_barrier_3064d9fb/usd/urbanverse_jersey_barrier_3064d9fb.usd",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:pembatas-keselamatan",
+  "id": "pembatas-keselamatan",
+  "name": "Pembatas keselamatan jalan",
+  "category": "lingkungan/jalan-utilitas",
+  "region": "umum",
+  "source": "simready",
+  "author": "NdotLight/SimReady_Assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": 355781,
+  "download_url": "https://huggingface.co/datasets/NdotLight/SimReady_Assets/resolve/b5db8de3cdd9088cbc8ed8d22e3a721801fccb82/safety_barrier/simready_usd/safety_barrier.usd",
+  "preview": "https://huggingface.co/datasets/NdotLight/SimReady_Assets/resolve/b5db8de3cdd9088cbc8ed8d22e3a721801fccb82/safety_barrier/simready_usd/.thumbs/256x256/safety_barrier.usd.png",
+  "page": "https://huggingface.co/datasets/NdotLight/SimReady_Assets/blob/b5db8de3cdd9088cbc8ed8d22e3a721801fccb82/safety_barrier/simready_usd/safety_barrier.usd",
+  "tags": [
+   "openusd",
+   "simready",
+   "NdotLight/SimReady_Assets"
+  ]
+ },
+ {
+  "uid": "simready:penutup-gorong-gorong",
+  "id": "penutup-gorong-gorong",
+  "name": "Penutup gorong-gorong",
+  "category": "lingkungan/jalan-utilitas",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": 591345,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/75062c78b7607258c9cee34189b4391bcef3d689/urbanverse_manhole_cover_4ccfb680/usd/urbanverse_manhole_cover_4ccfb680.usd",
+  "preview": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/75062c78b7607258c9cee34189b4391bcef3d689/urbanverse_manhole_cover_4ccfb680/usd/.thumbs/256x256/urbanverse_manhole_cover_4ccfb680.usd.png",
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/blob/75062c78b7607258c9cee34189b4391bcef3d689/urbanverse_manhole_cover_4ccfb680/usd/urbanverse_manhole_cover_4ccfb680.usd",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:physicl-portable-safety-barrier-96b81b01",
+  "id": "physicl-portable-safety-barrier-96b81b01",
+  "name": "Portable safety barrier 96b81b01",
+  "category": "lingkungan/jalan-utilitas",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/portable_safety_barrier_96b81b01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/portable_safety_barrier_96b81b01",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-portable-safety-barrier-b1f16d59",
+  "id": "physicl-portable-safety-barrier-b1f16d59",
+  "name": "Portable safety barrier b1f16d59",
+  "category": "lingkungan/jalan-utilitas",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/portable_safety_barrier_b1f16d59/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/portable_safety_barrier_b1f16d59",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-portable-safety-barrier-fb2e22f6",
+  "id": "physicl-portable-safety-barrier-fb2e22f6",
+  "name": "Portable safety barrier fb2e22f6",
+  "category": "lingkungan/jalan-utilitas",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/portable_safety_barrier_fb2e22f6/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/portable_safety_barrier_fb2e22f6",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
   "uid": "pandhu:potholed_road",
   "id": "potholed_road",
   "name": "Potholed road (jalan berlubang)",
@@ -316,6 +753,63 @@
   "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/potholed_road_hero_{size}.glb"
  },
  {
+  "uid": "simready:rambu-dilarang-masuk",
+  "id": "rambu-dilarang-masuk",
+  "name": "Rambu dilarang masuk",
+  "category": "lingkungan/jalan-utilitas",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": 71988,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/aabec84139b62b7e68717589c56211ceb79e9615/urbanverse_do_not_enter_sign_b3fe7a97/usd/urbanverse_do_not_enter_sign_b3fe7a97.usd",
+  "preview": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/aabec84139b62b7e68717589c56211ceb79e9615/urbanverse_do_not_enter_sign_b3fe7a97/usd/.thumbs/256x256/urbanverse_do_not_enter_sign_b3fe7a97.usd.png",
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/blob/aabec84139b62b7e68717589c56211ceb79e9615/urbanverse_do_not_enter_sign_b3fe7a97/usd/urbanverse_do_not_enter_sign_b3fe7a97.usd",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:rambu-jalan",
+  "id": "rambu-jalan",
+  "name": "Rambu jalan",
+  "category": "lingkungan/jalan-utilitas",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": 1929,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/road_sign_2d27f234/usd/road_sign_2d27f234.usda",
+  "preview": "https://huggingface.co/datasets/physicl/simready-assets/resolve/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/road_sign_2d27f234/usd/.thumbs/256x256/road_sign_2d27f234.usda.png",
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/blob/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/road_sign_2d27f234/usd/road_sign_2d27f234.usda",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:rambu-stop",
+  "id": "rambu-stop",
+  "name": "Rambu STOP",
+  "category": "lingkungan/jalan-utilitas",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": 311318,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/d36338e9a0d3f07d217fefcfaaa9f462c306d8b2/urbanverse_stop_sign_adca408f/usd/urbanverse_stop_sign_adca408f.usd",
+  "preview": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/d36338e9a0d3f07d217fefcfaaa9f462c306d8b2/urbanverse_stop_sign_adca408f/usd/.thumbs/256x256/urbanverse_stop_sign_adca408f.usd.png",
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/blob/d36338e9a0d3f07d217fefcfaaa9f462c306d8b2/urbanverse_stop_sign_adca408f/usd/urbanverse_stop_sign_adca408f.usd",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
   "uid": "pandhu:road_layers",
   "id": "road_layers",
   "name": "Road layers in a cut (lapisan jalan raya)",
@@ -339,6 +833,25 @@
    "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/road_layers/road_layers_lod2.glb"
   ],
   "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/road_layers_hero_{size}.glb"
+ },
+ {
+  "uid": "simready:ndotlight-safety-cone",
+  "id": "ndotlight-safety-cone",
+  "name": "Safety cone",
+  "category": "lingkungan/jalan-utilitas",
+  "region": "umum",
+  "source": "simready",
+  "author": "NdotLight/SimReady_Assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/NdotLight/SimReady_Assets/resolve/b3ef1e0af117e5b3f8c7a49a36fe8b6ea5a2ced8/safety_cone/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/NdotLight/SimReady_Assets/tree/b3ef1e0af117e5b3f8c7a49a36fe8b6ea5a2ced8/safety_cone",
+  "tags": [
+   "openusd",
+   "simready",
+   "NdotLight/SimReady_Assets"
+  ]
  },
  {
   "uid": "chalidade:sumur-genteng",
@@ -412,6 +925,25 @@
    "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/three_lane_road/three_lane_road_lod2.glb"
   ],
   "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/three_lane_road_hero_{size}.glb"
+ },
+ {
+  "uid": "simready:tiang-lampu",
+  "id": "tiang-lampu",
+  "name": "Tiang lampu jalan",
+  "category": "lingkungan/jalan-utilitas",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": 10994927,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/d9f49b627032dfc5b759c7d4087d355e85d134c9/urbanverse_lamppost_16fc20d9/usd/urbanverse_lamppost_16fc20d9.usd",
+  "preview": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/d9f49b627032dfc5b759c7d4087d355e85d134c9/urbanverse_lamppost_16fc20d9/usd/.thumbs/256x256/urbanverse_lamppost_16fc20d9.usd.png",
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/blob/d9f49b627032dfc5b759c7d4087d355e85d134c9/urbanverse_lamppost_16fc20d9/usd/urbanverse_lamppost_16fc20d9.usd",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
  },
  {
   "uid": "chalidade:tiang-listrik",
@@ -501,6 +1033,367 @@
    "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/street/traffic_light/traffic_light_lod2.glb"
   ],
   "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero/traffic_light_hero_{size}.glb"
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-bollard-3507cbe3",
+  "id": "ucla-vail-urbanverse-bollard-3507cbe3",
+  "name": "Urbanverse bollard 3507cbe3",
+  "category": "lingkungan/jalan-utilitas",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/8d82138ba361303dc7af8904498f73e2d169c1e6/urbanverse_bollard_3507cbe3/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/8d82138ba361303dc7af8904498f73e2d169c1e6/urbanverse_bollard_3507cbe3",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-bollard-516f0aba",
+  "id": "ucla-vail-urbanverse-bollard-516f0aba",
+  "name": "Urbanverse bollard 516f0aba",
+  "category": "lingkungan/jalan-utilitas",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/1e8e2642d339ee7f15c7f1f2c292051bebab9b72/urbanverse_bollard_516f0aba/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/1e8e2642d339ee7f15c7f1f2c292051bebab9b72/urbanverse_bollard_516f0aba",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-bollard-8c8fd4fa",
+  "id": "ucla-vail-urbanverse-bollard-8c8fd4fa",
+  "name": "Urbanverse bollard 8c8fd4fa",
+  "category": "lingkungan/jalan-utilitas",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/a6392e8a57f6aa193587ec0ded2c7926a1cd8dbf/urbanverse_bollard_8c8fd4fa/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/a6392e8a57f6aa193587ec0ded2c7926a1cd8dbf/urbanverse_bollard_8c8fd4fa",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-bollard-98634228",
+  "id": "ucla-vail-urbanverse-bollard-98634228",
+  "name": "Urbanverse bollard 98634228",
+  "category": "lingkungan/jalan-utilitas",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/1e8e2642d339ee7f15c7f1f2c292051bebab9b72/urbanverse_bollard_98634228/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/1e8e2642d339ee7f15c7f1f2c292051bebab9b72/urbanverse_bollard_98634228",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-bollard-9cfd3f3b",
+  "id": "ucla-vail-urbanverse-bollard-9cfd3f3b",
+  "name": "Urbanverse bollard 9cfd3f3b",
+  "category": "lingkungan/jalan-utilitas",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/1e8e2642d339ee7f15c7f1f2c292051bebab9b72/urbanverse_bollard_9cfd3f3b/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/1e8e2642d339ee7f15c7f1f2c292051bebab9b72/urbanverse_bollard_9cfd3f3b",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-bollard-b67e9376",
+  "id": "ucla-vail-urbanverse-bollard-b67e9376",
+  "name": "Urbanverse bollard b67e9376",
+  "category": "lingkungan/jalan-utilitas",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/d36338e9a0d3f07d217fefcfaaa9f462c306d8b2/urbanverse_bollard_b67e9376/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/d36338e9a0d3f07d217fefcfaaa9f462c306d8b2/urbanverse_bollard_b67e9376",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-jersey-barrier-98eb2039",
+  "id": "ucla-vail-urbanverse-jersey-barrier-98eb2039",
+  "name": "Urbanverse jersey barrier 98eb2039",
+  "category": "lingkungan/jalan-utilitas",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/75062c78b7607258c9cee34189b4391bcef3d689/urbanverse_jersey_barrier_98eb2039/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/75062c78b7607258c9cee34189b4391bcef3d689/urbanverse_jersey_barrier_98eb2039",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-jersey-barrier-b52246c9",
+  "id": "ucla-vail-urbanverse-jersey-barrier-b52246c9",
+  "name": "Urbanverse jersey barrier b52246c9",
+  "category": "lingkungan/jalan-utilitas",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/d36338e9a0d3f07d217fefcfaaa9f462c306d8b2/urbanverse_jersey_barrier_b52246c9/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/d36338e9a0d3f07d217fefcfaaa9f462c306d8b2/urbanverse_jersey_barrier_b52246c9",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-lamppost-01c53767",
+  "id": "ucla-vail-urbanverse-lamppost-01c53767",
+  "name": "Urbanverse lamppost 01c53767",
+  "category": "lingkungan/jalan-utilitas",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/26a8a585e3b2a48e690d736a7ae3b11eafdab695/urbanverse_lamppost_01c53767/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/26a8a585e3b2a48e690d736a7ae3b11eafdab695/urbanverse_lamppost_01c53767",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-lamppost-56f6dcb3",
+  "id": "ucla-vail-urbanverse-lamppost-56f6dcb3",
+  "name": "Urbanverse lamppost 56f6dcb3",
+  "category": "lingkungan/jalan-utilitas",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/75062c78b7607258c9cee34189b4391bcef3d689/urbanverse_lamppost_56f6dcb3/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/75062c78b7607258c9cee34189b4391bcef3d689/urbanverse_lamppost_56f6dcb3",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-manhole-cover-ce69ecea",
+  "id": "ucla-vail-urbanverse-manhole-cover-ce69ecea",
+  "name": "Urbanverse manhole cover ce69ecea",
+  "category": "lingkungan/jalan-utilitas",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/d36338e9a0d3f07d217fefcfaaa9f462c306d8b2/urbanverse_manhole_cover_ce69ecea/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/d36338e9a0d3f07d217fefcfaaa9f462c306d8b2/urbanverse_manhole_cover_ce69ecea",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-traffic-barricade-a30eef5b",
+  "id": "ucla-vail-urbanverse-traffic-barricade-a30eef5b",
+  "name": "Urbanverse traffic barricade a30eef5b",
+  "category": "lingkungan/jalan-utilitas",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/12a95b22f3348a33bf63e6bc8a5bee79c153ebee/urbanverse_traffic_barricade_a30eef5b/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/12a95b22f3348a33bf63e6bc8a5bee79c153ebee/urbanverse_traffic_barricade_a30eef5b",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-traffic-barricade-cecaa44a",
+  "id": "ucla-vail-urbanverse-traffic-barricade-cecaa44a",
+  "name": "Urbanverse traffic barricade cecaa44a",
+  "category": "lingkungan/jalan-utilitas",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/d36338e9a0d3f07d217fefcfaaa9f462c306d8b2/urbanverse_traffic_barricade_cecaa44a/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/d36338e9a0d3f07d217fefcfaaa9f462c306d8b2/urbanverse_traffic_barricade_cecaa44a",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-traffic-cone-324b2ca5",
+  "id": "ucla-vail-urbanverse-traffic-cone-324b2ca5",
+  "name": "Urbanverse traffic cone 324b2ca5",
+  "category": "lingkungan/jalan-utilitas",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/a6392e8a57f6aa193587ec0ded2c7926a1cd8dbf/urbanverse_traffic_cone_324b2ca5/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/a6392e8a57f6aa193587ec0ded2c7926a1cd8dbf/urbanverse_traffic_cone_324b2ca5",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-traffic-cone-34b54bf0",
+  "id": "ucla-vail-urbanverse-traffic-cone-34b54bf0",
+  "name": "Urbanverse traffic cone 34b54bf0",
+  "category": "lingkungan/jalan-utilitas",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/a6392e8a57f6aa193587ec0ded2c7926a1cd8dbf/urbanverse_traffic_cone_34b54bf0/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/a6392e8a57f6aa193587ec0ded2c7926a1cd8dbf/urbanverse_traffic_cone_34b54bf0",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-traffic-cone-4b6cd674",
+  "id": "ucla-vail-urbanverse-traffic-cone-4b6cd674",
+  "name": "Urbanverse traffic cone 4b6cd674",
+  "category": "lingkungan/jalan-utilitas",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/a6392e8a57f6aa193587ec0ded2c7926a1cd8dbf/urbanverse_traffic_cone_4b6cd674/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/a6392e8a57f6aa193587ec0ded2c7926a1cd8dbf/urbanverse_traffic_cone_4b6cd674",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-traffic-cone-5f3e10bc",
+  "id": "ucla-vail-urbanverse-traffic-cone-5f3e10bc",
+  "name": "Urbanverse traffic cone 5f3e10bc",
+  "category": "lingkungan/jalan-utilitas",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/a6392e8a57f6aa193587ec0ded2c7926a1cd8dbf/urbanverse_traffic_cone_5f3e10bc/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/a6392e8a57f6aa193587ec0ded2c7926a1cd8dbf/urbanverse_traffic_cone_5f3e10bc",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-traffic-cone-c43287d1",
+  "id": "ucla-vail-urbanverse-traffic-cone-c43287d1",
+  "name": "Urbanverse traffic cone c43287d1",
+  "category": "lingkungan/jalan-utilitas",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/a6392e8a57f6aa193587ec0ded2c7926a1cd8dbf/urbanverse_traffic_cone_c43287d1/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/a6392e8a57f6aa193587ec0ded2c7926a1cd8dbf/urbanverse_traffic_cone_c43287d1",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
+ },
+ {
+  "uid": "simready:ucla-vail-urbanverse-traffic-cone-ddba7dbb",
+  "id": "ucla-vail-urbanverse-traffic-cone-ddba7dbb",
+  "name": "Urbanverse traffic cone ddba7dbb",
+  "category": "lingkungan/jalan-utilitas",
+  "region": "umum",
+  "source": "simready",
+  "author": "UCLA-VAIL/UrbanVerse-SimReady-Validated (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/resolve/a6392e8a57f6aa193587ec0ded2c7926a1cd8dbf/urbanverse_traffic_cone_ddba7dbb/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated/tree/a6392e8a57f6aa193587ec0ded2c7926a1cd8dbf/urbanverse_traffic_cone_ddba7dbb",
+  "tags": [
+   "openusd",
+   "simready",
+   "UCLA-VAIL/UrbanVerse-SimReady-Validated"
+  ]
  },
  {
   "uid": "pandhu:utility_pole",

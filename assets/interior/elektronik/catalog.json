@@ -1,5 +1,100 @@
 [
  {
+  "uid": "simready:vertiv-16ocp-orv3-racks-computer-racks",
+  "id": "vertiv-16ocp-orv3-racks-computer-racks",
+  "name": "16 OCP ORV3 racks Computer racks",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "Vertiv/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/Vertiv/simready-assets/resolve/c0d2888a8bb107b80ff708a7744741e69f9ab2c3/16OCP_ORV3_racks_Computer_racks/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/Vertiv/simready-assets/tree/c0d2888a8bb107b80ff708a7744741e69f9ab2c3/16OCP_ORV3_racks_Computer_racks",
+  "tags": [
+   "openusd",
+   "simready",
+   "Vertiv/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:vertiv-1800a-msb",
+  "id": "vertiv-1800a-msb",
+  "name": "1800 A MSB",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "Vertiv/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/Vertiv/simready-assets/resolve/ed83abd579445399ef4f6d2b607f6c157aff8f64/1800A_MSB/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/Vertiv/simready-assets/tree/ed83abd579445399ef4f6d2b607f6c157aff8f64/1800A_MSB",
+  "tags": [
+   "openusd",
+   "simready",
+   "Vertiv/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:vertiv-33kva-dc-power-shelf",
+  "id": "vertiv-33kva-dc-power-shelf",
+  "name": "33k VA DC power shelf",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "Vertiv/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/Vertiv/simready-assets/resolve/cfb6ee69c37f7062abcf42934fa3287a312ca8ec/33kVA_DC_power_shelf/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/Vertiv/simready-assets/tree/cfb6ee69c37f7062abcf42934fa3287a312ca8ec/33kVA_DC_power_shelf",
+  "tags": [
+   "openusd",
+   "simready",
+   "Vertiv/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:vertiv-400abusbar",
+  "id": "vertiv-400abusbar",
+  "name": "400 ABusbar",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "Vertiv/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/Vertiv/simready-assets/resolve/06f77a6fd529f618e083f22d45360f37ddc6b8ed/400ABusbar/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/Vertiv/simready-assets/tree/06f77a6fd529f618e083f22d45360f37ddc6b8ed/400ABusbar",
+  "tags": [
+   "openusd",
+   "simready",
+   "Vertiv/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:vertiv-60a-tob",
+  "id": "vertiv-60a-tob",
+  "name": "60 A TOB",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "Vertiv/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/Vertiv/simready-assets/resolve/ec92930c7fd1b0a29b9c6783948c81f4add4259f/60A_TOB/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/Vertiv/simready-assets/tree/ec92930c7fd1b0a29b9c6783948c81f4add4259f/60A_TOB",
+  "tags": [
+   "openusd",
+   "simready",
+   "Vertiv/simready-assets"
+  ]
+ },
+ {
   "uid": "chalidade:ac-dinding",
   "id": "ac-dinding",
   "name": "AC dinding",
@@ -48,6 +143,215 @@
   "module": "src/furniture.js"
  },
  {
+  "uid": "simready:tranetechnologies-acrc550-634t15c40c",
+  "id": "tranetechnologies-acrc550-634t15c40c",
+  "name": "ACRC550 634 T15 C40 C",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "TraneTechnologies/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/TraneTechnologies/simready-assets/resolve/1f58ec936a6c39233182bfc8780643ab62e48574/ACRC550_634T15C40C/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/TraneTechnologies/simready-assets/tree/1f58ec936a6c39233182bfc8780643ab62e48574/ACRC550_634T15C40C",
+  "tags": [
+   "openusd",
+   "simready",
+   "TraneTechnologies/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:vertiv-acs-8000",
+  "id": "vertiv-acs-8000",
+  "name": "ACS 8000",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "Vertiv/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/Vertiv/simready-assets/resolve/f3be1b28474a6f86be6c474c73537c43cc54c9fb/ACS_8000/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/Vertiv/simready-assets/tree/f3be1b28474a6f86be6c474c73537c43cc54c9fb/ACS_8000",
+  "tags": [
+   "openusd",
+   "simready",
+   "Vertiv/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:vertiv-apm2",
+  "id": "vertiv-apm2",
+  "name": "APM2",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "Vertiv/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/Vertiv/simready-assets/resolve/ebfd30af86170c6a94b72ec4ef857602b68cb312/APM2/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/Vertiv/simready-assets/tree/ebfd30af86170c6a94b72ec4ef857602b68cb312/APM2",
+  "tags": [
+   "openusd",
+   "simready",
+   "Vertiv/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:vertiv-apm2-cv-600kw",
+  "id": "vertiv-apm2-cv-600kw",
+  "name": "APM2 CV 600k W",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "Vertiv/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/Vertiv/simready-assets/resolve/146138aa70c7c8cdb47c1d7a4cea53b27af73af8/APM2_CV_600kW/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/Vertiv/simready-assets/tree/146138aa70c7c8cdb47c1d7a4cea53b27af73af8/APM2_CV_600kW",
+  "tags": [
+   "openusd",
+   "simready",
+   "Vertiv/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:vertiv-apm2nc",
+  "id": "vertiv-apm2nc",
+  "name": "APM2 NC",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "Vertiv/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/Vertiv/simready-assets/resolve/91e4584a9fe904d5fd90014e37bf474aebcb3412/APM2NC/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/Vertiv/simready-assets/tree/91e4584a9fe904d5fd90014e37bf474aebcb3412/APM2NC",
+  "tags": [
+   "openusd",
+   "simready",
+   "Vertiv/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-appliance-dishwasher-a01",
+  "id": "nvidia-appliance-dishwasher-a01",
+  "name": "Appliance dishwasher a01",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/appliance_dishwasher_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/appliance_dishwasher_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-appliance-dishwasher-b01",
+  "id": "nvidia-appliance-dishwasher-b01",
+  "name": "Appliance dishwasher b01",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/21b045a878e13d4ca922f0f8ebc2ff1e84bb06d4/appliance_dishwasher_b01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/21b045a878e13d4ca922f0f8ebc2ff1e84bb06d4/appliance_dishwasher_b01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-appliance-handdryer-automatic-a01",
+  "id": "nvidia-appliance-handdryer-automatic-a01",
+  "name": "Appliance hand Dryer automatic a01",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/appliance_handDryer_automatic_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/appliance_handDryer_automatic_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-appliance-handdryer-automatic-b01",
+  "id": "nvidia-appliance-handdryer-automatic-b01",
+  "name": "Appliance hand Dryer automatic b01",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/appliance_handDryer_automatic_b01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/appliance_handDryer_automatic_b01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-appliance-refrigerator-a01",
+  "id": "nvidia-appliance-refrigerator-a01",
+  "name": "Appliance refrigerator a01",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/appliance_refrigerator_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/appliance_refrigerator_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-appliance-refrigerator-twodoor-a01",
+  "id": "nvidia-appliance-refrigerator-twodoor-a01",
+  "name": "Appliance refrigerator two Door a01",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/21b045a878e13d4ca922f0f8ebc2ff1e84bb06d4/appliance_refrigerator_twoDoor_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/21b045a878e13d4ca922f0f8ebc2ff1e84bb06d4/appliance_refrigerator_twoDoor_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
   "uid": "chalidade:blower-ac",
   "id": "blower-ac",
   "name": "Blower AC",
@@ -62,6 +366,1412 @@
   "page": "https://3d.covatom.com/#blower-ac",
   "controller_class": "Furniture",
   "module": "src/furniture.js"
+ },
+ {
+  "uid": "simready:physicl-book-display-island-a3ed9506",
+  "id": "physicl-book-display-island-a3ed9506",
+  "name": "Book display island a3ed9506",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/book_display_island_a3ed9506/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/book_display_island_a3ed9506",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-book-display-island-b18ccb7b",
+  "id": "physicl-book-display-island-b18ccb7b",
+  "name": "Book display island b18ccb7b",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/book_display_island_b18ccb7b/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/book_display_island_b18ccb7b",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-box-printer-a01",
+  "id": "nvidia-box-printer-a01",
+  "name": "Box printer a01",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/box_printer_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/box_printer_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-box-printer-a08",
+  "id": "nvidia-box-printer-a08",
+  "name": "Box printer a08",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/box_printer_a08/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/box_printer_a08",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-box-printer-a10",
+  "id": "nvidia-box-printer-a10",
+  "name": "Box printer a10",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/box_printer_a10/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/box_printer_a10",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-box-printer-brown-b01",
+  "id": "nvidia-box-printer-brown-b01",
+  "name": "Box printer brown b01",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/box_printer_brown_b01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/box_printer_brown_b01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-box-printer-brown-b02",
+  "id": "nvidia-box-printer-brown-b02",
+  "name": "Box printer brown b02",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/box_printer_brown_b02/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/box_printer_brown_b02",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-box-printer-brown-b03",
+  "id": "nvidia-box-printer-brown-b03",
+  "name": "Box printer brown b03",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/box_printer_brown_b03/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/box_printer_brown_b03",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-box-printer-brown-b04",
+  "id": "nvidia-box-printer-brown-b04",
+  "name": "Box printer brown b04",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/box_printer_brown_b04/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/box_printer_brown_b04",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-box-printer-brown-b05",
+  "id": "nvidia-box-printer-brown-b05",
+  "name": "Box printer brown b05",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/box_printer_brown_b05/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/box_printer_brown_b05",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-box-printer-brown-b06",
+  "id": "nvidia-box-printer-brown-b06",
+  "name": "Box printer brown b06",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/box_printer_brown_b06/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/box_printer_brown_b06",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-box-printer-brown-b07",
+  "id": "nvidia-box-printer-brown-b07",
+  "name": "Box printer brown b07",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/box_printer_brown_b07/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/box_printer_brown_b07",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-box-printer-brown-b09",
+  "id": "nvidia-box-printer-brown-b09",
+  "name": "Box printer brown b09",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/box_printer_brown_b09/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/box_printer_brown_b09",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-box-printer-brown-b10",
+  "id": "nvidia-box-printer-brown-b10",
+  "name": "Box printer brown b10",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/box_printer_brown_b10/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/box_printer_brown_b10",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-box-printer-white-b01",
+  "id": "nvidia-box-printer-white-b01",
+  "name": "Box printer white b01",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/box_printer_white_b01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/box_printer_white_b01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-box-printer-white-b02",
+  "id": "nvidia-box-printer-white-b02",
+  "name": "Box printer white b02",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/box_printer_white_b02/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/box_printer_white_b02",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-box-printer-white-b04",
+  "id": "nvidia-box-printer-white-b04",
+  "name": "Box printer white b04",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/box_printer_white_b04/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/box_printer_white_b04",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-box-printer-white-b05",
+  "id": "nvidia-box-printer-white-b05",
+  "name": "Box printer white b05",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/box_printer_white_b05/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/box_printer_white_b05",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-box-printer-white-b07",
+  "id": "nvidia-box-printer-white-b07",
+  "name": "Box printer white b07",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/box_printer_white_b07/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/box_printer_white_b07",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-bracelets-display-stand-44eb88f6",
+  "id": "physicl-bracelets-display-stand-44eb88f6",
+  "name": "Bracelets display stand 44eb88f6",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/bracelets_display_stand_44eb88f6/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/bracelets_display_stand_44eb88f6",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-bracelets-display-stand-6fdf19e7",
+  "id": "physicl-bracelets-display-stand-6fdf19e7",
+  "name": "Bracelets display stand 6fdf19e7",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/bracelets_display_stand_6fdf19e7/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/bracelets_display_stand_6fdf19e7",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-bracelets-display-stand-8c3f5316",
+  "id": "physicl-bracelets-display-stand-8c3f5316",
+  "name": "Bracelets display stand 8c3f5316",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/bracelets_display_stand_8c3f5316/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/bracelets_display_stand_8c3f5316",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-bracelets-display-stand-be8c0c5d",
+  "id": "physicl-bracelets-display-stand-be8c0c5d",
+  "name": "Bracelets display stand be8c0c5d",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/bracelets_display_stand_be8c0c5d/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/bracelets_display_stand_be8c0c5d",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-brochure-display-stand-1c8defe1",
+  "id": "physicl-brochure-display-stand-1c8defe1",
+  "name": "Brochure display stand 1c8defe1",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/brochure_display_stand_1c8defe1/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/brochure_display_stand_1c8defe1",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-brochure-display-stand-bc9a3529",
+  "id": "physicl-brochure-display-stand-bc9a3529",
+  "name": "Brochure display stand bc9a3529",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/brochure_display_stand_bc9a3529/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/brochure_display_stand_bc9a3529",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:vertiv-ca80-damper",
+  "id": "vertiv-ca80-damper",
+  "name": "CA80 damper",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "Vertiv/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/Vertiv/simready-assets/resolve/e3972ff006ab15b66ff98cb3e8cfbf56b6da9b77/CA80_damper/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/Vertiv/simready-assets/tree/e3972ff006ab15b66ff98cb3e8cfbf56b6da9b77/CA80_damper",
+  "tags": [
+   "openusd",
+   "simready",
+   "Vertiv/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-cake-pie-pastry-server-1f00674e",
+  "id": "physicl-cake-pie-pastry-server-1f00674e",
+  "name": "Cake pie pastry server 1f00674e",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/cake_pie_pastry_server_1f00674e/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/cake_pie_pastry_server_1f00674e",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-cart-computer-a01",
+  "id": "nvidia-cart-computer-a01",
+  "name": "Cart computer a01",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/cart_computer_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/cart_computer_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:tranetechnologies-cdhh3300-5200t26c45c",
+  "id": "tranetechnologies-cdhh3300-5200t26c45c",
+  "name": "CDHH3300 5200 T26 C45 C",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "TraneTechnologies/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/TraneTechnologies/simready-assets/resolve/2d42ae1d0bf8a2d5f758cfe223b1a2de84164e21/CDHH3300_5200T26C45C/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/TraneTechnologies/simready-assets/tree/2d42ae1d0bf8a2d5f758cfe223b1a2de84164e21/CDHH3300_5200T26C45C",
+  "tags": [
+   "openusd",
+   "simready",
+   "TraneTechnologies/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-computer-desktop-tower-a01",
+  "id": "nvidia-computer-desktop-tower-a01",
+  "name": "Computer desktop tower a01",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/computer_desktop_tower_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/computer_desktop_tower_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-computer-keyboard-a01",
+  "id": "nvidia-computer-keyboard-a01",
+  "name": "Computer keyboard a01",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/computer_keyboard_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/computer_keyboard_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-computer-monitor-office-a01",
+  "id": "nvidia-computer-monitor-office-a01",
+  "name": "Computer monitor office a01",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/computer_monitor_office_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/computer_monitor_office_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:allsides-computer-mouse-62rq5cxv0e",
+  "id": "allsides-computer-mouse-62rq5cxv0e",
+  "name": "Computer mouse 62 RQ5 CXV0 E",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "ALLSIDES/simready-scanned-objects (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/ALLSIDES/simready-scanned-objects/resolve/105be0fbdc3e5173ef6b3b89ed16edb0eb3be4b1/computer_mouse_62RQ5CXV0E/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/ALLSIDES/simready-scanned-objects/tree/105be0fbdc3e5173ef6b3b89ed16edb0eb3be4b1/computer_mouse_62RQ5CXV0E",
+  "tags": [
+   "openusd",
+   "simready",
+   "ALLSIDES/simready-scanned-objects"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-computer-mouse-office-b01",
+  "id": "nvidia-computer-mouse-office-b01",
+  "name": "Computer mouse office b01",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/computer_mouse_office_b01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/computer_mouse_office_b01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-computer-printer-barcode-a01",
+  "id": "nvidia-computer-printer-barcode-a01",
+  "name": "Computer printer barcode a01",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/computer_printer_barcode_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/computer_printer_barcode_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-computer-printer-office-a01",
+  "id": "nvidia-computer-printer-office-a01",
+  "name": "Computer printer office a01",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/computer_printer_office_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/computer_printer_office_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-computer-scanner-barcode-a01",
+  "id": "nvidia-computer-scanner-barcode-a01",
+  "name": "Computer scanner barcode a01",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/computer_scanner_barcode_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/computer_scanner_barcode_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-computer-scanner-barcode-b01",
+  "id": "nvidia-computer-scanner-barcode-b01",
+  "name": "Computer scanner barcode b01",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/computer_scanner_barcode_b01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/computer_scanner_barcode_b01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-computer-scanner-barcode-c01",
+  "id": "nvidia-computer-scanner-barcode-c01",
+  "name": "Computer scanner barcode c01",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/computer_scanner_barcode_c01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/computer_scanner_barcode_c01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-computer-scanner-barcode-d01",
+  "id": "nvidia-computer-scanner-barcode-d01",
+  "name": "Computer scanner barcode d01",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/computer_scanner_barcode_d01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/computer_scanner_barcode_d01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-computer-scanner-barcode-e01",
+  "id": "nvidia-computer-scanner-barcode-e01",
+  "name": "Computer scanner barcode e01",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/computer_scanner_barcode_e01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/computer_scanner_barcode_e01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-computer-terminal-pos-c01",
+  "id": "nvidia-computer-terminal-pos-c01",
+  "name": "Computer terminal pos c01",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/computer_terminal_pos_c01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/computer_terminal_pos_c01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-coolingsystem-windshield-washer-reservoir-a01",
+  "id": "nvidia-coolingsystem-windshield-washer-reservoir-a01",
+  "name": "Cooling System windshield washer reservoir a01",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/coolingSystem_windshield_washer_reservoir_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/coolingSystem_windshield_washer_reservoir_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-coolingsystem-windshield-washer-reservoir-b01",
+  "id": "nvidia-coolingsystem-windshield-washer-reservoir-b01",
+  "name": "Cooling System windshield washer reservoir b01",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/coolingSystem_windshield_washer_reservoir_b01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/coolingSystem_windshield_washer_reservoir_b01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:tranetechnologies-cvhh1500-2300t22c45c",
+  "id": "tranetechnologies-cvhh1500-2300t22c45c",
+  "name": "CVHH1500 2300 T22 C45 C",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "TraneTechnologies/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/TraneTechnologies/simready-assets/resolve/5b56084f922c7c0a5e22686b24cd2d79d84735cc/CVHH1500_2300T22C45C/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/TraneTechnologies/simready-assets/tree/5b56084f922c7c0a5e22686b24cd2d79d84735cc/CVHH1500_2300T22C45C",
+  "tags": [
+   "openusd",
+   "simready",
+   "TraneTechnologies/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:vertiv-cw084dc1a1sdqs",
+  "id": "vertiv-cw084dc1a1sdqs",
+  "name": "CW084 DC1 A1 SDQS",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "Vertiv/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/Vertiv/simready-assets/resolve/8c29dc68d640422877cb8d05c5a08b6ab95a7771/CW084DC1A1SDQS/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/Vertiv/simready-assets/tree/8c29dc68d640422877cb8d05c5a08b6ab95a7771/CW084DC1A1SDQS",
+  "tags": [
+   "openusd",
+   "simready",
+   "Vertiv/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:vertiv-cw181dcha1saep",
+  "id": "vertiv-cw181dcha1saep",
+  "name": "CW181 DCHA1 SAEP",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "Vertiv/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/Vertiv/simready-assets/resolve/33af8134992cef88699c7f7ff597eb8f7642518b/CW181DCHA1SAEP/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/Vertiv/simready-assets/tree/33af8134992cef88699c7f7ff597eb8f7642518b/CW181DCHA1SAEP",
+  "tags": [
+   "openusd",
+   "simready",
+   "Vertiv/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:vertiv-cw181dcha1saex",
+  "id": "vertiv-cw181dcha1saex",
+  "name": "CW181 DCHA1 SAEX",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "Vertiv/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/Vertiv/simready-assets/resolve/5c2d9eb68957abc00db80ddbe9c63731e8039d2a/CW181DCHA1SAEX/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/Vertiv/simready-assets/tree/5c2d9eb68957abc00db80ddbe9c63731e8039d2a/CW181DCHA1SAEX",
+  "tags": [
+   "openusd",
+   "simready",
+   "Vertiv/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:vertiv-cw205",
+  "id": "vertiv-cw205",
+  "name": "CW205",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "Vertiv/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/Vertiv/simready-assets/resolve/00b7ec0bc06bf12c2169a2ec9e92900457d8c19a/CW205/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/Vertiv/simready-assets/tree/00b7ec0bc06bf12c2169a2ec9e92900457d8c19a/CW205",
+  "tags": [
+   "openusd",
+   "simready",
+   "Vertiv/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:vertiv-cw415h1ta1s9bt",
+  "id": "vertiv-cw415h1ta1s9bt",
+  "name": "CW415 H1 TA1 S9 BT",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "Vertiv/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/Vertiv/simready-assets/resolve/7c20140320de6af339eaad4cde42460f4f8eda40/CW415H1TA1S9BT/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/Vertiv/simready-assets/tree/7c20140320de6af339eaad4cde42460f4f8eda40/CW415H1TA1S9BT",
+  "tags": [
+   "openusd",
+   "simready",
+   "Vertiv/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:tranetechnologies-d1pm20-2400t32c28c",
+  "id": "tranetechnologies-d1pm20-2400t32c28c",
+  "name": "D1 PM20 2400 T32 C28 C",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "TraneTechnologies/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/TraneTechnologies/simready-assets/resolve/fb41242e0a5d39a4535bd7e7a7a71cccdb2d64f6/D1PM20_2400T32C28C/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/TraneTechnologies/simready-assets/tree/fb41242e0a5d39a4535bd7e7a7a71cccdb2d64f6/D1PM20_2400T32C28C",
+  "tags": [
+   "openusd",
+   "simready",
+   "TraneTechnologies/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:vertiv-da165dp1atdlr7",
+  "id": "vertiv-da165dp1atdlr7",
+  "name": "DA165 DP1 ATDLR7",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "Vertiv/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/Vertiv/simready-assets/resolve/a580ea63a0865faf35064e1e9b593fec74d30562/DA165DP1ATDLR7/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/Vertiv/simready-assets/tree/a580ea63a0865faf35064e1e9b593fec74d30562/DA165DP1ATDLR7",
+  "tags": [
+   "openusd",
+   "simready",
+   "Vertiv/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:vertiv-da165dp1atdr20",
+  "id": "vertiv-da165dp1atdr20",
+  "name": "DA165 DP1 ATDR20",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "Vertiv/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/Vertiv/simready-assets/resolve/a32051b810399a852cd2eb5b6e74d978397885b9/DA165DP1ATDR20/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/Vertiv/simready-assets/tree/a32051b810399a852cd2eb5b6e74d978397885b9/DA165DP1ATDR20",
+  "tags": [
+   "openusd",
+   "simready",
+   "Vertiv/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:vertiv-da165dz1at2z9s",
+  "id": "vertiv-da165dz1at2z9s",
+  "name": "DA165 DZ1 AT2 Z9 S",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "Vertiv/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/Vertiv/simready-assets/resolve/5a81a3c0dd93823a9be28704dedf2f1d122a523a/DA165DZ1AT2Z9S/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/Vertiv/simready-assets/tree/5a81a3c0dd93823a9be28704dedf2f1d122a523a/DA165DZ1AT2Z9S",
+  "tags": [
+   "openusd",
+   "simready",
+   "Vertiv/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:vertiv-da265dp3awdr16",
+  "id": "vertiv-da265dp3awdr16",
+  "name": "DA265 DP3 AWDR16",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "Vertiv/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/Vertiv/simready-assets/resolve/cd1adef6fa014a11704c484714d5241f038af182/DA265DP3AWDR16/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/Vertiv/simready-assets/tree/cd1adef6fa014a11704c484714d5241f038af182/DA265DP3AWDR16",
+  "tags": [
+   "openusd",
+   "simready",
+   "Vertiv/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:vertiv-da265hp3awdr14",
+  "id": "vertiv-da265hp3awdr14",
+  "name": "DA265 HP3 AWDR14",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "Vertiv/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/Vertiv/simready-assets/resolve/44f9388a5a88a1eaccf55ac6cd69539456853a0a/DA265HP3AWDR14/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/Vertiv/simready-assets/tree/44f9388a5a88a1eaccf55ac6cd69539456853a0a/DA265HP3AWDR14",
+  "tags": [
+   "openusd",
+   "simready",
+   "Vertiv/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:vertiv-dh400",
+  "id": "vertiv-dh400",
+  "name": "DH400",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "Vertiv/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/Vertiv/simready-assets/resolve/c16c132301435b96891e9cd82a77f26a043448ed/DH400/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/Vertiv/simready-assets/tree/c16c132301435b96891e9cd82a77f26a043448ed/DH400",
+  "tags": [
+   "openusd",
+   "simready",
+   "Vertiv/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-digitalsystem-displaypanel-wall-a01",
+  "id": "nvidia-digitalsystem-displaypanel-wall-a01",
+  "name": "Digital System display Panel wall a01",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/digitalSystem_displayPanel_wall_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/digitalSystem_displayPanel_wall_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:projectsim-dishwasher",
+  "id": "projectsim-dishwasher",
+  "name": "Dishwasher",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "projectsim/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/projectsim/simready-assets/resolve/796ea0db29472443979228e21efe0821d41d5120/dishwasher/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/projectsim/simready-assets/tree/796ea0db29472443979228e21efe0821d41d5120/dishwasher",
+  "tags": [
+   "openusd",
+   "simready",
+   "projectsim/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:style3d-ai-dishwasher-0004",
+  "id": "style3d-ai-dishwasher-0004",
+  "name": "Dishwasher 0004",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "Style3D-AI/Style3D_Household (via NVIDIA SimReady Central)",
+  "license": "CC BY-NC 2.0 (non-komersial)",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/Style3D-AI/Style3D_Household/resolve/1428a23adf5cba7176c44205f0a99d2eb0b24c3f/dishwasher_0004/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/Style3D-AI/Style3D_Household/tree/1428a23adf5cba7176c44205f0a99d2eb0b24c3f/dishwasher_0004",
+  "tags": [
+   "openusd",
+   "simready",
+   "Style3D-AI/Style3D_Household"
+  ]
+ },
+ {
+  "uid": "simready:lgelectronics-dishwasher-ldfc2423v",
+  "id": "lgelectronics-dishwasher-ldfc2423v",
+  "name": "Dishwasher ldfc2423v",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "LGElectronics/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/LGElectronics/simready-assets/resolve/1db222d77da29ce9018a07b19ddfe6b5048dd18c/dishwasher_ldfc2423v/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/LGElectronics/simready-assets/tree/1db222d77da29ce9018a07b19ddfe6b5048dd18c/dishwasher_ldfc2423v",
+  "tags": [
+   "openusd",
+   "simready",
+   "LGElectronics/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:lgelectronics-dishwasher-ldfn4542b",
+  "id": "lgelectronics-dishwasher-ldfn4542b",
+  "name": "Dishwasher ldfn4542b",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "LGElectronics/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/LGElectronics/simready-assets/resolve/692336d8655e7ea32d546aabeb89cf750381622c/dishwasher_ldfn4542b/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/LGElectronics/simready-assets/tree/692336d8655e7ea32d546aabeb89cf750381622c/dishwasher_ldfn4542b",
+  "tags": [
+   "openusd",
+   "simready",
+   "LGElectronics/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:projectsim-dishwasher-rinse-aid-bottle",
+  "id": "projectsim-dishwasher-rinse-aid-bottle",
+  "name": "Dishwasher rinse aid bottle",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "projectsim/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/projectsim/simready-assets/resolve/524b24c07d6b6de0664ed0b736d082ee9f2d4626/dishwasher_rinse_aid_bottle/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/projectsim/simready-assets/tree/524b24c07d6b6de0664ed0b736d082ee9f2d4626/dishwasher_rinse_aid_bottle",
+  "tags": [
+   "openusd",
+   "simready",
+   "projectsim/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-display-case-0a7d641b",
+  "id": "physicl-display-case-0a7d641b",
+  "name": "Display case 0a7d641b",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/display_case_0a7d641b/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/display_case_0a7d641b",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-display-case-26d3c1c0",
+  "id": "physicl-display-case-26d3c1c0",
+  "name": "Display case 26d3c1c0",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/display_case_26d3c1c0/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/display_case_26d3c1c0",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-display-case-6def2ad7",
+  "id": "physicl-display-case-6def2ad7",
+  "name": "Display case 6def2ad7",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/display_case_6def2ad7/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/display_case_6def2ad7",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-display-case-e014427b",
+  "id": "physicl-display-case-e014427b",
+  "name": "Display case e014427b",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/display_case_e014427b/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/display_case_e014427b",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-display-pedestal-08325559",
+  "id": "physicl-display-pedestal-08325559",
+  "name": "Display pedestal 08325559",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/display_pedestal_08325559/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/display_pedestal_08325559",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-display-pedestal-a6a9f513",
+  "id": "physicl-display-pedestal-a6a9f513",
+  "name": "Display pedestal a6a9f513",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/display_pedestal_a6a9f513/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/display_pedestal_a6a9f513",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-display-pedestal-b9d82a49",
+  "id": "physicl-display-pedestal-b9d82a49",
+  "name": "Display pedestal b9d82a49",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/display_pedestal_b9d82a49/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/display_pedestal_b9d82a49",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-display-pedestal-d3473a3d",
+  "id": "physicl-display-pedestal-d3473a3d",
+  "name": "Display pedestal d3473a3d",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/display_pedestal_d3473a3d/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/display_pedestal_d3473a3d",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-display-pedestal-ddca117e",
+  "id": "physicl-display-pedestal-ddca117e",
+  "name": "Display pedestal ddca117e",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/display_pedestal_ddca117e/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/display_pedestal_ddca117e",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-display-pedestal-df708688",
+  "id": "physicl-display-pedestal-df708688",
+  "name": "Display pedestal df708688",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/display_pedestal_df708688/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/display_pedestal_df708688",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-display-pedestal-ff1c8f7c",
+  "id": "physicl-display-pedestal-ff1c8f7c",
+  "name": "Display pedestal ff1c8f7c",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/display_pedestal_ff1c8f7c/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/display_pedestal_ff1c8f7c",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
  },
  {
   "uid": "chalidade:elektronik-dapur",
@@ -94,6 +1804,405 @@
   "page": "https://3d.covatom.com/#elektronik-ruang-tamu",
   "controller_class": "Furniture",
   "module": "src/furniture.js"
+ },
+ {
+  "uid": "simready:nvidia-equipment-3d-printer-a01",
+  "id": "nvidia-equipment-3d-printer-a01",
+  "name": "Equipment 3d printer a01",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/equipment_3d_printer_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/equipment_3d_printer_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-equipment-3d-printer-b01",
+  "id": "nvidia-equipment-3d-printer-b01",
+  "name": "Equipment 3d printer b01",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/equipment_3d_printer_b01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/equipment_3d_printer_b01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-equipment-airdryer-a01",
+  "id": "nvidia-equipment-airdryer-a01",
+  "name": "Equipment air Dryer a01",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/equipment_airDryer_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/equipment_airDryer_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-equipment-airdryer-b01",
+  "id": "nvidia-equipment-airdryer-b01",
+  "name": "Equipment air Dryer b01",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/equipment_airDryer_b01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/equipment_airDryer_b01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-equipment-airdryer-c01",
+  "id": "nvidia-equipment-airdryer-c01",
+  "name": "Equipment air Dryer c01",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/equipment_airDryer_c01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/equipment_airDryer_c01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-equipment-hosereel-pressurewasher-c01",
+  "id": "nvidia-equipment-hosereel-pressurewasher-c01",
+  "name": "Equipment hose Reel pressure Washer c01",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/equipment_hoseReel_pressureWasher_c01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/equipment_hoseReel_pressureWasher_c01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-equipment-hosereel-pressurewasher-d01",
+  "id": "nvidia-equipment-hosereel-pressurewasher-d01",
+  "name": "Equipment hose Reel pressure Washer d01",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/equipment_hoseReel_pressureWasher_d01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/equipment_hoseReel_pressureWasher_d01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-equipment-parts-washer-cabinet-b01",
+  "id": "nvidia-equipment-parts-washer-cabinet-b01",
+  "name": "Equipment parts washer cabinet b01",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/equipment_parts_washer_cabinet_b01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/equipment_parts_washer_cabinet_b01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-equipment-parts-washer-manual-c01",
+  "id": "nvidia-equipment-parts-washer-manual-c01",
+  "name": "Equipment parts washer manual c01",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/equipment_parts_washer_manual_c01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/equipment_parts_washer_manual_c01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-equipment-parts-washer-rotary-a01",
+  "id": "nvidia-equipment-parts-washer-rotary-a01",
+  "name": "Equipment parts washer rotary a01",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/equipment_parts_washer_rotary_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/equipment_parts_washer_rotary_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:vertiv-exls1",
+  "id": "vertiv-exls1",
+  "name": "EXLS1",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "Vertiv/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/Vertiv/simready-assets/resolve/9c99640c4144ed9d475486c7fb5a652eae08f72d/EXLS1/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/Vertiv/simready-assets/tree/9c99640c4144ed9d475486c7fb5a652eae08f72d/EXLS1",
+  "tags": [
+   "openusd",
+   "simready",
+   "Vertiv/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:vertiv-exls1-1",
+  "id": "vertiv-exls1-1",
+  "name": "EXLS1 1",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "Vertiv/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/Vertiv/simready-assets/resolve/c3f19337af00b0a01a146e7dd18247ccb6a2b022/EXLS1_1/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/Vertiv/simready-assets/tree/c3f19337af00b0a01a146e7dd18247ccb6a2b022/EXLS1_1",
+  "tags": [
+   "openusd",
+   "simready",
+   "Vertiv/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-eyewear-display-tray-56e47a11",
+  "id": "physicl-eyewear-display-tray-56e47a11",
+  "name": "Eyewear display tray 56e47a11",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/eyewear_display_tray_56e47a11/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/eyewear_display_tray_56e47a11",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-eyewear-display-tray-b3be2251",
+  "id": "physicl-eyewear-display-tray-b3be2251",
+  "name": "Eyewear display tray b3be2251",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/eyewear_display_tray_b3be2251/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/eyewear_display_tray_b3be2251",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-facilityequipment-beveragefridge-display-a01",
+  "id": "nvidia-facilityequipment-beveragefridge-display-a01",
+  "name": "Facility Equipment beverage Fridge display a01",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/facilityEquipment_beverageFridge_display_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/facilityEquipment_beverageFridge_display_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:vertiv-ff3135",
+  "id": "vertiv-ff3135",
+  "name": "FF3135",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "Vertiv/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/Vertiv/simready-assets/resolve/d5e7fb50c36aa3a383f30825456af620f7a006c0/FF3135/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/Vertiv/simready-assets/tree/d5e7fb50c36aa3a383f30825456af620f7a006c0/FF3135",
+  "tags": [
+   "openusd",
+   "simready",
+   "Vertiv/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:style3d-ai-floor-washer-0046",
+  "id": "style3d-ai-floor-washer-0046",
+  "name": "Floor washer 0046",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "Style3D-AI/Style3D_Household (via NVIDIA SimReady Central)",
+  "license": "CC BY-NC 2.0 (non-komersial)",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/Style3D-AI/Style3D_Household/resolve/1428a23adf5cba7176c44205f0a99d2eb0b24c3f/floor_washer_0046/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/Style3D-AI/Style3D_Household/tree/1428a23adf5cba7176c44205f0a99d2eb0b24c3f/floor_washer_0046",
+  "tags": [
+   "openusd",
+   "simready",
+   "Style3D-AI/Style3D_Household"
+  ]
+ },
+ {
+  "uid": "simready:projectsim-folding-laundry-hamper",
+  "id": "projectsim-folding-laundry-hamper",
+  "name": "Folding laundry hamper",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "projectsim/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/projectsim/simready-assets/resolve/c980bea3bef5d0bb1afbf5cf5583b56504d5fb84/folding_laundry_hamper/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/projectsim/simready-assets/tree/c980bea3bef5d0bb1afbf5cf5583b56504d5fb84/folding_laundry_hamper",
+  "tags": [
+   "openusd",
+   "simready",
+   "projectsim/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:forgecad-front-load-washer",
+  "id": "forgecad-front-load-washer",
+  "name": "Front load washer",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "ForgeCAD/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/ForgeCAD/simready-assets/resolve/0573053fa2c9174ca2a4678a462ec4dfd3035d59/front_load_washer/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/ForgeCAD/simready-assets/tree/0573053fa2c9174ca2a4678a462ec4dfd3035d59/front_load_washer",
+  "tags": [
+   "openusd",
+   "simready",
+   "ForgeCAD/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-gb300",
+  "id": "nvidia-gb300",
+  "name": "GB300",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-dsx (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-dsx/resolve/0a9e9ddd94d1bb6936588d2a4f7ee49b92ada794/GB300/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-dsx/tree/0a9e9ddd94d1bb6936588d2a4f7ee49b92ada794/GB300",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-dsx"
+  ]
+ },
+ {
+  "uid": "simready:rigyd-home-microwave",
+  "id": "rigyd-home-microwave",
+  "name": "Home microwave",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "rigyd/simready-manipulation-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/rigyd/simready-manipulation-assets/resolve/ecd01d998fc20c0f5aa10baf7b53527c1b726c69/home_microwave/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/rigyd/simready-manipulation-assets/tree/ecd01d998fc20c0f5aa10baf7b53527c1b726c69/home_microwave",
+  "tags": [
+   "openusd",
+   "simready",
+   "rigyd/simready-manipulation-assets"
+  ]
  },
  {
   "uid": "chalidade:kipas-angin",
@@ -160,6 +2269,367 @@
   "module": "src/furniture.js"
  },
  {
+  "uid": "simready:lgelectronics-laptop-16z90tl",
+  "id": "lgelectronics-laptop-16z90tl",
+  "name": "Laptop 16z90tl",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "LGElectronics/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/LGElectronics/simready-assets/resolve/8dc3f53f26e87fc1813e71c783511df8805b8b93/laptop_16z90tl/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/LGElectronics/simready-assets/tree/8dc3f53f26e87fc1813e71c783511df8805b8b93/laptop_16z90tl",
+  "tags": [
+   "openusd",
+   "simready",
+   "LGElectronics/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:projectsim-laptop-computer",
+  "id": "projectsim-laptop-computer",
+  "name": "Laptop computer",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "projectsim/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/projectsim/simready-assets/resolve/00df61f5cd6c5b7430307506983c694006dd3400/laptop_computer/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/projectsim/simready-assets/tree/00df61f5cd6c5b7430307506983c694006dd3400/laptop_computer",
+  "tags": [
+   "openusd",
+   "simready",
+   "projectsim/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:projectsim-laundry-detergent",
+  "id": "projectsim-laundry-detergent",
+  "name": "Laundry detergent",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "projectsim/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/projectsim/simready-assets/resolve/baff84529b008ef3465296edf25b73b155a3dd20/laundry_detergent/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/projectsim/simready-assets/tree/baff84529b008ef3465296edf25b73b155a3dd20/laundry_detergent",
+  "tags": [
+   "openusd",
+   "simready",
+   "projectsim/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:lgelectronics-laundry-dlex4000b",
+  "id": "lgelectronics-laundry-dlex4000b",
+  "name": "Laundry dlex4000b",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "LGElectronics/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/LGElectronics/simready-assets/resolve/2cbb6e9d9502f44fca566a656a267c4e63a853cd/laundry_dlex4000b/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/LGElectronics/simready-assets/tree/2cbb6e9d9502f44fca566a656a267c4e63a853cd/laundry_dlex4000b",
+  "tags": [
+   "openusd",
+   "simready",
+   "LGElectronics/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:projectsim-laundry-stain-remover-bottle",
+  "id": "projectsim-laundry-stain-remover-bottle",
+  "name": "Laundry stain remover bottle",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "projectsim/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/projectsim/simready-assets/resolve/f4cdc0d052e871ef66d8660426737521a011e260/laundry_stain_remover_bottle/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/projectsim/simready-assets/tree/f4cdc0d052e871ef66d8660426737521a011e260/laundry_stain_remover_bottle",
+  "tags": [
+   "openusd",
+   "simready",
+   "projectsim/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:lgelectronics-laundry-wke100hwa",
+  "id": "lgelectronics-laundry-wke100hwa",
+  "name": "Laundry wke100hwa",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "LGElectronics/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/LGElectronics/simready-assets/resolve/d4aa2031f7b9362ac409ba0d9b1a41afdea66eb5/laundry_wke100hwa/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/LGElectronics/simready-assets/tree/d4aa2031f7b9362ac409ba0d9b1a41afdea66eb5/laundry_wke100hwa",
+  "tags": [
+   "openusd",
+   "simready",
+   "LGElectronics/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:lgelectronics-laundry-wm4000hwa",
+  "id": "lgelectronics-laundry-wm4000hwa",
+  "name": "Laundry wm4000hwa",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "LGElectronics/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/LGElectronics/simready-assets/resolve/4e462ef73aaaac32cc9d057b31a395765fa4c88c/laundry_wm4000hwa/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/LGElectronics/simready-assets/tree/4e462ef73aaaac32cc9d057b31a395765fa4c88c/laundry_wm4000hwa",
+  "tags": [
+   "openusd",
+   "simready",
+   "LGElectronics/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:lgelectronics-laundry-wm9900hba",
+  "id": "lgelectronics-laundry-wm9900hba",
+  "name": "Laundry wm9900hba",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "LGElectronics/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/LGElectronics/simready-assets/resolve/6430f31a207e123968695bd72a8ec8c8d8f36227/laundry_wm9900hba/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/LGElectronics/simready-assets/tree/6430f31a207e123968695bd72a8ec8c8d8f36227/laundry_wm9900hba",
+  "tags": [
+   "openusd",
+   "simready",
+   "LGElectronics/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:lgelectronics-laundry-wt8400cb",
+  "id": "lgelectronics-laundry-wt8400cb",
+  "name": "Laundry wt8400cb",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "LGElectronics/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/LGElectronics/simready-assets/resolve/34d7dbd6f619f343c00ce589957120240be6d34d/laundry_wt8400cb/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/LGElectronics/simready-assets/tree/34d7dbd6f619f343c00ce589957120240be6d34d/laundry_wt8400cb",
+  "tags": [
+   "openusd",
+   "simready",
+   "LGElectronics/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:lgelectronics-lg-cdu-ldu060",
+  "id": "lgelectronics-lg-cdu-ldu060",
+  "name": "LG CDU LDU060",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "LGElectronics/simready-dsx (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/LGElectronics/simready-dsx/resolve/dddcab213b694ddb0818f68f2a5446398c8f1e98/LG_CDU_LDU060/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/LGElectronics/simready-dsx/tree/dddcab213b694ddb0818f68f2a5446398c8f1e98/LG_CDU_LDU060",
+  "tags": [
+   "openusd",
+   "simready",
+   "LGElectronics/simready-dsx"
+  ]
+ },
+ {
+  "uid": "simready:lgelectronics-lg-cdu-ldu100",
+  "id": "lgelectronics-lg-cdu-ldu100",
+  "name": "LG CDU LDU100",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "LGElectronics/simready-dsx (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/LGElectronics/simready-dsx/resolve/dddcab213b694ddb0818f68f2a5446398c8f1e98/LG_CDU_LDU100/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/LGElectronics/simready-dsx/tree/dddcab213b694ddb0818f68f2a5446398c8f1e98/LG_CDU_LDU100",
+  "tags": [
+   "openusd",
+   "simready",
+   "LGElectronics/simready-dsx"
+  ]
+ },
+ {
+  "uid": "simready:lgelectronics-lg-cdu-ldu250",
+  "id": "lgelectronics-lg-cdu-ldu250",
+  "name": "LG CDU LDU250",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "LGElectronics/simready-dsx (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/LGElectronics/simready-dsx/resolve/6ac0370da534ddabab86fa8273642c7b9645347b/LG_CDU_LDU250/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/LGElectronics/simready-dsx/tree/6ac0370da534ddabab86fa8273642c7b9645347b/LG_CDU_LDU250",
+  "tags": [
+   "openusd",
+   "simready",
+   "LGElectronics/simready-dsx"
+  ]
+ },
+ {
+  "uid": "simready:lgelectronics-lg-cdu-ldu400",
+  "id": "lgelectronics-lg-cdu-ldu400",
+  "name": "LG CDU LDU400",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "LGElectronics/simready-dsx (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/LGElectronics/simready-dsx/resolve/dddcab213b694ddb0818f68f2a5446398c8f1e98/LG_CDU_LDU400/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/LGElectronics/simready-dsx/tree/dddcab213b694ddb0818f68f2a5446398c8f1e98/LG_CDU_LDU400",
+  "tags": [
+   "openusd",
+   "simready",
+   "LGElectronics/simready-dsx"
+  ]
+ },
+ {
+  "uid": "simready:vertiv-lvz230",
+  "id": "vertiv-lvz230",
+  "name": "LVZ230",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "Vertiv/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/Vertiv/simready-assets/resolve/a275a4fbbf812be9184d8963bafc765efd92757b/LVZ230/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/Vertiv/simready-assets/tree/a275a4fbbf812be9184d8963bafc765efd92757b/LVZ230",
+  "tags": [
+   "openusd",
+   "simready",
+   "Vertiv/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:vertiv-mcl220e4ads1ph",
+  "id": "vertiv-mcl220e4ads1ph",
+  "name": "MCL220 E4 ADS1 PH",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "Vertiv/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/Vertiv/simready-assets/resolve/36f06131c9acb7693d33f96b54976e95afe27b4d/MCL220E4ADS1PH/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/Vertiv/simready-assets/tree/36f06131c9acb7693d33f96b54976e95afe27b4d/MCL220E4ADS1PH",
+  "tags": [
+   "openusd",
+   "simready",
+   "Vertiv/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:vertiv-mcv330-12fan",
+  "id": "vertiv-mcv330-12fan",
+  "name": "MCV330 12 FAN",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "Vertiv/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/Vertiv/simready-assets/resolve/d5f975dc9b64447166ca99997553450792191230/MCV330_12FAN/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/Vertiv/simready-assets/tree/d5f975dc9b64447166ca99997553450792191230/MCV330_12FAN",
+  "tags": [
+   "openusd",
+   "simready",
+   "Vertiv/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:vertiv-mcv330-6fan",
+  "id": "vertiv-mcv330-6fan",
+  "name": "MCV330 6 FAN",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "Vertiv/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/Vertiv/simready-assets/resolve/56936d47a1ad77aa3bc46cf5e6063ab847816a70/MCV330_6FAN/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/Vertiv/simready-assets/tree/56936d47a1ad77aa3bc46cf5e6063ab847816a70/MCV330_6FAN",
+  "tags": [
+   "openusd",
+   "simready",
+   "Vertiv/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:vertiv-mcv430-12fan-conf",
+  "id": "vertiv-mcv430-12fan-conf",
+  "name": "MCV430 12 FAN CONF",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "Vertiv/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/Vertiv/simready-assets/resolve/0f0de4f3ff1e4f51459a0df32976b99d5c235383/MCV430_12FAN_CONF/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/Vertiv/simready-assets/tree/0f0de4f3ff1e4f51459a0df32976b99d5c235383/MCV430_12FAN_CONF",
+  "tags": [
+   "openusd",
+   "simready",
+   "Vertiv/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:vertiv-mcv430-6fan",
+  "id": "vertiv-mcv430-6fan",
+  "name": "MCV430 6 FAN",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "Vertiv/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/Vertiv/simready-assets/resolve/0b890f3aadea3758371ae29d8a369a41b1725e6b/MCV430_6FAN/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/Vertiv/simready-assets/tree/0b890f3aadea3758371ae29d8a369a41b1725e6b/MCV430_6FAN",
+  "tags": [
+   "openusd",
+   "simready",
+   "Vertiv/simready-assets"
+  ]
+ },
+ {
   "uid": "chalidade:meja-televisi",
   "id": "meja-televisi",
   "name": "Meja dan bufet televisi",
@@ -192,6 +2662,576 @@
   "module": "src/furniture.js"
  },
  {
+  "uid": "simready:style3d-ai-microwave-0037",
+  "id": "style3d-ai-microwave-0037",
+  "name": "Microwave 0037",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "Style3D-AI/Style3D_Household (via NVIDIA SimReady Central)",
+  "license": "CC BY-NC 2.0 (non-komersial)",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/Style3D-AI/Style3D_Household/resolve/1428a23adf5cba7176c44205f0a99d2eb0b24c3f/microwave_0037/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/Style3D-AI/Style3D_Household/tree/1428a23adf5cba7176c44205f0a99d2eb0b24c3f/microwave_0037",
+  "tags": [
+   "openusd",
+   "simready",
+   "Style3D-AI/Style3D_Household"
+  ]
+ },
+ {
+  "uid": "simready:forgecad-microwave-oven",
+  "id": "forgecad-microwave-oven",
+  "name": "Microwave oven",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "ForgeCAD/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/ForgeCAD/simready-assets/resolve/0573053fa2c9174ca2a4678a462ec4dfd3035d59/microwave_oven/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/ForgeCAD/simready-assets/tree/0573053fa2c9174ca2a4678a462ec4dfd3035d59/microwave_oven",
+  "tags": [
+   "openusd",
+   "simready",
+   "ForgeCAD/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:projectsim-microwave-oven",
+  "id": "projectsim-microwave-oven",
+  "name": "Microwave oven",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "projectsim/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/projectsim/simready-assets/resolve/d5ea43bdf69e64cf4cce5d82d31d5bd9814cfa35/microwave_oven/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/projectsim/simready-assets/tree/d5ea43bdf69e64cf4cce5d82d31d5bd9814cfa35/microwave_oven",
+  "tags": [
+   "openusd",
+   "simready",
+   "projectsim/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-misc-printerpaper-a01",
+  "id": "nvidia-misc-printerpaper-a01",
+  "name": "Misc printer Paper a01",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/misc_printerPaper_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/misc_printerPaper_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-misc-printerpaper-a02",
+  "id": "nvidia-misc-printerpaper-a02",
+  "name": "Misc printer Paper a02",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/misc_printerPaper_a02/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/misc_printerPaper_a02",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-misc-speaker-a01",
+  "id": "nvidia-misc-speaker-a01",
+  "name": "Misc speaker a01",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/21b045a878e13d4ca922f0f8ebc2ff1e84bb06d4/misc_speaker_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/21b045a878e13d4ca922f0f8ebc2ff1e84bb06d4/misc_speaker_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:lgelectronics-monitor-27gx790a",
+  "id": "lgelectronics-monitor-27gx790a",
+  "name": "Monitor 27gx790a",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "LGElectronics/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/LGElectronics/simready-assets/resolve/e965976d90f025237ad9ea8881f5f82755f26d9d/monitor_27gx790a/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/LGElectronics/simready-assets/tree/e965976d90f025237ad9ea8881f5f82755f26d9d/monitor_27gx790a",
+  "tags": [
+   "openusd",
+   "simready",
+   "LGElectronics/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:lgelectronics-monitor-45gx950a",
+  "id": "lgelectronics-monitor-45gx950a",
+  "name": "Monitor 45gx950a",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "LGElectronics/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/LGElectronics/simready-assets/resolve/f2abed28ffb6dcab65ad68b7c27606fbf1f7b329/monitor_45gx950a/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/LGElectronics/simready-assets/tree/f2abed28ffb6dcab65ad68b7c27606fbf1f7b329/monitor_45gx950a",
+  "tags": [
+   "openusd",
+   "simready",
+   "LGElectronics/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-monitor-c01",
+  "id": "nvidia-monitor-c01",
+  "name": "Monitor c01",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/monitor_c01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/monitor_c01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-monitor-c02",
+  "id": "nvidia-monitor-c02",
+  "name": "Monitor c02",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/monitor_c02/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/monitor_c02",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-monitor-c03",
+  "id": "nvidia-monitor-c03",
+  "name": "Monitor c03",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/monitor_c03/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/monitor_c03",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:vertiv-nvd-rpp-1200-480-xt210-fa",
+  "id": "vertiv-nvd-rpp-1200-480-xt210-fa",
+  "name": "NVD RPP 1200 480 XT210 FA",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "Vertiv/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/Vertiv/simready-assets/resolve/cda3a0d4792fc88ea537b4f70582b8814ce49328/NVD_RPP_1200_480_XT210_FA/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/Vertiv/simready-assets/tree/cda3a0d4792fc88ea537b4f70582b8814ce49328/NVD_RPP_1200_480_XT210_FA",
+  "tags": [
+   "openusd",
+   "simready",
+   "Vertiv/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:vertiv-pfa755exb2ac3341nn2nns002",
+  "id": "vertiv-pfa755exb2ac3341nn2nns002",
+  "name": "PFA755 EXB2 AC3341 NN2 NNS002",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "Vertiv/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/Vertiv/simready-assets/resolve/7efa275d4adb7e49851f48ade911579f23ef3eee/PFA755EXB2AC3341NN2NNS002/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/Vertiv/simready-assets/tree/7efa275d4adb7e49851f48ade911579f23ef3eee/PFA755EXB2AC3341NN2NNS002",
+  "tags": [
+   "openusd",
+   "simready",
+   "Vertiv/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:vertiv-pfa755exb2ec3341nn2nns001",
+  "id": "vertiv-pfa755exb2ec3341nn2nns001",
+  "name": "PFA755 EXB2 EC3341 NN2 NNS001",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "Vertiv/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/Vertiv/simready-assets/resolve/b1023a88e0798d3cf129c7ff8420cf34ba6fbb7b/PFA755EXB2EC3341NN2NNS001/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/Vertiv/simready-assets/tree/b1023a88e0798d3cf129c7ff8420cf34ba6fbb7b/PFA755EXB2EC3341NN2NNS001",
+  "tags": [
+   "openusd",
+   "simready",
+   "Vertiv/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:vertiv-powerups-9000-415v-1250kva",
+  "id": "vertiv-powerups-9000-415v-1250kva",
+  "name": "Power UPS 9000 415 V 1250 KVA",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "Vertiv/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/Vertiv/simready-assets/resolve/9c4312e3c8a21b7f92b186bdf396d12b98655fcf/PowerUPS_9000_415V_1250KVA/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/Vertiv/simready-assets/tree/9c4312e3c8a21b7f92b186bdf396d12b98655fcf/PowerUPS_9000_415V_1250KVA",
+  "tags": [
+   "openusd",
+   "simready",
+   "Vertiv/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:vertiv-powerups-9000-480v-1250kva",
+  "id": "vertiv-powerups-9000-480v-1250kva",
+  "name": "Power UPS 9000 480 V 1250 KVA",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "Vertiv/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/Vertiv/simready-assets/resolve/dd4461018360814bff49fa38463f35ee5573d123/PowerUPS_9000_480V_1250KVA/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/Vertiv/simready-assets/tree/dd4461018360814bff49fa38463f35ee5573d123/PowerUPS_9000_480V_1250KVA",
+  "tags": [
+   "openusd",
+   "simready",
+   "Vertiv/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:vertiv-ppc-500kva",
+  "id": "vertiv-ppc-500kva",
+  "name": "PPC 500 KVA",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "Vertiv/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/Vertiv/simready-assets/resolve/8448bb52cf6d3d273b494ae6a53cbd897b678d5b/PPC_500KVA/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/Vertiv/simready-assets/tree/8448bb52cf6d3d273b494ae6a53cbd897b678d5b/PPC_500KVA",
+  "tags": [
+   "openusd",
+   "simready",
+   "Vertiv/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:vertiv-pr200za6dd30000",
+  "id": "vertiv-pr200za6dd30000",
+  "name": "PR200 ZA6 DD30000",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "Vertiv/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/Vertiv/simready-assets/resolve/2ff31eda8383828a4bd94c3b1e16c1240b21d09c/PR200ZA6DD30000/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/Vertiv/simready-assets/tree/2ff31eda8383828a4bd94c3b1e16c1240b21d09c/PR200ZA6DD30000",
+  "tags": [
+   "openusd",
+   "simready",
+   "Vertiv/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-product-display-rack-3447d85d",
+  "id": "physicl-product-display-rack-3447d85d",
+  "name": "Product display rack 3447d85d",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/product_display_rack_3447d85d/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/product_display_rack_3447d85d",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:forgecad-refrigerator",
+  "id": "forgecad-refrigerator",
+  "name": "Refrigerator",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "ForgeCAD/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/ForgeCAD/simready-assets/resolve/0573053fa2c9174ca2a4678a462ec4dfd3035d59/refrigerator/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/ForgeCAD/simready-assets/tree/0573053fa2c9174ca2a4678a462ec4dfd3035d59/refrigerator",
+  "tags": [
+   "openusd",
+   "simready",
+   "ForgeCAD/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:style3d-ai-refrigerator-0004",
+  "id": "style3d-ai-refrigerator-0004",
+  "name": "Refrigerator 0004",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "Style3D-AI/Style3D_Household (via NVIDIA SimReady Central)",
+  "license": "CC BY-NC 2.0 (non-komersial)",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/Style3D-AI/Style3D_Household/resolve/1428a23adf5cba7176c44205f0a99d2eb0b24c3f/refrigerator_0004/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/Style3D-AI/Style3D_Household/tree/1428a23adf5cba7176c44205f0a99d2eb0b24c3f/refrigerator_0004",
+  "tags": [
+   "openusd",
+   "simready",
+   "Style3D-AI/Style3D_Household"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-refrigerator-a01",
+  "id": "nvidia-refrigerator-a01",
+  "name": "Refrigerator a01",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/refrigerator_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/refrigerator_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-refrigerator-b01",
+  "id": "nvidia-refrigerator-b01",
+  "name": "Refrigerator b01",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/refrigerator_b01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/refrigerator_b01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-refrigerator-c01",
+  "id": "nvidia-refrigerator-c01",
+  "name": "Refrigerator c01",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/refrigerator_c01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/refrigerator_c01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-refrigerator-d01",
+  "id": "nvidia-refrigerator-d01",
+  "name": "Refrigerator d01",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/refrigerator_d01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/refrigerator_d01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-refrigerator-e01",
+  "id": "nvidia-refrigerator-e01",
+  "name": "Refrigerator e01",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/refrigerator_e01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/refrigerator_e01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-refrigerator-f01",
+  "id": "nvidia-refrigerator-f01",
+  "name": "Refrigerator f01",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/refrigerator_f01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/refrigerator_f01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:lgelectronics-refrigerator-lf24z6330s",
+  "id": "lgelectronics-refrigerator-lf24z6330s",
+  "name": "Refrigerator lf24z6330s",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "LGElectronics/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/LGElectronics/simready-assets/resolve/96684f4c9c6205aef8f53abc9a09ce0f49234507/refrigerator_lf24z6330s/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/LGElectronics/simready-assets/tree/96684f4c9c6205aef8f53abc9a09ce0f49234507/refrigerator_lf24z6330s",
+  "tags": [
+   "openusd",
+   "simready",
+   "LGElectronics/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:lgelectronics-refrigerator-lf31s6360s",
+  "id": "lgelectronics-refrigerator-lf31s6360s",
+  "name": "Refrigerator lf31s6360s",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "LGElectronics/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/LGElectronics/simready-assets/resolve/862606e7ed3a98543ed5512d88de920dd4ec2faa/refrigerator_lf31s6360s/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/LGElectronics/simready-assets/tree/862606e7ed3a98543ed5512d88de920dd4ec2faa/refrigerator_lf31s6360s",
+  "tags": [
+   "openusd",
+   "simready",
+   "LGElectronics/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:lgelectronics-refrigerator-lrfs28xbs",
+  "id": "lgelectronics-refrigerator-lrfs28xbs",
+  "name": "Refrigerator lrfs28xbs",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "LGElectronics/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/LGElectronics/simready-assets/resolve/c071e517c96ef837b3bdd1c2399bfa32d9bdbd18/refrigerator_lrfs28xbs/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/LGElectronics/simready-assets/tree/c071e517c96ef837b3bdd1c2399bfa32d9bdbd18/refrigerator_lrfs28xbs",
+  "tags": [
+   "openusd",
+   "simready",
+   "LGElectronics/simready-assets"
+  ]
+ },
+ {
   "uid": "chalidade:remote-ac",
   "id": "remote-ac",
   "name": "Remote AC",
@@ -206,6 +3246,25 @@
   "page": "https://3d.covatom.com/#remote-ac",
   "controller_class": "Furniture",
   "module": "src/furniture.js"
+ },
+ {
+  "uid": "simready:projectsim-retail-display-stand",
+  "id": "projectsim-retail-display-stand",
+  "name": "Retail display stand",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "projectsim/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/projectsim/simready-assets/resolve/1f00018ba757e30c9de00af94f10a1c32db74387/retail_display_stand/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/projectsim/simready-assets/tree/1f00018ba757e30c9de00af94f10a1c32db74387/retail_display_stand",
+  "tags": [
+   "openusd",
+   "simready",
+   "projectsim/simready-assets"
+  ]
  },
  {
   "uid": "chalidade:rice-cooker",
@@ -224,6 +3283,215 @@
   "module": "src/furniture.js"
  },
  {
+  "uid": "simready:vertiv-rts03-atb20003acf1-rptcs03",
+  "id": "vertiv-rts03-atb20003acf1-rptcs03",
+  "name": "RTS03 ATB20003 ACF1 RPTCS03",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "Vertiv/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/Vertiv/simready-assets/resolve/14f7e236e08a60508ed646081b66fd79d6af9662/RTS03_ATB20003ACF1_RPTCS03/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/Vertiv/simready-assets/tree/14f7e236e08a60508ed646081b66fd79d6af9662/RTS03_ATB20003ACF1_RPTCS03",
+  "tags": [
+   "openusd",
+   "simready",
+   "Vertiv/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:vertiv-rts03-mta12003bcf1-rel",
+  "id": "vertiv-rts03-mta12003bcf1-rel",
+  "name": "RTS03 MTA12003 BCF1 REL",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "Vertiv/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/Vertiv/simready-assets/resolve/c33f1779a002eaa549b27aa0841c89a9962f6b52/RTS03_MTA12003BCF1_REL/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/Vertiv/simready-assets/tree/c33f1779a002eaa549b27aa0841c89a9962f6b52/RTS03_MTA12003BCF1_REL",
+  "tags": [
+   "openusd",
+   "simready",
+   "Vertiv/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:rigyd-server-drive-carrier",
+  "id": "rigyd-server-drive-carrier",
+  "name": "Server drive carrier",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "rigyd/simready-manipulation-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/rigyd/simready-manipulation-assets/resolve/ecd01d998fc20c0f5aa10baf7b53527c1b726c69/server_drive_carrier/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/rigyd/simready-manipulation-assets/tree/ecd01d998fc20c0f5aa10baf7b53527c1b726c69/server_drive_carrier",
+  "tags": [
+   "openusd",
+   "simready",
+   "rigyd/simready-manipulation-assets"
+  ]
+ },
+ {
+  "uid": "simready:rigyd-server-pcie-riser",
+  "id": "rigyd-server-pcie-riser",
+  "name": "Server pcie riser",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "rigyd/simready-manipulation-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/rigyd/simready-manipulation-assets/resolve/ecd01d998fc20c0f5aa10baf7b53527c1b726c69/server_pcie_riser/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/rigyd/simready-manipulation-assets/tree/ecd01d998fc20c0f5aa10baf7b53527c1b726c69/server_pcie_riser",
+  "tags": [
+   "openusd",
+   "simready",
+   "rigyd/simready-manipulation-assets"
+  ]
+ },
+ {
+  "uid": "simready:rigyd-server-pdu-c13",
+  "id": "rigyd-server-pdu-c13",
+  "name": "Server pdu c13",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "rigyd/simready-manipulation-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/rigyd/simready-manipulation-assets/resolve/ecd01d998fc20c0f5aa10baf7b53527c1b726c69/server_pdu_c13/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/rigyd/simready-manipulation-assets/tree/ecd01d998fc20c0f5aa10baf7b53527c1b726c69/server_pdu_c13",
+  "tags": [
+   "openusd",
+   "simready",
+   "rigyd/simready-manipulation-assets"
+  ]
+ },
+ {
+  "uid": "simready:rigyd-server-psu-module",
+  "id": "rigyd-server-psu-module",
+  "name": "Server psu module",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "rigyd/simready-manipulation-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/rigyd/simready-manipulation-assets/resolve/ecd01d998fc20c0f5aa10baf7b53527c1b726c69/server_psu_module/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/rigyd/simready-manipulation-assets/tree/ecd01d998fc20c0f5aa10baf7b53527c1b726c69/server_psu_module",
+  "tags": [
+   "openusd",
+   "simready",
+   "rigyd/simready-manipulation-assets"
+  ]
+ },
+ {
+  "uid": "simready:rigyd-server-server-1u",
+  "id": "rigyd-server-server-1u",
+  "name": "Server server 1u",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "rigyd/simready-manipulation-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/rigyd/simready-manipulation-assets/resolve/ecd01d998fc20c0f5aa10baf7b53527c1b726c69/server_server_1u/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/rigyd/simready-manipulation-assets/tree/ecd01d998fc20c0f5aa10baf7b53527c1b726c69/server_server_1u",
+  "tags": [
+   "openusd",
+   "simready",
+   "rigyd/simready-manipulation-assets"
+  ]
+ },
+ {
+  "uid": "simready:rigyd-server-server-2u-v2",
+  "id": "rigyd-server-server-2u-v2",
+  "name": "Server server 2u v2",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "rigyd/simready-manipulation-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/rigyd/simready-manipulation-assets/resolve/ecd01d998fc20c0f5aa10baf7b53527c1b726c69/server_server_2u_v2/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/rigyd/simready-manipulation-assets/tree/ecd01d998fc20c0f5aa10baf7b53527c1b726c69/server_server_2u_v2",
+  "tags": [
+   "openusd",
+   "simready",
+   "rigyd/simready-manipulation-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-servicetool-camera-inspection-a01",
+  "id": "nvidia-servicetool-camera-inspection-a01",
+  "name": "Service Tool camera inspection a01",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/serviceTool_camera_inspection_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/serviceTool_camera_inspection_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-servicetool-camera-inspectionkit-a01",
+  "id": "nvidia-servicetool-camera-inspectionkit-a01",
+  "name": "Service Tool camera inspection Kit a01",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/serviceTool_camera_inspectionKit_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/serviceTool_camera_inspectionKit_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-sheet-mask-display-rack-e5d1a0a9",
+  "id": "physicl-sheet-mask-display-rack-e5d1a0a9",
+  "name": "Sheet mask display rack e5d1a0a9",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/sheet_mask_display_rack_e5d1a0a9/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/sheet_mask_display_rack_e5d1a0a9",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
   "uid": "chalidade:televisi",
   "id": "televisi",
   "name": "Televisi lama dan baru",
@@ -238,5 +3506,632 @@
   "page": "https://3d.covatom.com/#televisi",
   "controller_class": "Furniture",
   "module": "src/furniture.js"
+ },
+ {
+  "uid": "simready:vertiv-tf30aae11ng1sda",
+  "id": "vertiv-tf30aae11ng1sda",
+  "name": "TF30 AAE11 NG1 SDA",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "Vertiv/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/Vertiv/simready-assets/resolve/ab84b150b02111b2598a5dbdb5de16f01bfe7ab1/TF30AAE11NG1SDA/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/Vertiv/simready-assets/tree/ab84b150b02111b2598a5dbdb5de16f01bfe7ab1/TF30AAE11NG1SDA",
+  "tags": [
+   "openusd",
+   "simready",
+   "Vertiv/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:allsides-thermal-printer-ht88vdrdrz",
+  "id": "allsides-thermal-printer-ht88vdrdrz",
+  "name": "Thermal printer HT88 VDRDRZ",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "ALLSIDES/simready-scanned-objects (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/ALLSIDES/simready-scanned-objects/resolve/c4ef426ac6a470a40944f674ee11215c64428a02/thermal_printer_HT88VDRDRZ/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/ALLSIDES/simready-scanned-objects/tree/c4ef426ac6a470a40944f674ee11215c64428a02/thermal_printer_HT88VDRDRZ",
+  "tags": [
+   "openusd",
+   "simready",
+   "ALLSIDES/simready-scanned-objects"
+  ]
+ },
+ {
+  "uid": "simready:physicl-tiered-display-pedestal-7f469aa1",
+  "id": "physicl-tiered-display-pedestal-7f469aa1",
+  "name": "Tiered display pedestal 7f469aa1",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/tiered_display_pedestal_7f469aa1/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/tiered_display_pedestal_7f469aa1",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-tiered-display-pedestal-c1da8ad0",
+  "id": "physicl-tiered-display-pedestal-c1da8ad0",
+  "name": "Tiered display pedestal c1da8ad0",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/tiered_display_pedestal_c1da8ad0/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/tiered_display_pedestal_c1da8ad0",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-tiered-display-pedestal-d62e5a10",
+  "id": "physicl-tiered-display-pedestal-d62e5a10",
+  "name": "Tiered display pedestal d62e5a10",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/tiered_display_pedestal_d62e5a10/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/tiered_display_pedestal_d62e5a10",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-tiered-display-pedestal-d7d9bba5",
+  "id": "physicl-tiered-display-pedestal-d7d9bba5",
+  "name": "Tiered display pedestal d7d9bba5",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/tiered_display_pedestal_d7d9bba5/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/tiered_display_pedestal_d7d9bba5",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-tiered-display-pedestal-eb9f2fee",
+  "id": "physicl-tiered-display-pedestal-eb9f2fee",
+  "name": "Tiered display pedestal eb9f2fee",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/tiered_display_pedestal_eb9f2fee/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/tiered_display_pedestal_eb9f2fee",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:lgelectronics-tv-100mrgb95bu",
+  "id": "lgelectronics-tv-100mrgb95bu",
+  "name": "Tv 100mrgb95bu",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "LGElectronics/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/LGElectronics/simready-assets/resolve/69631ae2ce268627059fb0b399632e618166f786/tv_100mrgb95bu/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/LGElectronics/simready-assets/tree/69631ae2ce268627059fb0b399632e618166f786/tv_100mrgb95bu",
+  "tags": [
+   "openusd",
+   "simready",
+   "LGElectronics/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:lgelectronics-tv-oled77g6wua",
+  "id": "lgelectronics-tv-oled77g6wua",
+  "name": "Tv oled77g6wua",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "LGElectronics/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/LGElectronics/simready-assets/resolve/528532c52b7adc2fef1cf7626bad7953791153a1/tv_oled77g6wua/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/LGElectronics/simready-assets/tree/528532c52b7adc2fef1cf7626bad7953791153a1/tv_oled77g6wua",
+  "tags": [
+   "openusd",
+   "simready",
+   "LGElectronics/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:vertiv-vr3307",
+  "id": "vertiv-vr3307",
+  "name": "VR3307",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "Vertiv/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/Vertiv/simready-assets/resolve/a124f9c9bc84c8203b52ae7026c2b18b5f92a2b3/VR3307/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/Vertiv/simready-assets/tree/a124f9c9bc84c8203b52ae7026c2b18b5f92a2b3/VR3307",
+  "tags": [
+   "openusd",
+   "simready",
+   "Vertiv/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:vertiv-vr3357",
+  "id": "vertiv-vr3357",
+  "name": "VR3357",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "Vertiv/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/Vertiv/simready-assets/resolve/38c9c1a3de37b6b00944fd57384819842b3ff0aa/VR3357/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/Vertiv/simready-assets/tree/38c9c1a3de37b6b00944fd57384819842b3ff0aa/VR3357",
+  "tags": [
+   "openusd",
+   "simready",
+   "Vertiv/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-warehouse-computer-keyboard-a01",
+  "id": "nvidia-warehouse-computer-keyboard-a01",
+  "name": "Warehouse computer keyboard a01",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/warehouse_computer_keyboard_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/warehouse_computer_keyboard_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:projectsim-washer-din125a-m14",
+  "id": "projectsim-washer-din125a-m14",
+  "name": "Washer din125a m14",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "projectsim/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/projectsim/simready-assets/resolve/88e8b69c9e1b62ec471cdb60cea1161209b88bc2/washer_din125a_m14/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/projectsim/simready-assets/tree/88e8b69c9e1b62ec471cdb60cea1161209b88bc2/washer_din125a_m14",
+  "tags": [
+   "openusd",
+   "simready",
+   "projectsim/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:projectsim-washer-din125a-m22",
+  "id": "projectsim-washer-din125a-m22",
+  "name": "Washer din125a m22",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "projectsim/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/projectsim/simready-assets/resolve/88e8b69c9e1b62ec471cdb60cea1161209b88bc2/washer_din125a_m22/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/projectsim/simready-assets/tree/88e8b69c9e1b62ec471cdb60cea1161209b88bc2/washer_din125a_m22",
+  "tags": [
+   "openusd",
+   "simready",
+   "projectsim/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:projectsim-washer-din125a-m27",
+  "id": "projectsim-washer-din125a-m27",
+  "name": "Washer din125a m27",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "projectsim/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/projectsim/simready-assets/resolve/88e8b69c9e1b62ec471cdb60cea1161209b88bc2/washer_din125a_m27/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/projectsim/simready-assets/tree/88e8b69c9e1b62ec471cdb60cea1161209b88bc2/washer_din125a_m27",
+  "tags": [
+   "openusd",
+   "simready",
+   "projectsim/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:projectsim-washer-din125a-m33",
+  "id": "projectsim-washer-din125a-m33",
+  "name": "Washer din125a m33",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "projectsim/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/projectsim/simready-assets/resolve/88e8b69c9e1b62ec471cdb60cea1161209b88bc2/washer_din125a_m33/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/projectsim/simready-assets/tree/88e8b69c9e1b62ec471cdb60cea1161209b88bc2/washer_din125a_m33",
+  "tags": [
+   "openusd",
+   "simready",
+   "projectsim/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:projectsim-washer-din125a-m39",
+  "id": "projectsim-washer-din125a-m39",
+  "name": "Washer din125a m39",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "projectsim/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/projectsim/simready-assets/resolve/88e8b69c9e1b62ec471cdb60cea1161209b88bc2/washer_din125a_m39/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/projectsim/simready-assets/tree/88e8b69c9e1b62ec471cdb60cea1161209b88bc2/washer_din125a_m39",
+  "tags": [
+   "openusd",
+   "simready",
+   "projectsim/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:projectsim-washer-din125a-m45",
+  "id": "projectsim-washer-din125a-m45",
+  "name": "Washer din125a m45",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "projectsim/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/projectsim/simready-assets/resolve/88e8b69c9e1b62ec471cdb60cea1161209b88bc2/washer_din125a_m45/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/projectsim/simready-assets/tree/88e8b69c9e1b62ec471cdb60cea1161209b88bc2/washer_din125a_m45",
+  "tags": [
+   "openusd",
+   "simready",
+   "projectsim/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:projectsim-washer-din125a-m52",
+  "id": "projectsim-washer-din125a-m52",
+  "name": "Washer din125a m52",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "projectsim/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/projectsim/simready-assets/resolve/88e8b69c9e1b62ec471cdb60cea1161209b88bc2/washer_din125a_m52/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/projectsim/simready-assets/tree/88e8b69c9e1b62ec471cdb60cea1161209b88bc2/washer_din125a_m52",
+  "tags": [
+   "openusd",
+   "simready",
+   "projectsim/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:projectsim-washer-iso7089-m10",
+  "id": "projectsim-washer-iso7089-m10",
+  "name": "Washer iso7089 m10",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "projectsim/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/projectsim/simready-assets/resolve/88e8b69c9e1b62ec471cdb60cea1161209b88bc2/washer_iso7089_m10/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/projectsim/simready-assets/tree/88e8b69c9e1b62ec471cdb60cea1161209b88bc2/washer_iso7089_m10",
+  "tags": [
+   "openusd",
+   "simready",
+   "projectsim/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:projectsim-washer-iso7089-m12",
+  "id": "projectsim-washer-iso7089-m12",
+  "name": "Washer iso7089 m12",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "projectsim/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/projectsim/simready-assets/resolve/88e8b69c9e1b62ec471cdb60cea1161209b88bc2/washer_iso7089_m12/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/projectsim/simready-assets/tree/88e8b69c9e1b62ec471cdb60cea1161209b88bc2/washer_iso7089_m12",
+  "tags": [
+   "openusd",
+   "simready",
+   "projectsim/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:projectsim-washer-iso7089-m16",
+  "id": "projectsim-washer-iso7089-m16",
+  "name": "Washer iso7089 m16",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "projectsim/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/projectsim/simready-assets/resolve/88e8b69c9e1b62ec471cdb60cea1161209b88bc2/washer_iso7089_m16/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/projectsim/simready-assets/tree/88e8b69c9e1b62ec471cdb60cea1161209b88bc2/washer_iso7089_m16",
+  "tags": [
+   "openusd",
+   "simready",
+   "projectsim/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:projectsim-washer-iso7089-m20",
+  "id": "projectsim-washer-iso7089-m20",
+  "name": "Washer iso7089 m20",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "projectsim/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/projectsim/simready-assets/resolve/88e8b69c9e1b62ec471cdb60cea1161209b88bc2/washer_iso7089_m20/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/projectsim/simready-assets/tree/88e8b69c9e1b62ec471cdb60cea1161209b88bc2/washer_iso7089_m20",
+  "tags": [
+   "openusd",
+   "simready",
+   "projectsim/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:projectsim-washer-iso7089-m24",
+  "id": "projectsim-washer-iso7089-m24",
+  "name": "Washer iso7089 m24",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "projectsim/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/projectsim/simready-assets/resolve/88e8b69c9e1b62ec471cdb60cea1161209b88bc2/washer_iso7089_m24/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/projectsim/simready-assets/tree/88e8b69c9e1b62ec471cdb60cea1161209b88bc2/washer_iso7089_m24",
+  "tags": [
+   "openusd",
+   "simready",
+   "projectsim/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:projectsim-washer-iso7089-m30",
+  "id": "projectsim-washer-iso7089-m30",
+  "name": "Washer iso7089 m30",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "projectsim/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/projectsim/simready-assets/resolve/88e8b69c9e1b62ec471cdb60cea1161209b88bc2/washer_iso7089_m30/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/projectsim/simready-assets/tree/88e8b69c9e1b62ec471cdb60cea1161209b88bc2/washer_iso7089_m30",
+  "tags": [
+   "openusd",
+   "simready",
+   "projectsim/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:projectsim-washer-iso7089-m36",
+  "id": "projectsim-washer-iso7089-m36",
+  "name": "Washer iso7089 m36",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "projectsim/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/projectsim/simready-assets/resolve/88e8b69c9e1b62ec471cdb60cea1161209b88bc2/washer_iso7089_m36/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/projectsim/simready-assets/tree/88e8b69c9e1b62ec471cdb60cea1161209b88bc2/washer_iso7089_m36",
+  "tags": [
+   "openusd",
+   "simready",
+   "projectsim/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:projectsim-washer-iso7089-m42",
+  "id": "projectsim-washer-iso7089-m42",
+  "name": "Washer iso7089 m42",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "projectsim/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/projectsim/simready-assets/resolve/88e8b69c9e1b62ec471cdb60cea1161209b88bc2/washer_iso7089_m42/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/projectsim/simready-assets/tree/88e8b69c9e1b62ec471cdb60cea1161209b88bc2/washer_iso7089_m42",
+  "tags": [
+   "openusd",
+   "simready",
+   "projectsim/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:projectsim-washer-iso7089-m48",
+  "id": "projectsim-washer-iso7089-m48",
+  "name": "Washer iso7089 m48",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "projectsim/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/projectsim/simready-assets/resolve/88e8b69c9e1b62ec471cdb60cea1161209b88bc2/washer_iso7089_m48/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/projectsim/simready-assets/tree/88e8b69c9e1b62ec471cdb60cea1161209b88bc2/washer_iso7089_m48",
+  "tags": [
+   "openusd",
+   "simready",
+   "projectsim/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:vertiv-xdm300-10058254g1",
+  "id": "vertiv-xdm300-10058254g1",
+  "name": "XDM300 10058254 G1",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "Vertiv/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/Vertiv/simready-assets/resolve/1fd00a75a686c38b67477c68a4b37b089c244942/XDM300_10058254G1/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/Vertiv/simready-assets/tree/1fd00a75a686c38b67477c68a4b37b089c244942/XDM300_10058254G1",
+  "tags": [
+   "openusd",
+   "simready",
+   "Vertiv/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:vertiv-xdu1350",
+  "id": "vertiv-xdu1350",
+  "name": "XDU1350",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "Vertiv/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/Vertiv/simready-assets/resolve/e08aa5f92da64f9ad08f0bc3495b6baf4f6a42a8/XDU1350/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/Vertiv/simready-assets/tree/e08aa5f92da64f9ad08f0bc3495b6baf4f6a42a8/XDU1350",
+  "tags": [
+   "openusd",
+   "simready",
+   "Vertiv/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:vertiv-xdu2300aa0s000f",
+  "id": "vertiv-xdu2300aa0s000f",
+  "name": "XDU2300 AA0 S000 F",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "Vertiv/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/Vertiv/simready-assets/resolve/57a5f5a066e30b1be64a59807a80fb3c92a0319a/XDU2300AA0S000F/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/Vertiv/simready-assets/tree/57a5f5a066e30b1be64a59807a80fb3c92a0319a/XDU2300AA0S000F",
+  "tags": [
+   "openusd",
+   "simready",
+   "Vertiv/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:vertiv-xdu2300-bottom",
+  "id": "vertiv-xdu2300-bottom",
+  "name": "XDU2300 Bottom",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "Vertiv/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/Vertiv/simready-assets/resolve/85e922103db178b09d9b3aae25ae51b00ba5abf3/XDU2300_Bottom/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/Vertiv/simready-assets/tree/85e922103db178b09d9b3aae25ae51b00ba5abf3/XDU2300_Bottom",
+  "tags": [
+   "openusd",
+   "simready",
+   "Vertiv/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:vertiv-xdu2300-top",
+  "id": "vertiv-xdu2300-top",
+  "name": "XDU2300 Top",
+  "category": "interior/elektronik",
+  "region": "umum",
+  "source": "simready",
+  "author": "Vertiv/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/Vertiv/simready-assets/resolve/3d05077747b7867ab998f55bfc6ac92fec41e356/XDU2300_Top/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/Vertiv/simready-assets/tree/3d05077747b7867ab998f55bfc6ac92fec41e356/XDU2300_Top",
+  "tags": [
+   "openusd",
+   "simready",
+   "Vertiv/simready-assets"
+  ]
  }
 ]

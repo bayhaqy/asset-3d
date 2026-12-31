@@ -25,6 +25,139 @@
   "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/beret_hero_{size}.glb"
  },
  {
+  "uid": "simready:nvidia-bodypart-boot-lid-a01",
+  "id": "nvidia-bodypart-boot-lid-a01",
+  "name": "Body Part boot lid a01",
+  "category": "pakaian/aksesori",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/bodyPart_boot_lid_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/bodyPart_boot_lid_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-bodypart-boot-lid-b01",
+  "id": "nvidia-bodypart-boot-lid-b01",
+  "name": "Body Part boot lid b01",
+  "category": "pakaian/aksesori",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/bodyPart_boot_lid_b01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/bodyPart_boot_lid_b01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-bodypart-boot-lid-c01",
+  "id": "nvidia-bodypart-boot-lid-c01",
+  "name": "Body Part boot lid c01",
+  "category": "pakaian/aksesori",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/bodyPart_boot_lid_c01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/bodyPart_boot_lid_c01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:projectsim-bottle-cap",
+  "id": "projectsim-bottle-cap",
+  "name": "Bottle cap",
+  "category": "pakaian/aksesori",
+  "region": "umum",
+  "source": "simready",
+  "author": "projectsim/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/projectsim/simready-assets/resolve/c980bea3bef5d0bb1afbf5cf5583b56504d5fb84/bottle_cap/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/projectsim/simready-assets/tree/c980bea3bef5d0bb1afbf5cf5583b56504d5fb84/bottle_cap",
+  "tags": [
+   "openusd",
+   "simready",
+   "projectsim/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-box-glove-a01",
+  "id": "nvidia-box-glove-a01",
+  "name": "Box glove a01",
+  "category": "pakaian/aksesori",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/box_glove_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/box_glove_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:allsides-boxing-shoe-2u1tdzce7h",
+  "id": "allsides-boxing-shoe-2u1tdzce7h",
+  "name": "Boxing shoe 2 U1 TDZCE7 H",
+  "category": "pakaian/aksesori",
+  "region": "umum",
+  "source": "simready",
+  "author": "ALLSIDES/simready-scanned-objects (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/ALLSIDES/simready-scanned-objects/resolve/eb202d908a56969765ea5849dc1e8733d5ecb744/boxing_shoe_2U1TDZCE7H/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/ALLSIDES/simready-scanned-objects/tree/eb202d908a56969765ea5849dc1e8733d5ecb744/boxing_shoe_2U1TDZCE7H",
+  "tags": [
+   "openusd",
+   "simready",
+   "ALLSIDES/simready-scanned-objects"
+  ]
+ },
+ {
+  "uid": "simready:projectsim-cardboard-shoe-box",
+  "id": "projectsim-cardboard-shoe-box",
+  "name": "Cardboard shoe box",
+  "category": "pakaian/aksesori",
+  "region": "umum",
+  "source": "simready",
+  "author": "projectsim/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/projectsim/simready-assets/resolve/4e14136a209cec66f404d190d9721c035826d512/cardboard_shoe_box/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/projectsim/simready-assets/tree/4e14136a209cec66f404d190d9721c035826d512/cardboard_shoe_box",
+  "tags": [
+   "openusd",
+   "simready",
+   "projectsim/simready-assets"
+  ]
+ },
+ {
   "uid": "pandhu:combat_boots",
   "id": "combat_boots",
   "name": "Combat boots",
@@ -73,6 +206,101 @@
    "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/clothing/belt_field/belt_field_lod2.glb"
   ],
   "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/belt_field_hero_{size}.glb"
+ },
+ {
+  "uid": "simready:physicl-folded-sunglasses-a583d1c4",
+  "id": "physicl-folded-sunglasses-a583d1c4",
+  "name": "Folded sunglasses a583d1c4",
+  "category": "pakaian/aksesori",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/folded_sunglasses_a583d1c4/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/folded_sunglasses_a583d1c4",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-folded-sunglasses-c2c3c2fe",
+  "id": "physicl-folded-sunglasses-c2c3c2fe",
+  "name": "Folded sunglasses c2c3c2fe",
+  "category": "pakaian/aksesori",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/8f598fdc21b83d711b382b97e80af79fad34bac4/folded_sunglasses_c2c3c2fe/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/8f598fdc21b83d711b382b97e80af79fad34bac4/folded_sunglasses_c2c3c2fe",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:allsides-hat-lhm4aqbq6s",
+  "id": "allsides-hat-lhm4aqbq6s",
+  "name": "Hat LHM4 AQBQ6 S",
+  "category": "pakaian/aksesori",
+  "region": "umum",
+  "source": "simready",
+  "author": "ALLSIDES/simready-scanned-objects (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/ALLSIDES/simready-scanned-objects/resolve/f8405d0bd8f23db7e0679345089bb37996794d68/hat_LHM4AQBQ6S/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/ALLSIDES/simready-scanned-objects/tree/f8405d0bd8f23db7e0679345089bb37996794d68/hat_LHM4AQBQ6S",
+  "tags": [
+   "openusd",
+   "simready",
+   "ALLSIDES/simready-scanned-objects"
+  ]
+ },
+ {
+  "uid": "simready:helm-keselamatan",
+  "id": "helm-keselamatan",
+  "name": "Helm keselamatan",
+  "category": "pakaian/aksesori",
+  "region": "umum",
+  "source": "simready",
+  "author": "NdotLight/SimReady_Assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": 3247151,
+  "download_url": "https://huggingface.co/datasets/NdotLight/SimReady_Assets/resolve/84ed443bd818deed10b9416fe7134adb968df2c8/safety_helmet/simready_usd/safety_helmet.usd",
+  "preview": "https://huggingface.co/datasets/NdotLight/SimReady_Assets/resolve/84ed443bd818deed10b9416fe7134adb968df2c8/safety_helmet/simready_usd/.thumbs/256x256/safety_helmet.usd.png",
+  "page": "https://huggingface.co/datasets/NdotLight/SimReady_Assets/blob/84ed443bd818deed10b9416fe7134adb968df2c8/safety_helmet/simready_usd/safety_helmet.usd",
+  "tags": [
+   "openusd",
+   "simready",
+   "NdotLight/SimReady_Assets"
+  ]
+ },
+ {
+  "uid": "simready:helm-proyek",
+  "id": "helm-proyek",
+  "name": "Helm proyek (hard hat)",
+  "category": "pakaian/aksesori",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": 21861,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/ppe_helmet_hardHat_a01/simready_usd/sm_ppe_helmet_hardHat_a01_01.usd",
+  "preview": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/ppe_helmet_hardHat_a01/simready_usd/.thumbs/256x256/sm_ppe_helmet_hardHat_a01_01.usd.png",
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/blob/653d91e182011f357cf1644013cc94ddf194d349/ppe_helmet_hardHat_a01/simready_usd/sm_ppe_helmet_hardHat_a01_01.usd",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
  },
  {
   "uid": "pandhu:belt_black",
@@ -175,6 +403,44 @@
   "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/leather_shoes_brown_hero_{size}.glb"
  },
  {
+  "uid": "simready:m-xr-muddy-work-boot-1b7b6e7d",
+  "id": "m-xr-muddy-work-boot-1b7b6e7d",
+  "name": "Muddy work boot",
+  "category": "pakaian/aksesori",
+  "region": "umum",
+  "source": "simready",
+  "author": "M-XR/marso-simready (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/M-XR/marso-simready/resolve/1b7b6e7da9c26abced38f66fa01b33deecb498d8/muddy_work_boot/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/M-XR/marso-simready/tree/1b7b6e7da9c26abced38f66fa01b33deecb498d8/muddy_work_boot",
+  "tags": [
+   "openusd",
+   "simready",
+   "M-XR/marso-simready"
+  ]
+ },
+ {
+  "uid": "simready:m-xr-muddy-work-boot-0bf9664a",
+  "id": "m-xr-muddy-work-boot-0bf9664a",
+  "name": "Muddy work boot",
+  "category": "pakaian/aksesori",
+  "region": "umum",
+  "source": "simready",
+  "author": "M-XR/marso-simready (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/M-XR/marso-simready/resolve/0bf9664adf0f7fdaace26c3e36a518eaac16fc38/muddy_work_boot/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/M-XR/marso-simready/tree/0bf9664adf0f7fdaace26c3e36a518eaac16fc38/muddy_work_boot",
+  "tags": [
+   "openusd",
+   "simready",
+   "M-XR/marso-simready"
+  ]
+ },
+ {
   "uid": "pandhu:peaked_cap",
   "id": "peaked_cap",
   "name": "Peaked cap",
@@ -198,6 +464,158 @@
    "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/clothing/peaked_cap/peaked_cap_lod2.glb"
   ],
   "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/peaked_cap_hero_{size}.glb"
+ },
+ {
+  "uid": "simready:allsides-pipe-cap-nag8vaqc3b",
+  "id": "allsides-pipe-cap-nag8vaqc3b",
+  "name": "Pipe cap NAG8 VAQC3 B",
+  "category": "pakaian/aksesori",
+  "region": "umum",
+  "source": "simready",
+  "author": "ALLSIDES/simready-scanned-objects (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/ALLSIDES/simready-scanned-objects/resolve/ab9c113620f044dac7b494c3070cae2b33e511db/pipe_cap_NAG8VAQC3B/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/ALLSIDES/simready-scanned-objects/tree/ab9c113620f044dac7b494c3070cae2b33e511db/pipe_cap_NAG8VAQC3B",
+  "tags": [
+   "openusd",
+   "simready",
+   "ALLSIDES/simready-scanned-objects"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-ppe-gloves-chemical-a01",
+  "id": "nvidia-ppe-gloves-chemical-a01",
+  "name": "Ppe gloves chemical a01",
+  "category": "pakaian/aksesori",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/ppe_gloves_chemical_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/ppe_gloves_chemical_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-ppe-gloves-cloth-a01",
+  "id": "nvidia-ppe-gloves-cloth-a01",
+  "name": "Ppe gloves cloth a01",
+  "category": "pakaian/aksesori",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/ppe_gloves_cloth_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/ppe_gloves_cloth_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-ppe-gloves-leather-a01",
+  "id": "nvidia-ppe-gloves-leather-a01",
+  "name": "Ppe gloves leather a01",
+  "category": "pakaian/aksesori",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/ppe_gloves_leather_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/ppe_gloves_leather_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:nvidia-ppe-gloves-lightduty-a01",
+  "id": "nvidia-ppe-gloves-lightduty-a01",
+  "name": "Ppe gloves light Duty a01",
+  "category": "pakaian/aksesori",
+  "region": "umum",
+  "source": "simready",
+  "author": "nvidia/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/653d91e182011f357cf1644013cc94ddf194d349/ppe_gloves_lightDuty_a01/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/nvidia/simready-assets/tree/653d91e182011f357cf1644013cc94ddf194d349/ppe_gloves_lightDuty_a01",
+  "tags": [
+   "openusd",
+   "simready",
+   "nvidia/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:allsides-rain-boot-er8dtmpq1v",
+  "id": "allsides-rain-boot-er8dtmpq1v",
+  "name": "Rain boot ER8 DTMPQ1 V",
+  "category": "pakaian/aksesori",
+  "region": "umum",
+  "source": "simready",
+  "author": "ALLSIDES/simready-scanned-objects (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/ALLSIDES/simready-scanned-objects/resolve/b39e37787dac4826e83eae6ff6935faba2433cad/rain_boot_ER8DTMPQ1V/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/ALLSIDES/simready-scanned-objects/tree/b39e37787dac4826e83eae6ff6935faba2433cad/rain_boot_ER8DTMPQ1V",
+  "tags": [
+   "openusd",
+   "simready",
+   "ALLSIDES/simready-scanned-objects"
+  ]
+ },
+ {
+  "uid": "simready:m-xr-red-high-heel-shoe-1b7b6e7d",
+  "id": "m-xr-red-high-heel-shoe-1b7b6e7d",
+  "name": "Red high heel shoe",
+  "category": "pakaian/aksesori",
+  "region": "umum",
+  "source": "simready",
+  "author": "M-XR/marso-simready (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/M-XR/marso-simready/resolve/1b7b6e7da9c26abced38f66fa01b33deecb498d8/red_high_heel_shoe/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/M-XR/marso-simready/tree/1b7b6e7da9c26abced38f66fa01b33deecb498d8/red_high_heel_shoe",
+  "tags": [
+   "openusd",
+   "simready",
+   "M-XR/marso-simready"
+  ]
+ },
+ {
+  "uid": "simready:m-xr-red-high-heel-shoe-0bf9664a",
+  "id": "m-xr-red-high-heel-shoe-0bf9664a",
+  "name": "Red high heel shoe",
+  "category": "pakaian/aksesori",
+  "region": "umum",
+  "source": "simready",
+  "author": "M-XR/marso-simready (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/M-XR/marso-simready/resolve/0bf9664adf0f7fdaace26c3e36a518eaac16fc38/red_high_heel_shoe/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/M-XR/marso-simready/tree/0bf9664adf0f7fdaace26c3e36a518eaac16fc38/red_high_heel_shoe",
+  "tags": [
+   "openusd",
+   "simready",
+   "M-XR/marso-simready"
+  ]
  },
  {
   "uid": "pandhu:rubber_sandals",
@@ -225,6 +643,44 @@
   "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/rubber_sandals_hero_{size}.glb"
  },
  {
+  "uid": "simready:forgecad-screw-cap-bottle",
+  "id": "forgecad-screw-cap-bottle",
+  "name": "Screw cap bottle",
+  "category": "pakaian/aksesori",
+  "region": "umum",
+  "source": "simready",
+  "author": "ForgeCAD/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/ForgeCAD/simready-assets/resolve/0573053fa2c9174ca2a4678a462ec4dfd3035d59/screw_cap_bottle/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/ForgeCAD/simready-assets/tree/0573053fa2c9174ca2a4678a462ec4dfd3035d59/screw_cap_bottle",
+  "tags": [
+   "openusd",
+   "simready",
+   "ForgeCAD/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:projectsim-screw-cap-glass-bottle",
+  "id": "projectsim-screw-cap-glass-bottle",
+  "name": "Screw cap glass bottle",
+  "category": "pakaian/aksesori",
+  "region": "umum",
+  "source": "simready",
+  "author": "projectsim/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/projectsim/simready-assets/resolve/246c71148558857d58edb223fb07be465d2500d7/screw_cap_glass_bottle/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/projectsim/simready-assets/tree/246c71148558857d58edb223fb07be465d2500d7/screw_cap_glass_bottle",
+  "tags": [
+   "openusd",
+   "simready",
+   "projectsim/simready-assets"
+  ]
+ },
+ {
   "uid": "pandhu:belt_service",
   "id": "belt_service",
   "name": "Service belt with plate buckle",
@@ -250,6 +706,44 @@
   "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/belt_service_hero_{size}.glb"
  },
  {
+  "uid": "simready:projectsim-shoe-brush",
+  "id": "projectsim-shoe-brush",
+  "name": "Shoe brush",
+  "category": "pakaian/aksesori",
+  "region": "umum",
+  "source": "simready",
+  "author": "projectsim/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/projectsim/simready-assets/resolve/00df61f5cd6c5b7430307506983c694006dd3400/shoe_brush/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/projectsim/simready-assets/tree/00df61f5cd6c5b7430307506983c694006dd3400/shoe_brush",
+  "tags": [
+   "openusd",
+   "simready",
+   "projectsim/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:style3d-ai-shoe-rack-0005",
+  "id": "style3d-ai-shoe-rack-0005",
+  "name": "Shoe rack 0005",
+  "category": "pakaian/aksesori",
+  "region": "umum",
+  "source": "simready",
+  "author": "Style3D-AI/Style3D_Household (via NVIDIA SimReady Central)",
+  "license": "CC BY-NC 2.0 (non-komersial)",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/Style3D-AI/Style3D_Household/resolve/1428a23adf5cba7176c44205f0a99d2eb0b24c3f/shoe_rack_0005/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/Style3D-AI/Style3D_Household/tree/1428a23adf5cba7176c44205f0a99d2eb0b24c3f/shoe_rack_0005",
+  "tags": [
+   "openusd",
+   "simready",
+   "Style3D-AI/Style3D_Household"
+  ]
+ },
+ {
   "uid": "pandhu:songkok",
   "id": "songkok",
   "name": "Songkok",
@@ -273,6 +767,25 @@
    "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/clothing/songkok/songkok_lod2.glb"
   ],
   "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/songkok_hero_{size}.glb"
+ },
+ {
+  "uid": "simready:projectsim-spring-shoe-tree",
+  "id": "projectsim-spring-shoe-tree",
+  "name": "Spring shoe tree",
+  "category": "pakaian/aksesori",
+  "region": "umum",
+  "source": "simready",
+  "author": "projectsim/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/projectsim/simready-assets/resolve/00df61f5cd6c5b7430307506983c694006dd3400/spring_shoe_tree/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/projectsim/simready-assets/tree/00df61f5cd6c5b7430307506983c694006dd3400/spring_shoe_tree",
+  "tags": [
+   "openusd",
+   "simready",
+   "projectsim/simready-assets"
+  ]
  },
  {
   "uid": "pandhu:staff_card_blue",
@@ -325,6 +838,120 @@
   "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/staff_card_yellow_hero_{size}.glb"
  },
  {
+  "uid": "simready:m-xr-tactical-boot-1b7b6e7d",
+  "id": "m-xr-tactical-boot-1b7b6e7d",
+  "name": "Tactical boot",
+  "category": "pakaian/aksesori",
+  "region": "umum",
+  "source": "simready",
+  "author": "M-XR/marso-simready (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/M-XR/marso-simready/resolve/1b7b6e7da9c26abced38f66fa01b33deecb498d8/tactical_boot/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/M-XR/marso-simready/tree/1b7b6e7da9c26abced38f66fa01b33deecb498d8/tactical_boot",
+  "tags": [
+   "openusd",
+   "simready",
+   "M-XR/marso-simready"
+  ]
+ },
+ {
+  "uid": "simready:m-xr-tactical-boot-0bf9664a",
+  "id": "m-xr-tactical-boot-0bf9664a",
+  "name": "Tactical boot",
+  "category": "pakaian/aksesori",
+  "region": "umum",
+  "source": "simready",
+  "author": "M-XR/marso-simready (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/M-XR/marso-simready/resolve/0bf9664adf0f7fdaace26c3e36a518eaac16fc38/tactical_boot/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/M-XR/marso-simready/tree/0bf9664adf0f7fdaace26c3e36a518eaac16fc38/tactical_boot",
+  "tags": [
+   "openusd",
+   "simready",
+   "M-XR/marso-simready"
+  ]
+ },
+ {
+  "uid": "simready:physicl-unfolded-sunglasses-downward-0a37fb09",
+  "id": "physicl-unfolded-sunglasses-downward-0a37fb09",
+  "name": "Unfolded sunglasses downward 0a37fb09",
+  "category": "pakaian/aksesori",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/unfolded_sunglasses_downward_0a37fb09/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/unfolded_sunglasses_downward_0a37fb09",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-unfolded-sunglasses-downward-3502cd5f",
+  "id": "physicl-unfolded-sunglasses-downward-3502cd5f",
+  "name": "Unfolded sunglasses downward 3502cd5f",
+  "category": "pakaian/aksesori",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/unfolded_sunglasses_downward_3502cd5f/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/unfolded_sunglasses_downward_3502cd5f",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-unfolded-sunglasses-downward-4e1d69f8",
+  "id": "physicl-unfolded-sunglasses-downward-4e1d69f8",
+  "name": "Unfolded sunglasses downward 4e1d69f8",
+  "category": "pakaian/aksesori",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/unfolded_sunglasses_downward_4e1d69f8/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/unfolded_sunglasses_downward_4e1d69f8",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
+  "uid": "simready:physicl-unfolded-sunglasses-downward-6f77412a",
+  "id": "physicl-unfolded-sunglasses-downward-6f77412a",
+  "name": "Unfolded sunglasses downward 6f77412a",
+  "category": "pakaian/aksesori",
+  "region": "umum",
+  "source": "simready",
+  "author": "physicl/simready-assets (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/physicl/simready-assets/resolve/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/unfolded_sunglasses_downward_6f77412a/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/physicl/simready-assets/tree/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/unfolded_sunglasses_downward_6f77412a",
+  "tags": [
+   "openusd",
+   "simready",
+   "physicl/simready-assets"
+  ]
+ },
+ {
   "uid": "pandhu:uniform_badges",
   "id": "uniform_badges",
   "name": "Uniform badges and straps",
@@ -348,5 +975,43 @@
    "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/clothing/uniform_badges/uniform_badges_lod2.glb"
   ],
   "hero_url_template": "https://github.com/PandhuWibowo/asia-3d-assets/releases/download/hero-2/uniform_badges_hero_{size}.glb"
+ },
+ {
+  "uid": "simready:m-xr-wellington-boot-1b7b6e7d",
+  "id": "m-xr-wellington-boot-1b7b6e7d",
+  "name": "Wellington boot",
+  "category": "pakaian/aksesori",
+  "region": "umum",
+  "source": "simready",
+  "author": "M-XR/marso-simready (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/M-XR/marso-simready/resolve/1b7b6e7da9c26abced38f66fa01b33deecb498d8/wellington_boot/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/M-XR/marso-simready/tree/1b7b6e7da9c26abced38f66fa01b33deecb498d8/wellington_boot",
+  "tags": [
+   "openusd",
+   "simready",
+   "M-XR/marso-simready"
+  ]
+ },
+ {
+  "uid": "simready:m-xr-wellington-boot-0bf9664a",
+  "id": "m-xr-wellington-boot-0bf9664a",
+  "name": "Wellington boot",
+  "category": "pakaian/aksesori",
+  "region": "umum",
+  "source": "simready",
+  "author": "M-XR/marso-simready (via NVIDIA SimReady Central)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://huggingface.co/datasets/M-XR/marso-simready/resolve/0bf9664adf0f7fdaace26c3e36a518eaac16fc38/wellington_boot/com.nvidia.simready.packaging.json",
+  "preview": null,
+  "page": "https://huggingface.co/datasets/M-XR/marso-simready/tree/0bf9664adf0f7fdaace26c3e36a518eaac16fc38/wellington_boot",
+  "tags": [
+   "openusd",
+   "simready",
+   "M-XR/marso-simready"
+  ]
  }
 ]
