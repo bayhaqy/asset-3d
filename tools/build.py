@@ -300,6 +300,21 @@ for ds, commit, folder, url in sim_assets:
         f'https://huggingface.co/datasets/{ds}/tree/{commit}/{folder}',
         region='umum', tags=['openusd', 'simready', ds])
 # ---------- tulis output ----------
+# ---------- 6. hyp3rclaw/crayon-humans (editor karakter; GLB dibuat lewat Export di editor) ----------
+CRAYON = [
+    ('Athlete', 'male', 'Kai Moreno', 'Sprinter'),
+    ('Athlete', 'female', 'Leo Reyes', 'Gymnast'),
+    ('Survivor', 'male', 'Cole Brandt', 'Mountain scout'),
+    ('Survivor', 'female', 'Wren Calloway', 'Archer and tracker'),
+    ('Agent', 'male', 'Marcus Adeyemi', 'Field agent'),
+    ('Agent', 'female', 'Yuna Seo', 'Infiltrator'),
+    ('Mechanic', 'male', 'Gus Petrov', 'Garage owner'),
+    ('Mechanic', 'female', 'Imani Brooks', 'Engine builder'),
+]
+for tpl, sex, n, role in CRAYON:
+    add('karakter/warga', 'crayon', f'{tpl}-{sex}'.lower(), f'{n} ({role})', 'https://github.com/hyp3rclaw/crayon-humans', None, 'CC BY 4.0', 'Crayon (Crayon Humans)',
+        'https://raw.githubusercontent.com/hyp3rclaw/crayon-humans/981ae1af7c30320dabbd6199372987884667cacc/docs/images/crew.jpg', 'https://github.com/hyp3rclaw/crayon-humans', region='global', manual_export=True)
+
 entries.sort(key=lambda e: (e['category'], e['name'].lower(), e['source']))
 shutil.rmtree(os.path.join(ROOT, 'assets'), ignore_errors=True)
 def write(path, text):
@@ -314,7 +329,7 @@ for cat, items in groups.items():
     for e in items:
         pv = f"[lihat]({e['preview']})" if e['preview'] else (f"[galeri]({e['page']})" if e['page'] else '-')
         mb = f"{e['size']/1e6:.1f} MB" if e['size'] else '-'
-        rows.append(f"| `{e['uid']}` | {e['name'].replace('|', '/')} | {e['source']} | {e['license']} | {mb} | {pv} | [unduh]({e['download_url']}) |")
+        rows.append(f"| `{e['uid']}` | {e['name'].replace('|', '/')} | {e['source']} | {e['license']} | {mb} | {pv} | [{'editor' if e.get('manual_export') else 'unduh'}]({e['download_url']}) |")
     write(f'assets/{cat}/README.md', f'# {cat}\n\n{len(items)} aset.\n\n| id | Nama | Sumber | Lisensi | Ukuran | Gambar | File |\n|---|---|---|---|---|---|---|\n' + '\n'.join(rows) + '\n')
     write(f'assets/{cat}/catalog.json', json.dumps(items, ensure_ascii=False, indent=1))
 lama = [e for e in entries if e['source'] != 'simready']
@@ -366,6 +381,7 @@ src = [('chalidade', 'https://github.com/chalidade/character-3d', 'Lisensi sendi
     ('pandhu', 'https://github.com/PandhuWibowo/asia-3d-assets', 'CC BY 4.0 (skrip MIT)', 'Boleh komersial, wajib kredit dan sebutkan perubahan. Sebagian turunan Rocketbox/ICT-FaceKit (MIT), tekstur Poly Haven (CC0), bentuk landmark dari OpenStreetMap (ODbL).'),
     ('kaykit', 'https://github.com/KayKit-Game-Assets', 'CC0 1.0', 'Bebas dipakai, kredit tidak wajib. Gaya low poly, bukan khas Indonesia.'),
     ('toxsam', 'https://github.com/ToxSam/open-source-3D-assets', 'CC0 1.0', 'Bebas dipakai. Model oleh Polygonal Mind, untuk dunia virtual, bukan khas Indonesia.'),
+    ('crayon', 'https://github.com/hyp3rclaw/crayon-humans', 'CC BY 4.0', 'Delapan karakter siap pakai dari editor karakter. Bukan file siap unduh: jalankan editornya lalu Export (GLB). Wajib kredit: "Made with Crayon Humans by Crayon".'),
     ('simready', 'https://huggingface.co/spaces/nvidia/simready-central', 'Per koleksi (lihat tabel di bawah)', 'Seluruh aset publik NVIDIA SimReady Central, format OpenUSD (.usd/.usda) untuk simulasi, bukan GLB game browser. Katalog hanya menyimpan metadata dan tautan ke dataset pemiliknya, bukan menyalin file model. Kredit pemilik koleksi wajib sesuai lisensinya (tercantum di author dan license tiap entri). File utama sering layer pembungkus; ambil.mjs mengunduh seluruh paket folder aset (payload, tekstur, lisensi; tanpa .thumbs) agar referensi relatifnya utuh. Ukuran di katalog, bila ada, adalah file utama saja; paket lengkap bisa jauh lebih besar.')]
 write('SOURCES.md', '# Sumber aset\n\n| Sumber | Repo | Jumlah | Lisensi | Catatan |\n|---|---|---|---|---|\n' +
     '\n'.join(f'| {a} | {b} | {count[a]} | {c} | {d} |' for a, b, c, d in src) +

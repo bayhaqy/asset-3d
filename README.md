@@ -1,6 +1,6 @@
 # asset-3d
 
-Katalog 9237 model 3D dari 5 sumber, dikelompokkan per kategori dan sub-kategori.
+Katalog 9245 model 3D dari 6 sumber, dikelompokkan per kategori dan sub-kategori.
 Repo ini menyimpan katalog dan pengunduh, bukan file modelnya (totalnya beberapa GB). File diambil langsung dari repo pembuatnya.
 Katalog utama terpecah menjadi `catalog.json` (sumber lama) dan `catalog-simready-1.json`, `catalog-simready-2.json`, dan seterusnya (SimReady); `tools/ambil.mjs` menggabungkannya otomatis.
 Sumber `simready` berisi seluruh 6483 aset publik NVIDIA SimReady Central (OpenUSD untuk simulasi).
@@ -91,7 +91,7 @@ Lihat [SOURCES.md](SOURCES.md). Lisensi mengikuti sumber masing-masing, baca seb
 - [ruangan](assets/interior/ruangan/) (15)
 - [ruangan-lantai](assets/interior/ruangan-lantai/) (12)
 
-### karakter (165)
+### karakter (173)
 
 - [anak](assets/karakter/anak/) (9)
 - [antagonis](assets/karakter/antagonis/) (14)
@@ -99,7 +99,7 @@ Lihat [SOURCES.md](SOURCES.md). Lisensi mengikuti sumber masing-masing, baca seb
 - [bagian-rambut](assets/karakter/bagian-rambut/) (11)
 - [hantu](assets/karakter/hantu/) (33)
 - [profesi](assets/karakter/profesi/) (32)
-- [warga](assets/karakter/warga/) (56)
+- [warga](assets/karakter/warga/) (64)
 
 ### kendaraan (87)
 

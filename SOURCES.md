@@ -6,6 +6,7 @@
 | pandhu | https://github.com/PandhuWibowo/asia-3d-assets | 349 | CC BY 4.0 (skrip MIT) | Boleh komersial, wajib kredit dan sebutkan perubahan. Sebagian turunan Rocketbox/ICT-FaceKit (MIT), tekstur Poly Haven (CC0), bentuk landmark dari OpenStreetMap (ODbL). |
 | kaykit | https://github.com/KayKit-Game-Assets | 903 | CC0 1.0 | Bebas dipakai, kredit tidak wajib. Gaya low poly, bukan khas Indonesia. |
 | toxsam | https://github.com/ToxSam/open-source-3D-assets | 991 | CC0 1.0 | Bebas dipakai. Model oleh Polygonal Mind, untuk dunia virtual, bukan khas Indonesia. |
+| crayon | https://github.com/hyp3rclaw/crayon-humans | 8 | CC BY 4.0 | Delapan karakter siap pakai dari editor karakter. Bukan file siap unduh: jalankan editornya lalu Export (GLB). Wajib kredit: "Made with Crayon Humans by Crayon". |
 | simready | https://huggingface.co/spaces/nvidia/simready-central | 6483 | Per koleksi (lihat tabel di bawah) | Seluruh aset publik NVIDIA SimReady Central, format OpenUSD (.usd/.usda) untuk simulasi, bukan GLB game browser. Katalog hanya menyimpan metadata dan tautan ke dataset pemiliknya, bukan menyalin file model. Kredit pemilik koleksi wajib sesuai lisensinya (tercantum di author dan license tiap entri). File utama sering layer pembungkus; ambil.mjs mengunduh seluruh paket folder aset (payload, tekstur, lisensi; tanpa .thumbs) agar referensi relatifnya utuh. Ukuran di katalog, bila ada, adalah file utama saja; paket lengkap bisa jauh lebih besar. |
 
 ## Koleksi simready (NVIDIA SimReady Central)

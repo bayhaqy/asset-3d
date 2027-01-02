@@ -198,6 +198,21 @@
   "animation_file": "assets/character.glb"
  },
  {
+  "uid": "crayon:survivor-male",
+  "id": "survivor-male",
+  "name": "Cole Brandt (Mountain scout)",
+  "category": "karakter/warga",
+  "region": "global",
+  "source": "crayon",
+  "author": "Crayon (Crayon Humans)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://github.com/hyp3rclaw/crayon-humans",
+  "preview": "https://raw.githubusercontent.com/hyp3rclaw/crayon-humans/981ae1af7c30320dabbd6199372987884667cacc/docs/images/crew.jpg",
+  "page": "https://github.com/hyp3rclaw/crayon-humans",
+  "manual_export": true
+ },
+ {
   "uid": "chalidade:freekitiew",
   "id": "freekitiew",
   "name": "Freekitiew",
@@ -229,6 +244,21 @@
   "controller_class": "Character",
   "module": "src/character.js",
   "animation_file": "assets/character.glb"
+ },
+ {
+  "uid": "crayon:mechanic-male",
+  "id": "mechanic-male",
+  "name": "Gus Petrov (Garage owner)",
+  "category": "karakter/warga",
+  "region": "global",
+  "source": "crayon",
+  "author": "Crayon (Crayon Humans)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://github.com/hyp3rclaw/crayon-humans",
+  "preview": "https://raw.githubusercontent.com/hyp3rclaw/crayon-humans/981ae1af7c30320dabbd6199372987884667cacc/docs/images/crew.jpg",
+  "page": "https://github.com/hyp3rclaw/crayon-humans",
+  "manual_export": true
  },
  {
   "uid": "chalidade:ibu",
@@ -312,6 +342,21 @@
   "animation_file": "assets/character.glb"
  },
  {
+  "uid": "crayon:mechanic-female",
+  "id": "mechanic-female",
+  "name": "Imani Brooks (Engine builder)",
+  "category": "karakter/warga",
+  "region": "global",
+  "source": "crayon",
+  "author": "Crayon (Crayon Humans)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://github.com/hyp3rclaw/crayon-humans",
+  "preview": "https://raw.githubusercontent.com/hyp3rclaw/crayon-humans/981ae1af7c30320dabbd6199372987884667cacc/docs/images/crew.jpg",
+  "page": "https://github.com/hyp3rclaw/crayon-humans",
+  "manual_export": true
+ },
+ {
   "uid": "pandhu:javanese_man",
   "id": "javanese_man",
   "name": "Javanese man, black jacket, parang batik, and blangkon",
@@ -346,6 +391,21 @@
   "lod_files": []
  },
  {
+  "uid": "crayon:athlete-male",
+  "id": "athlete-male",
+  "name": "Kai Moreno (Sprinter)",
+  "category": "karakter/warga",
+  "region": "global",
+  "source": "crayon",
+  "author": "Crayon (Crayon Humans)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://github.com/hyp3rclaw/crayon-humans",
+  "preview": "https://raw.githubusercontent.com/hyp3rclaw/crayon-humans/981ae1af7c30320dabbd6199372987884667cacc/docs/images/crew.jpg",
+  "page": "https://github.com/hyp3rclaw/crayon-humans",
+  "manual_export": true
+ },
+ {
   "uid": "chalidade:kakek-darmo",
   "id": "kakek-darmo",
   "name": "Kakek Darmo",
@@ -376,6 +436,21 @@
   "page": "https://3d.covatom.com/#karyawati",
   "controller_class": "Character",
   "module": "src/character.js"
+ },
+ {
+  "uid": "crayon:athlete-female",
+  "id": "athlete-female",
+  "name": "Leo Reyes (Gymnast)",
+  "category": "karakter/warga",
+  "region": "global",
+  "source": "crayon",
+  "author": "Crayon (Crayon Humans)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://github.com/hyp3rclaw/crayon-humans",
+  "preview": "https://raw.githubusercontent.com/hyp3rclaw/crayon-humans/981ae1af7c30320dabbd6199372987884667cacc/docs/images/crew.jpg",
+  "page": "https://github.com/hyp3rclaw/crayon-humans",
+  "manual_export": true
  },
  {
   "uid": "pandhu:melayu_man",
@@ -409,6 +484,21 @@
   "page": "https://3d.covatom.com/#manusia-silver",
   "controller_class": "Character",
   "module": "src/character.js"
+ },
+ {
+  "uid": "crayon:agent-male",
+  "id": "agent-male",
+  "name": "Marcus Adeyemi (Field agent)",
+  "category": "karakter/warga",
+  "region": "global",
+  "source": "crayon",
+  "author": "Crayon (Crayon Humans)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://github.com/hyp3rclaw/crayon-humans",
+  "preview": "https://raw.githubusercontent.com/hyp3rclaw/crayon-humans/981ae1af7c30320dabbd6199372987884667cacc/docs/images/crew.jpg",
+  "page": "https://github.com/hyp3rclaw/crayon-humans",
+  "manual_export": true
  },
  {
   "uid": "chalidade:mbak-mustard",
@@ -914,5 +1004,35 @@
   "page": "https://3d.covatom.com/#wisudawati",
   "controller_class": "Character",
   "module": "src/character.js"
+ },
+ {
+  "uid": "crayon:survivor-female",
+  "id": "survivor-female",
+  "name": "Wren Calloway (Archer and tracker)",
+  "category": "karakter/warga",
+  "region": "global",
+  "source": "crayon",
+  "author": "Crayon (Crayon Humans)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://github.com/hyp3rclaw/crayon-humans",
+  "preview": "https://raw.githubusercontent.com/hyp3rclaw/crayon-humans/981ae1af7c30320dabbd6199372987884667cacc/docs/images/crew.jpg",
+  "page": "https://github.com/hyp3rclaw/crayon-humans",
+  "manual_export": true
+ },
+ {
+  "uid": "crayon:agent-female",
+  "id": "agent-female",
+  "name": "Yuna Seo (Infiltrator)",
+  "category": "karakter/warga",
+  "region": "global",
+  "source": "crayon",
+  "author": "Crayon (Crayon Humans)",
+  "license": "CC BY 4.0",
+  "size": null,
+  "download_url": "https://github.com/hyp3rclaw/crayon-humans",
+  "preview": "https://raw.githubusercontent.com/hyp3rclaw/crayon-humans/981ae1af7c30320dabbd6199372987884667cacc/docs/images/crew.jpg",
+  "page": "https://github.com/hyp3rclaw/crayon-humans",
+  "manual_export": true
  }
 ]

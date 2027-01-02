@@ -36,6 +36,10 @@ const credits = [];
 for (const id of ids) {
   const a = all.find((x) => x.uid === id);
   if (!a) { console.error(`Tidak ada "${id}". Format sumber:id, cari dengan --cari`); process.exit(1); }
+  if (a.manual_export) {
+    console.log(`${a.uid}: tidak bisa diunduh langsung. Jalankan editor di ${a.page} lalu Export GLB. Kredit: Made with Crayon Humans by Crayon`);
+    continue;
+  }
   const dir = `${a.category}/${a.source}`;
   const file = decodeURIComponent(a.download_url.split('/').pop());
   let buf;
@@ -75,6 +79,7 @@ for (const id of ids) {
   }
   credits.push(`- ${a.name} (${a.uid}): ${a.author}, ${a.license}. ${a.page ?? a.download_url}`);
 }
+if (!credits.length) process.exit(0);
 const att = inside('ATTRIBUTION.md');
 const old = await readFile(att, 'utf8').catch(() => '# Kredit aset\n\n');
 await writeFile(att, old + credits.filter((c) => !old.includes(c)).join('\n') + '\n');
